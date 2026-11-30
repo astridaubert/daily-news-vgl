@@ -1,58 +1,68 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 27 NOVIEMBRE 2026
+// DATOS EDITABLES — CORTE 30 NOVIEMBRE 2026
 const brief = {
-  "fecha": "viernes 27 de noviembre de 2026",
+  "fecha": "lunes 30 de noviembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto. Prioridades: restricciones carreteras en México, reaperturas y horarios especiales tras Thanksgiving en Estados Unidos, y congestión portuaria e intermodal en el norte de Europa. Black Friday y los recargos anunciados para diciembre requieren anticipar capacidad.",
+  "subtitulo": "Riesgo global medio-alto. Prioridades: interrupción del transporte de contenedores en Las Palmas, incidencias carreteras en México y escasez de equipos vacíos en Nueva York y Nueva Jersey. Anticipar reservas y revisar los recargos anunciados para diciembre.",
   "noticias": [
     {
       "region": "MÉXICO · AUTOTRANSPORTE",
       "modo": "MEDIA-ALTA · TRANSPORTE TERRESTRE",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "México: restricciones carreteras en corredores logísticos estratégicos",
-      "dato": "Durante la mañana de este viernes 27 de noviembre se reportaron cierres parciales y reducción de carriles en corredores clave como México–Querétaro, Querétaro–Irapuato, Arco Norte y México–Cuernavaca, principalmente por accidentes viales. En Sonora se reportó un cierre en la carretera Ciudad Obregón–Guaymas, en dirección a Guaymas. Asimismo, se reportó presencia de manifestantes en Tehuacán–Oaxaca y Agua Dulce–Cárdenas, sin interrupción confirmada de la circulación. Estas restricciones no equivalen a un paro nacional del autotransporte y pueden cambiar durante la jornada.",
-      "impacto": "Posibles retrasos en el transporte de mercancías, conexiones industriales y cumplimiento de ventanas de entrega.",
-      "accion": "Validar las condiciones carreteras antes de cada despacho y anticipar ajustes en los tiempos de tránsito.",
+      "titular": "México: cierres y reducciones de carriles en corredores de carga",
+      "dato": "Reportes matutinos del 30 nov.: Las Choapas–Ocozocoautla (km 112), cierre en ambos sentidos por accidente; Libramiento Amecameca–Nepantla (km 49), reducción de carriles en ambos sentidos; México–Puebla (km 59, hacia CDMX) e Isla–Acayucan (km 137, hacia Acayucan), cierres parciales. En Agua Dulce–Cárdenas se reportó presencia de manifestantes en la caseta Sánchez Magallanes, sin cierre confirmado. Neblina en Cuernavaca–Acapulco y La Rumorosa–Tecate. Las condiciones pueden cambiar durante la jornada.",
+      "impacto": "Posibles demoras en los corredores industriales del centro y sureste, así como en conexiones fronterizas y portuarias.",
+      "accion": "Revalidar el estado de cada corredor con CAPUFE y el transportista antes del despacho; ajustar ventanas de entrega.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
     },
     {
-      "region": "EUROPA · NORTE DE EUROPA",
-      "modo": "ALTA · CONGESTIÓN Y EQUIPOS",
+      "region": "ESPAÑA · TRANSPORTE PORTUARIO",
+      "modo": "ALTA · PARO DE AUTOTRANSPORTE",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Europa: congestión en Reino Unido y presión sobre contenedores vacíos",
-      "dato": "El reporte del 26 nov. señala que los retrasos de buques, el clima y las restricciones ferroviarias siguen dificultando la recuperación de la red británica e irlandesa. La congestión del norte de Europa retrasa también el retorno de equipos vacíos a Asia.",
-      "impacto": "Posibles retrasos de atraque y conexiones intermodales, menor confiabilidad de itinerarios y presión para conseguir equipo en reservas de diciembre.",
-      "accion": "Retirar importaciones disponibles cuanto antes, verificar instrucciones de devolución de vacíos y reservar transporte interior con flexibilidad.",
+      "bandera": "https://flagcdn.com/w40/es.png",
+      "titular": "Las Palmas: inicia paro indefinido del transporte de contenedores",
+      "dato": "ASEMTRA informó adhesión generalizada al paro iniciado el 30 nov. en las terminales del Puerto de La Luz. Durante la mañana los transportistas limitaron su actividad a movimientos de contenedores vacíos para retorno. No equivale al cierre total del puerto ni de todos los puertos canarios. Se prevé una asamblea para evaluar las negociaciones.",
+      "impacto": "Riesgo de acumulación de contenedores, retrasos en retiros y entregas y cargos por almacenaje.",
+      "accion": "Confirmar disponibilidad de transporte local, condiciones de retiro y días libres con terminal y naviera.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
-      "region": "EE. UU. · TRANSPORTE MARÍTIMO Y FRONTERA",
-      "modo": "MEDIA-ALTA · HORARIOS ESPECIALES",
+      "region": "EE. UU. · TRANSPORTE MARÍTIMO",
+      "modo": "MEDIA-ALTA · EQUIPOS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/ba/New_York_container_terminal_%28Staten_Island%29_north_gate.jpg",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "EE. UU.: reaperturas y horarios especiales tras Thanksgiving",
-      "dato": "Tras los cierres programados del 26 nov., SC Ports prevé reabrir accesos de contenedores el viernes 27; las operaciones de carga suelta mantienen restricciones. Otros puertos pueden operar con horarios diferenciados.",
-      "impacto": "Menos ventanas disponibles para retiro y entrega; posibles costos de almacenaje y cambios de itinerario.",
-      "accion": "Confirmar horario efectivo, citas y días libres por terminal antes de programar retiros.",
+      "titular": "Nueva York y Nueva Jersey: disponibilidad limitada de contenedores vacíos",
+      "dato": "La actualización operativa del 30 nov. señala escasez de contenedores vacíos en Nueva York y Nueva Jersey. En Oakland se informa una ligera mejora en condiciones de reserva; persisten riesgos de cambios de itinerario y capacidad en servicios de largo recorrido.",
+      "impacto": "Posibles demoras en asignación de equipo, carga y salida de exportaciones.",
+      "accion": "Solicitar confirmación de equipo y reservar citas de retiro y carga con anticipación.",
       "fotoCredito": "Imagen de archivo: Jim.henderson / Wikimedia Commons · CC0",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:New_York_container_terminal_(Staten_Island)_north_gate.jpg"
     }
   ],
   "vigilancia": [
     {
+      "titulo": "Chile y Argentina | Frontera",
+      "bandera": "https://flagcdn.com/w40/cl.png",
+      "texto": "Aviso del 30 nov. anticipa cierres recurrentes por meteorología adversa; confirmar operación del paso fronterizo antes del despacho. https://kbl.kukla-spedition.com/news/information-update-2026"
+    },
+    {
+      "titulo": "EE. UU. | Nueva York y Nueva Jersey",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "texto": "Aviso del 30 nov.: disponibilidad reducida de contenedores vacíos. https://kbl.kukla-spedition.com/news/information-update-2026"
+    },
+    {
       "titulo": "España | Las Palmas",
       "bandera": "https://flagcdn.com/w40/es.png",
-      "texto": "Transportistas preparan una posible suspensión del servicio de contenedores desde el 30 nov.; no es un paro activo confirmado. https://in-supply.co.uk/las-palmas-hauliers-prepare-container-transport-stoppage/"
+      "texto": "Paro iniciado el 30 nov.; ASEMTRA informa adhesión generalizada y movimientos limitados a vacíos durante la mañana. https://www.atlanticohoy.com/economia/seguimiento-absoluto-en-la-primera-jornada-del-paro-del-transporte-de-mercancias-en-el-puerto-de-las-palmas_1570861_102.html"
     },
     {
       "titulo": "Europa | Reino Unido e Irlanda",
       "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Maersk mantiene advertencia de acumulación de carga y presión en la red interior. https://www.maersk.com/news/articles/2026/11/24/uki-logistics-network-operational-update"
+      "texto": "Aviso del 26 nov.: dificultades para devolver vacíos y conseguir citas de retiro en Reino Unido. Confirmar evolución. https://kbl.kukla-spedition.com/news/information-update-2026"
     },
     {
       "titulo": "Asia–Europa | Recargos de temporada",
@@ -85,11 +95,6 @@ const brief = {
       "texto": "Reporte del 24 nov.: permanencia ferroviaria media de 10 días en Los Ángeles y 11 en Long Beach. https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-24-11-2026"
     },
     {
-      "titulo": "EE. UU. | Operación posterior a Thanksgiving",
-      "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "El 27 nov. se prevén reaperturas y horarios diferenciados; verificar cada terminal. https://scspa.com/advisories/thanksgiving-holiday-gate-hours-2/"
-    },
-    {
       "titulo": "México | Lázaro Cárdenas y CPKC",
       "bandera": "https://flagcdn.com/w40/mx.png",
       "texto": "No se dispone de actualización independiente de demoras ferroviarias; confirmar ETA con naviera, ferrocarril y terminal."
@@ -97,12 +102,12 @@ const brief = {
     {
       "titulo": "México | Carreteras y puertos",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Reportes del 27 nov. registran restricciones e incidentes; validar situación vigente antes del despacho. https://www.nmas.com.mx/movilidad/que-carreteras-mexico-estan-cerradas-hoy-27-de-noviembre-2026-accidentes-cierre-bloqueos/"
+      "texto": "Incidencias del 30 nov. en Las Choapas–Ocozocoautla, México–Puebla, Isla–Acayucan y Amecameca–Nepantla. Validar vigencia. https://www.nmas.com.mx/movilidad/bloqueos-carreteras-hoy-30-de-noviembre-2026-reporte-en-vivo-cierres-accidentes-capufe-gn/ · https://www.adn40.mx/mexico/2026-11-30/lunes-de-bloqueos-carreteras-con-manifestantes-y-fuertes-accidentes/"
     },
     {
       "titulo": "Europa | Francia, España e Italia",
       "bandera": "https://flagcdn.com/w40/eu.png",
-      "texto": "Huelgas y paros del 17–21 nov. son antecedentes; revisar recuperación de terminales, corredores ferroviarios y citas. No presentarlos como huelgas vigentes hoy sin aviso puntual."
+      "texto": "30 nov.: congestión ferroviaria en Italia y retrasos marítimos por mal tiempo en el golfo de Vizcaya, con impacto en España y Portugal. https://kbl.kukla-spedition.com/news/information-update-2026"
     },
     {
       "titulo": "Asia | Suez y conexiones",
@@ -142,7 +147,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "27–30 nov.: Black Friday y Cyber Monday; 30 nov.: posible suspensión de transporte de contenedores en Las Palmas; 1 dic.: ajustes tarifarios anunciados."
+      "texto": "30 nov.: inicio del paro en Las Palmas y Cyber Monday; 1 dic.: ajustes tarifarios anunciados en rutas elegibles."
     },
     {
       "titulo": "EE. UU. | Mercado terrestre",
@@ -157,7 +162,7 @@ const brief = {
     {
       "titulo": "Oceanía | Australia y Nueva Zelanda",
       "bandera": "https://flagcdn.com/w40/au.png",
-      "texto": "Reporte del 23 nov. advierte congestión y disponibilidad ajustada de espacios; confirmar reserva y salida. https://kbl.kukla-spedition.com/news/information-update-2026"
+      "texto": "Aviso 30 nov.: congestión y disponibilidad limitada de espacios. https://kbl.kukla-spedition.com/news/information-update-2026"
     }
   ],
   "metricas": [
@@ -187,7 +192,7 @@ const brief = {
       "tendencia": "por FEU · −3% semanal · Drewry 26 nov."
     },
     {
-      "indicador": "Blank sailings · semana próxima",
+      "indicador": "Blank sailings · semana del 30 nov.",
       "valor": "14",
       "tendencia": "7 transpacífico + 7 Asia–Europa/Med · Drewry 26 nov."
     },
@@ -208,18 +213,23 @@ const brief = {
     }
   ],
   "recomendaciones": [
-    "Europa: acelerar retiros y confirmar devolución de vacíos; anticipar reservas de diciembre.",
+    "Las Palmas: confirmar alternativas de transporte terrestre, días libres y condiciones de entrega; Reino Unido: validar citas y devolución de vacíos.",
     "México: confirmar restricciones carreteras vigentes y coordinar contingencias con transportistas.",
     "Brasil: confirmar resultado de la audiencia del 26 y disponibilidad de unidades; no asumir reanudación de huelga.",
-    "EE. UU.: confirmar reaperturas y horarios especiales del 27 nov., citas y días libres.",
+    "EE. UU.: confirmar asignación de contenedores vacíos y citas en Nueva York y Nueva Jersey.",
     "India: tras Akvan, validar la continuidad de las operaciones en la costa oriental a nivel de puerto y transportista sin extrapolar cierres a todo el país.",
     "Asia–Latinoamérica: Hapag-Lloyd y CMA CGM anunciaron GRI de US$1,000 desde 1 dic. (incluye México y Brasil según rutas). Revalidar vigencia, equipos y cotización final.",
     "Mercado: utilizar los indicadores Drewry del 26 nov. como referencia, no como cotizaciones all-in; revalidar recargos de diciembre.",
-    "Bélgica: verificar recuperación de conexiones interiores y posibles afectaciones ferroviarias del 24 al 26 nov.",
-    "Fuentes recientes: https://www.nmas.com.mx/movilidad/que-carreteras-mexico-estan-cerradas-hoy-27-de-noviembre-2026-accidentes-cierre-bloqueos/ · https://scspa.com/advisories/thanksgiving-holiday-gate-hours-2/ · https://www.containersignal.com/posts/2026-11-26-cs-daily/"
+    "Chile–Argentina: confirmar estado de pasos fronterizos; Italia: verificar conexiones ferroviarias.",
+    "Fuentes recientes: https://www.nmas.com.mx/movilidad/bloqueos-carreteras-hoy-30-de-noviembre-2026-reporte-en-vivo-cierres-accidentes-capufe-gn/ · https://www.adn40.mx/mexico/2026-11-30/lunes-de-bloqueos-carreteras-con-manifestantes-y-fuertes-accidentes/ · https://www.atlanticohoy.com/economia/seguimiento-absoluto-en-la-primera-jornada-del-paro-del-transporte-de-mercancias-en-el-puerto-de-las-palmas_1570861_102.html · https://kbl.kukla-spedition.com/news/information-update-2026"
   ]
 };
 const retrasos = [
+  {
+    "puerto": "España · Las Palmas",
+    "tiempo": "30 nov. · paro iniciado",
+    "estado": "Transporte terrestre de contenedores restringido; no implica cierre total del puerto."
+  },
   {
     "puerto": "México · Manzanillo",
     "tiempo": "1.89 días · 24 nov.",
@@ -233,7 +243,7 @@ const retrasos = [
   {
     "puerto": "EE. UU. · LA/Long Beach",
     "tiempo": "10 / 11 días · 24 nov.",
-    "estado": "Permanencia ferroviaria media; verificar citas por Thanksgiving."
+    "estado": "Dato histórico de permanencia ferroviaria; solicitar actualización al operador."
   },
   {
     "puerto": "Europa · Róterdam",
@@ -276,9 +286,9 @@ const retrasos = [
     "estado": "Acumulación de carga y restricciones interiores; recuperación gradual."
   },
   {
-    "puerto": "EE. UU. · Nueva York / Charleston",
-    "tiempo": "27 nov. · reaperturas",
-    "estado": "Horarios diferenciados tras el festivo; confirmar acceso y citas."
+    "puerto": "EE. UU. · Nueva York / Nueva Jersey",
+    "tiempo": "30 nov. · equipo limitado",
+    "estado": "Escasez de vacíos; confirmar citas y disponibilidad."
   }
 ];
 // Imágenes de portada ilustrativas; no representan necesariamente los incidentes del día.
@@ -452,7 +462,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 27 DE NOVIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">No se dispone de tiempos en vivo comparables en todos los puertos. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 30 DE NOVIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">No se dispone de tiempos en vivo comparables en todos los puertos. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -563,7 +573,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: viernes 27 de noviembre de 2026. Fuentes: SC Ports, OOCL, Maersk, Kuehne+Nagel, Drewry, ContainerSignal y prensa local. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: lunes 30 de noviembre de 2026. Fuentes: CAPUFE (vía prensa), ASEMTRA (vía Atlántico Hoy), Kukla, Maersk y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
