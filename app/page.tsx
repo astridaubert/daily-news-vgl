@@ -4,8 +4,20 @@ import Image from "next/image";
 const brief = {
   "fecha": "lunes 30 de noviembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto. Prioridades: interrupción del transporte de contenedores en Las Palmas, incidencias carreteras en México y escasez de equipos vacíos en Nueva York y Nueva Jersey. Anticipar reservas y revisar los recargos anunciados para diciembre.",
+  "subtitulo": "Riesgo global medio-alto. Prioridades: riesgo de restricciones fronterizas entre Chile y Argentina por condiciones meteorológicas, incidencias carreteras en México e interrupción del transporte de contenedores en Las Palmas. Monitorear también la disponibilidad de equipos en Nueva York y Nueva Jersey y los recargos de diciembre.",
   "noticias": [
+    {
+      "region": "CHILE · TRANSPORTE TERRESTRE INTERNACIONAL",
+      "modo": "MEDIA-ALTA · CONECTIVIDAD FRONTERIZA",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
+      "bandera": "https://flagcdn.com/w40/cl.png",
+      "titular": "Chile–Argentina: riesgo de cierres fronterizos por condiciones meteorológicas",
+      "dato": "El aviso logístico del 30 de noviembre advierte sobre posibles cierres recurrentes de pasos fronterizos entre Chile y Argentina debido a condiciones meteorológicas adversas. La continuidad del transporte terrestre transandino depende de las condiciones de cada cruce. No se ha confirmado un cierre generalizado ni de un paso específico al momento de esta actualización.",
+      "impacto": "Posibles demoras en el transporte internacional de mercancías, reprogramación de entregas y mayores tiempos de espera en frontera.",
+      "accion": "Confirmar el estado oficial del paso fronterizo con las autoridades y el transportista antes de cada despacho; contemplar flexibilidad en los tiempos de tránsito.",
+      "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
+    },
     {
       "region": "MÉXICO · AUTOTRANSPORTE",
       "modo": "MEDIA-ALTA · TRANSPORTE TERRESTRE",
@@ -29,30 +41,13 @@ const brief = {
       "accion": "Confirmar disponibilidad de transporte local, condiciones de retiro y días libres con terminal y naviera.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
-    },
-    {
-      "region": "EE. UU. · TRANSPORTE MARÍTIMO",
-      "modo": "MEDIA-ALTA · EQUIPOS",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/ba/New_York_container_terminal_%28Staten_Island%29_north_gate.jpg",
-      "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "Nueva York y Nueva Jersey: disponibilidad limitada de contenedores vacíos",
-      "dato": "La actualización operativa del 30 nov. señala escasez de contenedores vacíos en Nueva York y Nueva Jersey. En Oakland se informa una ligera mejora en condiciones de reserva; persisten riesgos de cambios de itinerario y capacidad en servicios de largo recorrido.",
-      "impacto": "Posibles demoras en asignación de equipo, carga y salida de exportaciones.",
-      "accion": "Solicitar confirmación de equipo y reservar citas de retiro y carga con anticipación.",
-      "fotoCredito": "Imagen de archivo: Jim.henderson / Wikimedia Commons · CC0",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:New_York_container_terminal_(Staten_Island)_north_gate.jpg"
     }
   ],
   "vigilancia": [
     {
-      "titulo": "Chile y Argentina | Frontera",
-      "bandera": "https://flagcdn.com/w40/cl.png",
-      "texto": "Aviso del 30 nov. anticipa cierres recurrentes por meteorología adversa; confirmar operación del paso fronterizo antes del despacho. https://kbl.kukla-spedition.com/news/information-update-2026"
-    },
-    {
       "titulo": "EE. UU. | Nueva York y Nueva Jersey",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "Aviso del 30 nov.: disponibilidad reducida de contenedores vacíos. https://kbl.kukla-spedition.com/news/information-update-2026"
+      "texto": "La actualización operativa del 30 nov. señala escasez de contenedores vacíos en Nueva York y Nueva Jersey. En Oakland se informa una ligera mejora en condiciones de reserva; persisten riesgos de cambios de itinerario y capacidad en servicios de largo recorrido. Posibles demoras en asignación de equipo, carga y salida de exportaciones. Solicitar confirmación de equipo y reservar citas de retiro y carga con anticipación. https://kbl.kukla-spedition.com/news/information-update-2026"
     },
     {
       "titulo": "España | Las Palmas",
@@ -213,6 +208,7 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "Chile–Argentina: validar condiciones meteorológicas y estado oficial del paso fronterizo antes de despachar carga internacional.",
     "Las Palmas: confirmar alternativas de transporte terrestre, días libres y condiciones de entrega; Reino Unido: validar citas y devolución de vacíos.",
     "México: confirmar restricciones carreteras vigentes y coordinar contingencias con transportistas.",
     "Brasil: confirmar resultado de la audiencia del 26 y disponibilidad de unidades; no asumir reanudación de huelga.",
