@@ -1,18 +1,18 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 2 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 3 DICIEMBRE 2026
 const brief = {
-  "fecha": "miércoles 2 de diciembre de 2026",
+  "fecha": "jueves 3 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: medidas laborales anunciadas en puertos franceses, incidencias carreteras en México y presión logística en Reino Unido e Irlanda. Las Palmas aplaza su paro; vigilar la recuperación y los cambios de itinerarios por Suez.",
+  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: huelga de remolcadores en Francia, paro general anunciado en Italia y verificación de corredores carreteros en México. Vigilar conexiones europeas, capacidad de fin de año y recargos marítimos.",
   "noticias": [
     {
       "region": "FRANCIA · TRANSPORTE MARÍTIMO",
       "modo": "ALTA · RIESGO DE DEMORAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "titular": "Francia: huelga de remolcadores anunciada del 2 al 5 de diciembre",
-      "dato": "El informe portuario del 1 de diciembre advierte de acciones laborales previstas que podrían afectar Le Havre, Marsella y Fos-sur-Mer. No implica cierre general de los puertos. Fuente: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026",
+      "titular": "Francia: huelga de remolcadores en curso",
+      "dato": "Reportes del 3 de diciembre confirman el inicio de la huelga el día 2. Se anticipan afectaciones hasta el 5 de diciembre, con posibilidad de extensión; no implica cierre general de todos los puertos. Fuente: https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/",
       "impacto": "Posibles cambios de escalas y demoras en maniobras de buques.",
       "accion": "Confirmar ventanas de atraque y alternativas con naviera y terminal.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
@@ -24,21 +24,21 @@ const brief = {
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
       "titular": "México: incidencias en corredores carreteros",
-      "dato": "El reporte del 2 de diciembre registra restricciones en corredores de Veracruz, Guanajuato, Oaxaca y México–Puebla, entre otros. Su vigencia cambia durante la jornada. Fuente: https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/",
+      "dato": "El último reporte consultado, del 2 de diciembre, registró incidencias en Veracruz, Guanajuato, Oaxaca y otros corredores. No se confirma que continúen activas hoy. Fuente: https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/",
       "impacto": "Posibles retrasos en conexiones industriales y portuarias.",
       "accion": "Validar condiciones de tránsito con CAPUFE y el transportista antes de cada despacho.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
     },
     {
-      "region": "EUROPA · REINO UNIDO E IRLANDA",
-      "modo": "MEDIA-ALTA · CONGESTIÓN",
+      "region": "ITALIA · TRANSPORTE INTERMODAL",
+      "modo": "ALTA · RIESGO DE DEMORAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/gb.png",
-      "titular": "Reino Unido e Irlanda: recuperación gradual de la red logística",
-      "dato": "Maersk informa hoy que persisten acumulaciones de carga tras retrasos marítimos, mal tiempo y afectaciones ferroviarias, con presión sobre almacenamiento interior. Fuente: https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december",
-      "impacto": "Menor flexibilidad para retiros, entregas y conexiones intermodales.",
-      "accion": "Reservar transporte con anticipación y confirmar ETA y disponibilidad de citas.",
+      "bandera": "https://flagcdn.com/w40/it.png",
+      "titular": "Italia: paro general previsto para el 4 de diciembre",
+      "dato": "Kuehne+Nagel informa que la convocatoria ferroviaria, incluida carga, abarca desde las 21:00 del 3 de diciembre hasta las 21:00 del 4 (hora local). Fuente: https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port",
+      "impacto": "Posibles demoras en conexiones ferroviarias, portuarias y entregas interiores.",
+      "accion": "Confirmar servicios efectivos y evaluar alternativas con operadores.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     }
@@ -52,7 +52,12 @@ const brief = {
     {
       "titulo": "Asia–Europa | Canal de Suez",
       "bandera": "",
-      "texto": "Maersk confirma hoy la transición anunciada de tres servicios Gemini a Suez. No supone normalización de todas las rutas. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
+      "texto": "Maersk informó el 2 dic. sobre la transición anunciada de tres servicios Gemini a Suez. No supone normalización de todas las rutas. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
+    },
+    {
+      "titulo": "Europa | Reino Unido e Irlanda",
+      "bandera": "https://flagcdn.com/w40/gb.png",
+      "texto": "Maersk informó el 2 dic. de presión sobre conexiones interiores; validar citas y almacenamiento. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
     },
     {
       "titulo": "Europa | Carga aérea",
@@ -62,7 +67,7 @@ const brief = {
     {
       "titulo": "Europa | Italia",
       "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Obras ferroviarias hasta marzo de 2027 pueden afectar conexiones interiores. https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026"
+      "texto": "Paro general previsto el 4 dic.; convocatoria ferroviaria desde la noche del 3 dic. https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port"
     },
     {
       "titulo": "Asia | China y conexiones",
@@ -107,7 +112,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "2–5 dic.: acción laboral anunciada en Francia. 31 ene. 2027: fecha hasta la cual se aplaza el paro de Las Palmas."
+      "texto": "2–5 dic.: huelga de remolcadores en Francia, posible extensión. 3–4 dic.: convocatoria ferroviaria en Italia. 4 dic.: paro general italiano. 31 ene. 2027: fecha hasta la cual se aplaza el paro de Las Palmas."
     }
   ],
   "metricas": [
@@ -154,13 +159,14 @@ const brief = {
   ],
   "recomendaciones": [
     "Francia: confirmar escalas y disponibilidad de maniobras durante las acciones laborales anunciadas.",
+    "Italia: confirmar disponibilidad ferroviaria y portuaria ante el paro anunciado del 3–4 dic.",
     "México: validar incidencias carreteras con el transportista y autoridades.",
     "Las Palmas: verificar recuperación de citas y retiros tras el acuerdo.",
     "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
     "Asia–Europa: confirmar itinerario efectivo y ETA con naviera durante la transición a Suez.",
     "Carga aérea: reservar capacidad para embarques críticos de diciembre.",
     "Revalidar recargos y cotizaciones; las referencias Drewry del 26 nov. no son tarifas all-in.",
-    "Fuentes: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026 · https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december · https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/ · https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html · https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/"
+    "Fuentes: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026 · https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december · https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/ · https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html · https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/ · https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/ · https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port"
   ]
 };
 const retrasos = [
@@ -172,7 +178,7 @@ const retrasos = [
   {
     "puerto": "Francia · Le Havre",
     "tiempo": "2.33 días · 1 dic.",
-    "estado": "Espera media de buques; acciones laborales anunciadas."
+    "estado": "Espera media de buques al 1 dic.; huelga iniciada el 2 dic."
   },
   {
     "puerto": "EE. UU. · LA/Long Beach",
@@ -386,7 +392,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 2 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Datos portuarios del informe del 1 de diciembre, salvo indicación distinta. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 3 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Datos portuarios del informe del 1 de diciembre, salvo indicación distinta. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -497,7 +503,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: miércoles 2 de diciembre de 2026. Fuentes: Transporte.mx, ASEMTRA (vía Atlántico Hoy), Kuehne+Nagel, Maersk, SEKO y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: jueves 3 de diciembre de 2026. Fuentes: Transporte.mx, ASEMTRA (vía Atlántico Hoy), Kuehne+Nagel, Maersk, SEKO, HGV Ireland y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
