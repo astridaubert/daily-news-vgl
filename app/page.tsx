@@ -12,7 +12,7 @@ const brief = {
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/in.png",
       "titular": "India: niebla densa amenaza conexiones con Delhi",
-      "dato": "El IMD reportó visibilidad inferior a 50 metros en puntos de Punjab y Haryana. Prevé niebla en Punjab, Haryana, Chandigarh y Delhi hasta el 5 de diciembre y en Uttar Pradesh el día 4. Fuentes: https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2004-12-2026.pdf · https://mausam.imd.gov.in/imd_latest/contents/subdivisionwise-warning_mc.php?id=17",
+      "dato": "El IMD reportó visibilidad inferior a 50 metros en puntos de Punjab y Haryana. Prevé niebla en Punjab, Haryana, Chandigarh y Delhi hasta el 5 de diciembre y en Uttar Pradesh el día 4.",
       "impacto": "Posibles demoras en recolecciones, traslados hacia el aeropuerto de Delhi y conexiones ferroviarias o aéreas. No se confirma cierre general del aeropuerto.",
       "accion": "Confirmar recolección, tiempos de tránsito y vuelo con los operadores; contemplar margen adicional.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
@@ -24,7 +24,7 @@ const brief = {
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/eu.png",
       "titular": "Huelgas presionan las conexiones portuarias y ferroviarias",
-      "dato": "El informe de Everstream del 4 de diciembre advierte riesgos por las acciones laborales francesas y la convocatoria general italiana de hoy, que incluye sectores marítimos, portuarios y ferroviarios. Fuente: https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/",
+      "dato": "El informe de Everstream del 4 de diciembre advierte riesgos por las acciones laborales francesas y la convocatoria general italiana de hoy, que incluye sectores marítimos, portuarios y ferroviarios.",
       "impacto": "Riesgo de retrasos en escalas, conexiones ferroviarias y entregas interiores; no implica cierre generalizado.",
       "accion": "Confirmar servicios efectivos con navieras, terminales y operadores ferroviarios.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
@@ -36,7 +36,7 @@ const brief = {
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
       "titular": "México: afectaciones en corredores industriales",
-      "dato": "Los reportes del 4 de diciembre señalan incidencias en México–Querétaro, Chamapa–Lechería y Guadalajara–Colima. Las condiciones cambian durante la jornada. Fuente: https://www.ejecentral.com.mx/nuestro-eje/carreteras-cerradas-hoy-4-de-diciembre-accidentes-afectan-la-mexico-queretaro-y-otras-autopistas",
+      "dato": "Los reportes del 4 de diciembre señalan incidencias en México–Querétaro, Chamapa–Lechería y Guadalajara–Colima. Las condiciones cambian durante la jornada.",
       "impacto": "Posibles retrasos en conexiones industriales y portuarias.",
       "accion": "Validar condiciones de tránsito con CAPUFE y el transportista antes de cada despacho.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
@@ -47,47 +47,47 @@ const brief = {
     {
       "titulo": "Mercado marítimo | Tarifas y capacidad",
       "bandera": "",
-      "texto": "Drewry registra un alza semanal del 7% en su WCI al 3 dic., impulsada por Asia–Europa. Para las semanas 50 a 1 prevé 37 salidas canceladas de 723 programadas. https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry · https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry"
+      "texto": "Drewry registra un alza semanal del 7% en su WCI al 3 dic., impulsada por Asia–Europa. Para las semanas 50 a 1 prevé 37 salidas canceladas de 723 programadas."
     },
     {
       "titulo": "España | Las Palmas",
       "bandera": "https://flagcdn.com/w40/es.png",
-      "texto": "Acuerdo del 1 dic.: paro aplazado hasta el 31 de enero de 2027. Confirmar recuperación de retiros y entregas. https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html"
+      "texto": "Acuerdo del 1 dic.: paro aplazado hasta el 31 de enero de 2027. Confirmar recuperación de retiros y entregas."
     },
     {
       "titulo": "Asia–Europa | Canal de Suez",
       "bandera": "",
-      "texto": "Maersk informó el 2 dic. sobre la transición anunciada de tres servicios Gemini a Suez. No supone normalización de todas las rutas. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
+      "texto": "Maersk informó el 2 dic. sobre la transición anunciada de tres servicios Gemini a Suez. No supone normalización de todas las rutas."
     },
     {
       "titulo": "Europa | Reino Unido e Irlanda",
       "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Maersk informó el 2 dic. de presión sobre conexiones interiores; validar citas y almacenamiento. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
+      "texto": "Maersk informó el 2 dic. de presión sobre conexiones interiores; validar citas y almacenamiento."
     },
     {
       "titulo": "Europa | Carga aérea",
       "bandera": "https://flagcdn.com/w40/eu.png",
-      "texto": "Maersk advierte capacidad ajustada para diciembre por demanda estacional y tecnológica. Reservar embarques críticos con anticipación. https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december"
+      "texto": "Maersk advierte capacidad ajustada para diciembre por demanda estacional y tecnológica. Reservar embarques críticos con anticipación."
     },
     {
       "titulo": "Europa | Italia",
       "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Convocatoria ferroviaria del 3 al 4 dic.; confirmar operación y recuperación tras el paro. https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/"
+      "texto": "Convocatoria ferroviaria del 3 al 4 dic.; confirmar operación y recuperación tras el paro."
     },
     {
       "titulo": "Asia | China y conexiones",
       "bandera": "https://flagcdn.com/w40/cn.png",
-      "texto": "Reporte del 1 dic.: condiciones invernales y presión de patios en varios puertos asiáticos. https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/"
+      "texto": "Reporte del 1 dic.: condiciones invernales y presión de patios en varios puertos asiáticos."
     },
     {
       "titulo": "India | Nhava Sheva",
       "bandera": "https://flagcdn.com/w40/in.png",
-      "texto": "Persisten restricciones de capacidad terminal según informe del 1 dic. https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026"
+      "texto": "Persisten restricciones de capacidad terminal según informe del 1 dic."
     },
     {
       "titulo": "Colombia | Cartagena",
       "bandera": "https://flagcdn.com/w40/co.png",
-      "texto": "Riesgo de demoras en conexiones feeder por incidencias intermodales. https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026"
+      "texto": "Riesgo de demoras en conexiones feeder por incidencias intermodales."
     },
     {
       "titulo": "Chile | Cruces internacionales",
@@ -107,7 +107,7 @@ const brief = {
     {
       "titulo": "EE. UU. | Costa Oeste",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "El reporte al 1 dic. indica permanencia ferroviaria de 11 días en Los Ángeles y 12 en Long Beach. https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026"
+      "texto": "El reporte al 1 dic. indica permanencia ferroviaria de 11 días en Los Ángeles y 12 en Long Beach."
     },
     {
       "titulo": "Asia–LatAm | Recargos",
@@ -171,8 +171,7 @@ const brief = {
     "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
     "Asia–Europa: confirmar itinerario efectivo y ETA con naviera durante la transición a Suez.",
     "Carga aérea: reservar capacidad para embarques críticos de diciembre.",
-    "Revalidar recargos y cotizaciones; las referencias Drewry del 3 dic. no son tarifas all-in.",
-    "Fuentes: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026 · https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december · https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/ · https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html · https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/ · https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/ · https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port · https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2004-12-2026.pdf · https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/ · https://www.ejecentral.com.mx/nuestro-eje/carreteras-cerradas-hoy-4-de-diciembre-accidentes-afectan-la-mexico-queretaro-y-otras-autopistas · https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
+    "Revalidar recargos y cotizaciones; las referencias Drewry del 3 dic. no son tarifas all-in."
   ]
 };
 const retrasos = [
@@ -509,7 +508,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: viernes 4 de diciembre de 2026. Fuentes: Transporte.mx, ASEMTRA (vía Atlántico Hoy), Kuehne+Nagel, Maersk, SEKO, HGV Ireland, IMD, Everstream, Eje Central y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: viernes 4 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
