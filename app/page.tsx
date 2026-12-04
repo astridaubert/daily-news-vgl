@@ -1,20 +1,32 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 3 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 4 DICIEMBRE 2026
 const brief = {
-  "fecha": "jueves 3 de diciembre de 2026",
+  "fecha": "viernes 4 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: huelga de remolcadores en Francia, paro general anunciado en Italia y verificación de corredores carreteros en México. Vigilar conexiones europeas, capacidad de fin de año y recargos marítimos.",
+  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: niebla densa en el norte de India, huelgas en Francia e Italia y afectaciones carreteras en México. El índice marítimo global sube 7% semanal; anticipar capacidad y revisar cotizaciones.",
   "noticias": [
     {
-      "region": "FRANCIA · TRANSPORTE MARÍTIMO",
+      "region": "INDIA · TRANSPORTE TERRESTRE Y AÉREO",
+      "modo": "ALTA · VISIBILIDAD REDUCIDA",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
+      "bandera": "https://flagcdn.com/w40/in.png",
+      "titular": "India: niebla densa amenaza conexiones con Delhi",
+      "dato": "El IMD reportó visibilidad inferior a 50 metros en puntos de Punjab y Haryana. Prevé niebla en Punjab, Haryana, Chandigarh y Delhi hasta el 5 de diciembre y en Uttar Pradesh el día 4. Fuentes: https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2004-12-2026.pdf · https://mausam.imd.gov.in/imd_latest/contents/subdivisionwise-warning_mc.php?id=17",
+      "impacto": "Posibles demoras en recolecciones, traslados hacia el aeropuerto de Delhi y conexiones ferroviarias o aéreas. No se confirma cierre general del aeropuerto.",
+      "accion": "Confirmar recolección, tiempos de tránsito y vuelo con los operadores; contemplar margen adicional.",
+      "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
+    },
+    {
+      "region": "EUROPA · FRANCIA E ITALIA",
       "modo": "ALTA · RIESGO DE DEMORAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/fr.png",
-      "titular": "Francia: huelga de remolcadores en curso",
-      "dato": "Reportes del 3 de diciembre confirman el inicio de la huelga el día 2. Se anticipan afectaciones hasta el 5 de diciembre, con posibilidad de extensión; no implica cierre general de todos los puertos. Fuente: https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/",
-      "impacto": "Posibles cambios de escalas y demoras en maniobras de buques.",
-      "accion": "Confirmar ventanas de atraque y alternativas con naviera y terminal.",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "titular": "Huelgas presionan las conexiones portuarias y ferroviarias",
+      "dato": "El informe de Everstream del 4 de diciembre advierte riesgos por las acciones laborales francesas y la convocatoria general italiana de hoy, que incluye sectores marítimos, portuarios y ferroviarios. Fuente: https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/",
+      "impacto": "Riesgo de retrasos en escalas, conexiones ferroviarias y entregas interiores; no implica cierre generalizado.",
+      "accion": "Confirmar servicios efectivos con navieras, terminales y operadores ferroviarios.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
@@ -23,27 +35,20 @@ const brief = {
       "modo": "MEDIA-ALTA · TRANSPORTE TERRESTRE",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "México: incidencias en corredores carreteros",
-      "dato": "El último reporte consultado, del 2 de diciembre, registró incidencias en Veracruz, Guanajuato, Oaxaca y otros corredores. No se confirma que continúen activas hoy. Fuente: https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/",
+      "titular": "México: afectaciones en corredores industriales",
+      "dato": "Los reportes del 4 de diciembre señalan incidencias en México–Querétaro, Chamapa–Lechería y Guadalajara–Colima. Las condiciones cambian durante la jornada. Fuente: https://www.ejecentral.com.mx/nuestro-eje/carreteras-cerradas-hoy-4-de-diciembre-accidentes-afectan-la-mexico-queretaro-y-otras-autopistas",
       "impacto": "Posibles retrasos en conexiones industriales y portuarias.",
       "accion": "Validar condiciones de tránsito con CAPUFE y el transportista antes de cada despacho.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
-    },
-    {
-      "region": "ITALIA · TRANSPORTE INTERMODAL",
-      "modo": "ALTA · RIESGO DE DEMORAS",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/it.png",
-      "titular": "Italia: paro general previsto para el 4 de diciembre",
-      "dato": "Kuehne+Nagel informa que la convocatoria ferroviaria, incluida carga, abarca desde las 21:00 del 3 de diciembre hasta las 21:00 del 4 (hora local). Fuente: https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port",
-      "impacto": "Posibles demoras en conexiones ferroviarias, portuarias y entregas interiores.",
-      "accion": "Confirmar servicios efectivos y evaluar alternativas con operadores.",
-      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Mercado marítimo | Tarifas y capacidad",
+      "bandera": "",
+      "texto": "Drewry registra un alza semanal del 7% en su WCI al 3 dic., impulsada por Asia–Europa. Para las semanas 50 a 1 prevé 37 salidas canceladas de 723 programadas. https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry · https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry"
+    },
     {
       "titulo": "España | Las Palmas",
       "bandera": "https://flagcdn.com/w40/es.png",
@@ -67,7 +72,7 @@ const brief = {
     {
       "titulo": "Europa | Italia",
       "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Paro general previsto el 4 dic.; convocatoria ferroviaria desde la noche del 3 dic. https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port"
+      "texto": "Convocatoria ferroviaria del 3 al 4 dic.; confirmar operación y recuperación tras el paro. https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/"
     },
     {
       "titulo": "Asia | China y conexiones",
@@ -112,34 +117,34 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "2–5 dic.: huelga de remolcadores en Francia, posible extensión. 3–4 dic.: convocatoria ferroviaria en Italia. 4 dic.: paro general italiano. 31 ene. 2027: fecha hasta la cual se aplaza el paro de Las Palmas."
+      "texto": "4 dic.: paro general italiano. 4–5 dic.: alerta de niebla en el norte de India. 2–5 dic.: periodo anunciado de huelga francesa. 7 dic.–10 ene.: periodo de vigilancia de salidas canceladas. 31 ene. 2027: aplazamiento del paro de Las Palmas."
     }
   ],
   "metricas": [
     {
       "indicador": "Shanghai–Los Ángeles",
-      "valor": "US$6,437",
-      "tendencia": "por FEU · −8% semanal · Drewry 26 nov."
+      "valor": "US$6,696",
+      "tendencia": "por FEU · +4% semanal · Drewry 3 dic."
     },
     {
       "indicador": "Shanghai–Nueva York",
-      "valor": "US$7,615",
-      "tendencia": "por FEU · −7% semanal · Drewry 26 nov."
+      "valor": "US$7,405",
+      "tendencia": "por FEU · −3% semanal · Drewry 3 dic."
     },
     {
       "indicador": "Shanghai–Róterdam",
-      "valor": "US$3,485",
-      "tendencia": "por FEU · estable según Drewry · Drewry 26 nov."
+      "valor": "US$3,994",
+      "tendencia": "por FEU · +15% semanal · Drewry 3 dic."
     },
     {
       "indicador": "Shanghai–Génova",
-      "valor": "US$4,802",
-      "tendencia": "por FEU · +8% semanal · Drewry 26 nov."
+      "valor": "US$5,577",
+      "tendencia": "por FEU · +16% semanal · Drewry 3 dic."
     },
     {
       "indicador": "Drewry WCI global",
-      "valor": "US$4,032",
-      "tendencia": "por FEU · −3% semanal · Drewry 26 nov."
+      "valor": "US$4,308",
+      "tendencia": "por FEU · +7% semanal · Drewry 3 dic."
     },
     {
       "indicador": "LA / Long Beach · ferrocarril",
@@ -158,6 +163,7 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "India: confirmar condiciones de visibilidad, recolección y vuelo antes de comprometer tiempos de entrega.",
     "Francia: confirmar escalas y disponibilidad de maniobras durante las acciones laborales anunciadas.",
     "Italia: confirmar disponibilidad ferroviaria y portuaria ante el paro anunciado del 3–4 dic.",
     "México: validar incidencias carreteras con el transportista y autoridades.",
@@ -165,8 +171,8 @@ const brief = {
     "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
     "Asia–Europa: confirmar itinerario efectivo y ETA con naviera durante la transición a Suez.",
     "Carga aérea: reservar capacidad para embarques críticos de diciembre.",
-    "Revalidar recargos y cotizaciones; las referencias Drewry del 26 nov. no son tarifas all-in.",
-    "Fuentes: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026 · https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december · https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/ · https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html · https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/ · https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/ · https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port"
+    "Revalidar recargos y cotizaciones; las referencias Drewry del 3 dic. no son tarifas all-in.",
+    "Fuentes: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026 · https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december · https://transporte.mx/accidentes-y-bloqueos-en-carreteras-en-mexico/ · https://www.atlanticohoy.com/economia/acuerdo-en-el-puerto-de-las-palmas-los-transportistas-aplazan-el-paro-hasta-el-31-de-enero_1570954_102.html · https://www.sekologistics.com/hk-en/resources/asia-supply-chain-weather-center-live-port-freight-updates/ · https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/ · https://mykn.kuehne-nagel.com/news/article/italy-general-strike-threatens-rail-and-port · https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2004-12-2026.pdf · https://www.everstream.ai/risk-centers/french-and-italian-strikes-risk-port-and-freight-delays/ · https://www.ejecentral.com.mx/nuestro-eje/carreteras-cerradas-hoy-4-de-diciembre-accidentes-afectan-la-mexico-queretaro-y-otras-autopistas · https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
   ]
 };
 const retrasos = [
@@ -392,7 +398,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 3 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Datos portuarios del informe del 1 de diciembre, salvo indicación distinta. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 4 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Datos portuarios del informe del 1 de diciembre, salvo indicación distinta. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -503,7 +509,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: jueves 3 de diciembre de 2026. Fuentes: Transporte.mx, ASEMTRA (vía Atlántico Hoy), Kuehne+Nagel, Maersk, SEKO, HGV Ireland y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: viernes 4 de diciembre de 2026. Fuentes: Transporte.mx, ASEMTRA (vía Atlántico Hoy), Kuehne+Nagel, Maersk, SEKO, HGV Ireland, IMD, Everstream, Eje Central y Drewry. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
