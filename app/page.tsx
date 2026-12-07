@@ -4,7 +4,7 @@ import Image from "next/image";
 const brief = {
   "fecha": "lunes 7 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: huelgas en Francia e Italia, suspensión temporal de importaciones aéreas de carga seca en Guarulhos y restricciones próximas para carga sobredimensionada en México. Continúa la vigilancia de la capacidad marítima y las operaciones de fin de año.",
+  "subtitulo": "Riesgo global medio-alto. Prioridades: huelgas en Francia e Italia, suspensión temporal de importaciones aéreas de carga seca en Guarulhos y restricciones próximas para carga sobredimensionada en México. Continúa la vigilancia de la capacidad marítima y las operaciones de fin de año.",
   "noticias": [
     {
       "region": "EUROPA · FRANCIA E ITALIA",
