@@ -4,20 +4,8 @@ import Image from "next/image";
 const brief = {
   "fecha": "lunes 7 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: recuperación portuaria en Sudáfrica tras un incidente cibernético, conflictos laborales en Europa y afectaciones al autotransporte mexicano. Continúa la vigilancia por niebla en India y presión sobre tarifas marítimas.",
+  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: huelgas en Francia e Italia, suspensión temporal de importaciones aéreas de carga seca en Guarulhos y restricciones próximas para carga sobredimensionada en México. Continúa la vigilancia de la capacidad marítima y las operaciones de fin de año.",
   "noticias": [
-    {
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "region": "SUDÁFRICA · TRANSPORTE MARÍTIMO",
-      "modo": "ALTA · RECUPERACIÓN OPERATIVA",
-      "bandera": "https://flagcdn.com/w40/za.png",
-      "titular": "Transnet declara fuerza mayor tras incidente cibernético",
-      "dato": "El 6 de diciembre Transnet declaró fuerza mayor por una interrupción que afectó cinco terminales de contenedores. El 7 de diciembre se informó que esperaba recuperar la operación durante el lunes; la normalización efectiva debe confirmarse. Durban Gateway opera con un sistema distinto y no resultó afectada por el incidente.",
-      "impacto": "Posibles retrasos en maniobras, liberaciones y entregas durante la recuperación.",
-      "accion": "Confirmar disponibilidad de terminal, citas y ETA con la naviera antes de programar movimientos."
-    },
     {
       "region": "EUROPA · FRANCIA E ITALIA",
       "modo": "ALTA · RIESGO DE DEMORAS",
@@ -31,19 +19,41 @@ const brief = {
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
-      "region": "MÉXICO · AUTOTRANSPORTE",
-      "modo": "MEDIA-ALTA · TRANSPORTE TERRESTRE",
+      "region": "BRASIL · TRANSPORTE AÉREO",
+      "modo": "ALTA · RESTRICCIÓN CONFIRMADA",
+      "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
+      "bandera": "https://flagcdn.com/w40/br.png",
+      "titular": "Guarulhos suspende la recepción de carga seca internacional",
+      "dato": "Del 7 al 11 de diciembre (UTC), el aeropuerto de São Paulo–Guarulhos suspende temporalmente las llegadas de carga seca internacional de importación. El aviso aeronáutico contempla condiciones específicas para comercio electrónico y carga en tránsito.",
+      "impacto": "Riesgo de reprogramaciones, acumulación de carga y demoras en entregas de importación. No es un cierre total del aeropuerto.",
+      "accion": "Confirmar aceptación de carga con la aerolínea y evaluar aeropuertos alternativos para embarques urgentes.",
+      "fotoCredito": "Imagen ilustrativa de aviación",
+      "fotoUrl": "https://unsplash.com/"
+    },
+    {
+      "region": "MÉXICO · CARGA DE PROYECTOS",
+      "modo": "ALTA · RESTRICCIONES PROGRAMADAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "México: incidencias carreteras afectan conexiones regionales",
-      "dato": "Los reportes del 7 de diciembre indican congestión en Acatzingo–Ciudad Mendoza, reducción de carriles en Magdalena–Nogales y cierre por daños en infraestructura en la carretera Mexicali–Laguna de Chapala.",
-      "impacto": "Posibles demoras en conexiones industriales y fronterizas; no se confirma un bloqueo nacional de transportistas.",
-      "accion": "Verificar el estado actualizado con autoridades y transportistas antes de despachar.",
+      "titular": "México restringirá la circulación de carga sobredimensionada por vacaciones",
+      "dato": "La SICT establece horarios especiales del 11 de diciembre al 6 de enero de 2027 para transporte especializado de objetos indivisibles de gran peso o volumen y grúas industriales en vías federales, con días de restricción y excepciones específicas.",
+      "impacto": "Puede modificar ventanas de entrega de maquinaria, equipos industriales y carga de proyectos. No se trata de una prohibición general para todo el autotransporte.",
+      "accion": "Revisar el calendario oficial, permisos y excepciones aplicables; ajustar despachos y citas de entrega antes del 11 de diciembre.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Sudáfrica | Recuperación de terminales",
+      "bandera": "https://flagcdn.com/w40/za.png",
+      "texto": "El 6 de diciembre Transnet declaró fuerza mayor por una interrupción que afectó cinco terminales de contenedores. El 7 de diciembre se informó que esperaba recuperar la operación durante el lunes; la normalización efectiva debe confirmarse. Durban Gateway opera con un sistema distinto y no resultó afectada por el incidente."
+    },
+    {
+      "titulo": "México | Incidencias carreteras",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "Los reportes del 7 de diciembre indican congestión en Acatzingo–Ciudad Mendoza, reducción de carriles en Magdalena–Nogales y cierre por daños en infraestructura en la carretera Mexicali–Laguna de Chapala."
+    },
     {
       "titulo": "India | Niebla y conexiones con Delhi",
       "bandera": "https://flagcdn.com/w40/in.png",
@@ -127,7 +137,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "7 dic.: paro de carga terrestre anunciado en Italia. 8 dic.: fin previsto de la extensión del paro francés. 7 dic.–10 ene.: vigilancia de salidas canceladas. 18 dic.: nuevas acciones laborales anunciadas en Italia. 31 ene. 2027: fecha de aplazamiento del paro de Las Palmas."
+      "texto": "7 dic.: paro de carga terrestre anunciado en Italia. 8 dic.: fin previsto de la extensión del paro francés. 7 dic.–10 ene.: vigilancia de salidas canceladas. 18 dic.: nuevas acciones laborales anunciadas en Italia. 31 ene. 2027: fecha de aplazamiento del paro de Las Palmas. 7–11 dic.: restricción de carga seca de importación en GRU. 11 dic.–6 ene.: calendario especial de carga sobredimensionada en México."
     }
   ],
   "metricas": [
@@ -173,6 +183,8 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "Brasil: confirmar aceptación de carga seca de importación en GRU y evaluar alternativas durante la restricción.",
+    "México: programar carga de proyectos conforme al aviso de la SICT vigente desde el 11 dic.",
     "Sudáfrica: confirmar recuperación efectiva de terminales, liberación de carga y ETA.",
     "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
     "Francia: verificar escalas y maniobras ante la extensión reportada del paro de remolcadores.",
