@@ -1,32 +1,32 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 4 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 7 DICIEMBRE 2026
 const brief = {
-  "fecha": "viernes 4 de diciembre de 2026",
+  "fecha": "lunes 7 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: niebla densa en el norte de India, huelgas en Francia e Italia y afectaciones carreteras en México. El índice marítimo global sube 7% semanal; anticipar capacidad y revisar cotizaciones.",
+  "subtitulo": "Riesgo global medio-alto (evaluación editorial). Prioridades: recuperación portuaria en Sudáfrica tras un incidente cibernético, conflictos laborales en Europa y afectaciones al autotransporte mexicano. Continúa la vigilancia por niebla en India y presión sobre tarifas marítimas.",
   "noticias": [
     {
-      "region": "INDIA · TRANSPORTE TERRESTRE Y AÉREO",
-      "modo": "ALTA · VISIBILIDAD REDUCIDA",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
-      "bandera": "https://flagcdn.com/w40/in.png",
-      "titular": "India: niebla densa amenaza conexiones con Delhi",
-      "dato": "El IMD reportó visibilidad inferior a 50 metros en puntos de Punjab y Haryana. Prevé niebla en Punjab, Haryana, Chandigarh y Delhi hasta el 5 de diciembre y en Uttar Pradesh el día 4.",
-      "impacto": "Posibles demoras en recolecciones, traslados hacia el aeropuerto de Delhi y conexiones ferroviarias o aéreas. No se confirma cierre general del aeropuerto.",
-      "accion": "Confirmar recolección, tiempos de tránsito y vuelo con los operadores; contemplar margen adicional.",
-      "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "region": "SUDÁFRICA · TRANSPORTE MARÍTIMO",
+      "modo": "ALTA · RECUPERACIÓN OPERATIVA",
+      "bandera": "https://flagcdn.com/w40/za.png",
+      "titular": "Transnet declara fuerza mayor tras incidente cibernético",
+      "dato": "El 6 de diciembre Transnet declaró fuerza mayor por una interrupción que afectó cinco terminales de contenedores. El 7 de diciembre se informó que esperaba recuperar la operación durante el lunes; la normalización efectiva debe confirmarse. Durban Gateway opera con un sistema distinto y no resultó afectada por el incidente.",
+      "impacto": "Posibles retrasos en maniobras, liberaciones y entregas durante la recuperación.",
+      "accion": "Confirmar disponibilidad de terminal, citas y ETA con la naviera antes de programar movimientos."
     },
     {
       "region": "EUROPA · FRANCIA E ITALIA",
       "modo": "ALTA · RIESGO DE DEMORAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Huelgas presionan las conexiones portuarias y ferroviarias",
-      "dato": "El informe de Everstream del 4 de diciembre advierte riesgos por las acciones laborales francesas y la convocatoria general italiana de hoy, que incluye sectores marítimos, portuarios y ferroviarios.",
-      "impacto": "Riesgo de retrasos en escalas, conexiones ferroviarias y entregas interiores; no implica cierre generalizado.",
-      "accion": "Confirmar servicios efectivos con navieras, terminales y operadores ferroviarios.",
+      "titular": "Francia e Italia: nuevas presiones laborales sobre la carga",
+      "dato": "El 7 de diciembre se reportó la extensión del paro de remolcadores franceses hasta el 8 de diciembre. En Italia se anunció un paro de autotransporte de carga general para el 7 de diciembre.",
+      "impacto": "Posibles demoras en escalas, retiros y entregas terrestres; el alcance varía por operador.",
+      "accion": "Validar escalas, servicios de remolque y disponibilidad de transporte terrestre.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
@@ -35,19 +35,29 @@ const brief = {
       "modo": "MEDIA-ALTA · TRANSPORTE TERRESTRE",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "México: afectaciones en corredores industriales",
-      "dato": "Los reportes del 4 de diciembre señalan incidencias en México–Querétaro, Chamapa–Lechería y Guadalajara–Colima. Las condiciones cambian durante la jornada.",
-      "impacto": "Posibles retrasos en conexiones industriales y portuarias.",
-      "accion": "Validar condiciones de tránsito con CAPUFE y el transportista antes de cada despacho.",
+      "titular": "México: incidencias carreteras afectan conexiones regionales",
+      "dato": "Los reportes del 7 de diciembre indican congestión en Acatzingo–Ciudad Mendoza, reducción de carriles en Magdalena–Nogales y cierre por daños en infraestructura en la carretera Mexicali–Laguna de Chapala.",
+      "impacto": "Posibles demoras en conexiones industriales y fronterizas; no se confirma un bloqueo nacional de transportistas.",
+      "accion": "Verificar el estado actualizado con autoridades y transportistas antes de despachar.",
       "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
     }
   ],
   "vigilancia": [
     {
+      "titulo": "India | Niebla y conexiones con Delhi",
+      "bandera": "https://flagcdn.com/w40/in.png",
+      "texto": "El IMD mantiene alerta por niebla densa para Haryana, Chandigarh y Delhi el 7 dic. Confirmar recolecciones y vuelos; no se confirma cierre general del aeropuerto."
+    },
+    {
+      "titulo": "Europa | Patios portuarios",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "texto": "Hapag-Lloyd, semana 50: ocupación de patios de 85–90% en PSA 913 (Amberes) y 80–85% en RWG (Róterdam). Revisar citas y tiempos libres."
+    },
+    {
       "titulo": "Mercado marítimo | Tarifas y capacidad",
       "bandera": "",
-      "texto": "Drewry registra un alza semanal del 7% en su WCI al 3 dic., impulsada por Asia–Europa. Para las semanas 50 a 1 prevé 37 salidas canceladas de 723 programadas."
+      "texto": "Drewry: WCI de US$4,308 por FEU al 3 dic. (+7% semanal). El informe del 4 dic. prevé 37 salidas canceladas de 723 programadas entre el 7 dic. y el 10 ene."
     },
     {
       "titulo": "España | Las Palmas",
@@ -62,7 +72,7 @@ const brief = {
     {
       "titulo": "Europa | Reino Unido e Irlanda",
       "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Maersk informó el 2 dic. de presión sobre conexiones interiores; validar citas y almacenamiento."
+      "texto": "Reporte de semana 50: Hapag-Lloyd indica ocupación de patios de 70–75% en Southampton y 75–80% en London Gateway."
     },
     {
       "titulo": "Europa | Carga aérea",
@@ -72,7 +82,7 @@ const brief = {
     {
       "titulo": "Europa | Italia",
       "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Convocatoria ferroviaria del 3 al 4 dic.; confirmar operación y recuperación tras el paro."
+      "texto": "Paro de autotransporte anunciado para el 7 dic.; nuevas acciones previstas el 18 dic. Validar disponibilidad con operadores."
     },
     {
       "titulo": "Asia | China y conexiones",
@@ -82,7 +92,7 @@ const brief = {
     {
       "titulo": "India | Nhava Sheva",
       "bandera": "https://flagcdn.com/w40/in.png",
-      "texto": "Persisten restricciones de capacidad terminal según informe del 1 dic."
+      "texto": "Última referencia disponible: espera de buques de 2.56 días al 1 dic.; revalidar con terminal."
     },
     {
       "titulo": "Colombia | Cartagena",
@@ -117,7 +127,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "4 dic.: paro general italiano. 4–5 dic.: alerta de niebla en el norte de India. 2–5 dic.: periodo anunciado de huelga francesa. 7 dic.–10 ene.: periodo de vigilancia de salidas canceladas. 31 ene. 2027: aplazamiento del paro de Las Palmas."
+      "texto": "7 dic.: paro de carga terrestre anunciado en Italia. 8 dic.: fin previsto de la extensión del paro francés. 7 dic.–10 ene.: vigilancia de salidas canceladas. 18 dic.: nuevas acciones laborales anunciadas en Italia. 31 ene. 2027: fecha de aplazamiento del paro de Las Palmas."
     }
   ],
   "metricas": [
@@ -163,9 +173,10 @@ const brief = {
     }
   ],
   "recomendaciones": [
-    "India: confirmar condiciones de visibilidad, recolección y vuelo antes de comprometer tiempos de entrega.",
-    "Francia: confirmar escalas y disponibilidad de maniobras durante las acciones laborales anunciadas.",
-    "Italia: confirmar disponibilidad ferroviaria y portuaria ante el paro anunciado del 3–4 dic.",
+    "Sudáfrica: confirmar recuperación efectiva de terminales, liberación de carga y ETA.",
+    "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
+    "Francia: verificar escalas y maniobras ante la extensión reportada del paro de remolcadores.",
+    "Italia: validar disponibilidad de autotransporte por el paro anunciado del 7 dic. y nuevas acciones del 18 dic.",
     "México: validar incidencias carreteras con el transportista y autoridades.",
     "Las Palmas: verificar recuperación de citas y retiros tras el acuerdo.",
     "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
@@ -176,6 +187,11 @@ const brief = {
 };
 const retrasos = [
   {
+    "puerto": "Sudáfrica · Transnet",
+    "tiempo": "6–7 dic. · fuerza mayor",
+    "estado": "Recuperación anunciada; confirmar operación efectiva de cada terminal."
+  },
+  {
     "puerto": "España · Las Palmas",
     "tiempo": "1 dic. · acuerdo",
     "estado": "Paro aplazado; confirmar recuperación."
@@ -183,7 +199,7 @@ const retrasos = [
   {
     "puerto": "Francia · Le Havre",
     "tiempo": "2.33 días · 1 dic.",
-    "estado": "Espera media de buques al 1 dic.; huelga iniciada el 2 dic."
+    "estado": "Espera histórica al 1 dic.; extensión del paro de remolcadores reportada hasta el 8 dic."
   },
   {
     "puerto": "EE. UU. · LA/Long Beach",
@@ -213,7 +229,7 @@ const retrasos = [
   {
     "puerto": "Sudáfrica · Durban",
     "tiempo": "8 días · 1 dic.",
-    "estado": "Espera media de buques."
+    "estado": "Espera histórica al 1 dic., anterior al incidente cibernético; no refleja recuperación actual."
   },
   {
     "puerto": "Colombia · Cartagena",
@@ -224,6 +240,16 @@ const retrasos = [
     "puerto": "México · Manzanillo / Lázaro Cárdenas",
     "tiempo": "Revalidar",
     "estado": "Sin dato nuevo verificado en esta edición."
+  },
+  {
+    "puerto": "Bélgica · Amberes PSA 913",
+    "tiempo": "85–90% · semana 50",
+    "estado": "Ocupación de patio, no tiempo de espera."
+  },
+  {
+    "puerto": "Países Bajos · Róterdam RWG",
+    "tiempo": "80–85% · semana 50",
+    "estado": "Ocupación de patio, no tiempo de espera."
   }
 ];
 // Imágenes de portada ilustrativas; no representan necesariamente los incidentes del día.
@@ -397,7 +423,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 4 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Datos portuarios del informe del 1 de diciembre, salvo indicación distinta. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 7 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–7 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -508,7 +534,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: viernes 4 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: lunes 7 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
