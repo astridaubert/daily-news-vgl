@@ -1,20 +1,20 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 7 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 8 DICIEMBRE 2026
 const brief = {
-  "fecha": "lunes 7 de diciembre de 2026",
+  "fecha": "martes 8 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Riesgo global medio-alto. Prioridades: huelgas en Francia e Italia, suspensión temporal de importaciones aéreas de carga seca en Guarulhos y restricciones próximas para carga sobredimensionada en México. Continúa la vigilancia de la capacidad marítima y las operaciones de fin de año.",
+  "subtitulo": "Prioridades: votación sobre la continuidad del paro de remolcadores en Francia, restricciones de carga aérea en Guarulhos y transición de servicios marítimos entre Asia y la costa este de Sudamérica. Continúa la vigilancia de las operaciones de fin de año.",
   "noticias": [
     {
-      "region": "EUROPA · FRANCIA E ITALIA",
+      "region": "EUROPA · FRANCIA",
       "modo": "ALTA · RIESGO DE DEMORAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Francia e Italia: nuevas presiones laborales sobre la carga",
-      "dato": "El 7 de diciembre se reportó la extensión del paro de remolcadores franceses hasta el 8 de diciembre. En Italia se anunció un paro de autotransporte de carga general para el 7 de diciembre.",
-      "impacto": "Posibles demoras en escalas, retiros y entregas terrestres; el alcance varía por operador.",
-      "accion": "Validar escalas, servicios de remolque y disponibilidad de transporte terrestre.",
+      "titular": "Francia: remolcadores votan hoy sobre la continuidad del paro",
+      "dato": "El 8 de diciembre está prevista una votación sobre la continuidad de la huelga iniciada el 2 de diciembre. En Marsella-Fos existen avisos de paro que podrían extenderse más allá de hoy. Aún no se confirma el resultado.",
+      "impacto": "Posibles cambios de escala y demoras en maniobras portuarias, conexiones y entregas.",
+      "accion": "Confirmar escalas y disponibilidad de remolque con la naviera antes de comprometer entregas.",
       "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
@@ -31,28 +31,38 @@ const brief = {
       "fotoUrl": "https://unsplash.com/"
     },
     {
-      "region": "MÉXICO · CARGA DE PROYECTOS",
-      "modo": "ALTA · RESTRICCIONES PROGRAMADAS",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freight_truck_as_seen_on_highway.jpg",
-      "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "México restringirá la circulación de carga sobredimensionada por vacaciones",
-      "dato": "La SICT establece horarios especiales del 11 de diciembre al 6 de enero de 2027 para transporte especializado de objetos indivisibles de gran peso o volumen y grúas industriales en vías federales, con días de restricción y excepciones específicas.",
-      "impacto": "Puede modificar ventanas de entrega de maquinaria, equipos industriales y carga de proyectos. No se trata de una prohibición general para todo el autotransporte.",
-      "accion": "Revisar el calendario oficial, permisos y excepciones aplicables; ajustar despachos y citas de entrega antes del 11 de diciembre.",
-      "fotoCredito": "Imagen ilustrativa: Soulful sunshine · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Freight_truck_as_seen_on_highway.jpg"
+      "region": "ASIA · SUDAMÉRICA",
+      "modo": "MEDIA · CAMBIO DE SERVICIOS",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "bandera": "",
+      "titular": "Asia–Sudamérica: transición de servicios marítimos en diciembre",
+      "dato": "Maersk informó el 8 de diciembre que la última salida desde Shanghai bajo el esquema conjunto actual está prevista para hoy. También reportó presión operativa temporal en el sur de Brasil por condiciones de patios, accesos, clima y congestión.",
+      "impacto": "Posibles ajustes de itinerarios, conexiones y disponibilidad de espacio.",
+      "accion": "Revalidar itinerarios, reservas y fechas de llegada con la naviera.",
+      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     }
   ],
   "vigilancia": [
     {
+      "titulo": "México | Carga sobredimensionada",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "La SICT establece horarios especiales del 11 de diciembre al 6 de enero de 2027 para transporte especializado de objetos indivisibles de gran peso o volumen y grúas industriales en vías federales, con días de restricción y excepciones específicas. Revisar el calendario oficial, permisos y excepciones aplicables; ajustar despachos y citas de entrega antes del 11 de diciembre."
+    },
+    {
+      "titulo": "Perú | Feriados nacionales",
+      "bandera": "https://flagcdn.com/w40/pe.png",
+      "texto": "El 8 y 9 de diciembre son feriados nacionales. Confirmar horarios de atención, citas y disponibilidad de servicios con cada operador."
+    },
+    {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "El 6 de diciembre Transnet declaró fuerza mayor por una interrupción que afectó cinco terminales de contenedores. El 7 de diciembre se informó que esperaba recuperar la operación durante el lunes; la normalización efectiva debe confirmarse. Durban Gateway opera con un sistema distinto y no resultó afectada por el incidente."
+      "texto": "Transnet comunicó el 7 de diciembre que concluyeron los trabajos de recuperación del sistema NAVIS. Confirmar la normalización de cada terminal y los tiempos de atención de la carga acumulada."
     },
     {
       "titulo": "México | Incidencias carreteras",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Los reportes del 7 de diciembre indican congestión en Acatzingo–Ciudad Mendoza, reducción de carriles en Magdalena–Nogales y cierre por daños en infraestructura en la carretera Mexicali–Laguna de Chapala."
+      "texto": "Últimos reportes del 7 de diciembre: incidencias en Acatzingo–Ciudad Mendoza, Magdalena–Nogales y Mexicali–Laguna de Chapala. Confirmar estado vigente antes del despacho."
     },
     {
       "titulo": "India | Niebla y conexiones con Delhi",
@@ -137,7 +147,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "7 dic.: paro de carga terrestre anunciado en Italia. 8 dic.: fin previsto de la extensión del paro francés. 7 dic.–10 ene.: vigilancia de salidas canceladas. 18 dic.: nuevas acciones laborales anunciadas en Italia. 31 ene. 2027: fecha de aplazamiento del paro de Las Palmas. 7–11 dic.: restricción de carga seca de importación en GRU. 11 dic.–6 ene.: calendario especial de carga sobredimensionada en México."
+      "texto": "8 dic.: votación sobre continuidad del paro francés y transición de servicios Asia–Sudamérica. 8–9 dic.: feriados en Perú. 7–11 dic.: restricción de carga seca en GRU. 11 dic.–6 ene.: calendario especial de carga sobredimensionada en México. 18 dic.: acciones laborales anunciadas en Italia."
     }
   ],
   "metricas": [
@@ -183,11 +193,12 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "Asia–Sudamérica: revalidar itinerarios y reservas ante la transición de servicios.",
     "Brasil: confirmar aceptación de carga seca de importación en GRU y evaluar alternativas durante la restricción.",
     "México: programar carga de proyectos conforme al aviso de la SICT vigente desde el 11 dic.",
-    "Sudáfrica: confirmar recuperación efectiva de terminales, liberación de carga y ETA.",
+    "Sudáfrica: confirmar normalización operativa y atención de carga acumulada tras la recuperación del sistema.",
     "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
-    "Francia: verificar escalas y maniobras ante la extensión reportada del paro de remolcadores.",
+    "Francia: confirmar resultado de la votación y escalas afectadas.",
     "Italia: validar disponibilidad de autotransporte por el paro anunciado del 7 dic. y nuevas acciones del 18 dic.",
     "México: validar incidencias carreteras con el transportista y autoridades.",
     "Las Palmas: verificar recuperación de citas y retiros tras el acuerdo.",
@@ -201,7 +212,7 @@ const retrasos = [
   {
     "puerto": "Sudáfrica · Transnet",
     "tiempo": "6–7 dic. · fuerza mayor",
-    "estado": "Recuperación anunciada; confirmar operación efectiva de cada terminal."
+    "estado": "Recuperación del sistema confirmada el 7 dic.; validar atención de carga acumulada."
   },
   {
     "puerto": "España · Las Palmas",
@@ -435,7 +446,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 7 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–7 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 8 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–8 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -546,7 +557,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: lunes 7 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: martes 8 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
