@@ -33,14 +33,14 @@ const brief = {
     {
       "region": "ASIA · SUDAMÉRICA",
       "modo": "MEDIA · CAMBIO DE SERVICIOS",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
       "bandera": "",
       "titular": "Asia–Sudamérica: transición de servicios marítimos en diciembre",
       "dato": "Maersk informó el 8 de diciembre que la última salida desde Shanghai bajo el esquema conjunto actual está prevista para hoy. También reportó presión operativa temporal en el sur de Brasil por condiciones de patios, accesos, clima y congestión.",
       "impacto": "Posibles ajustes de itinerarios, conexiones y disponibilidad de espacio.",
       "accion": "Revalidar itinerarios, reservas y fechas de llegada con la naviera.",
-      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
+      "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
   ],
   "vigilancia": [
