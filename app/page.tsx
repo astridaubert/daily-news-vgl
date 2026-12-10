@@ -1,21 +1,21 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 9 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 10 DICIEMBRE 2026
 const brief = {
-  "fecha": "miércoles 9 de diciembre de 2026",
+  "fecha": "jueves 10 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: suspensión condicionada del paro de remolcadores en Francia, restricciones vigentes de carga aérea en Guarulhos y preparación del transporte especializado en México para el calendario de fin de año.",
+  "subtitulo": "Prioridades: alcance del criterio de IVA en retornos virtuales IMMEX en México, restricciones de importación aérea en Guarulhos y recuperación parcial de terminales en Sudáfrica. Seguimiento a Francia, Panamá y capacidad de fin de año.",
   "noticias": [
     {
-      "region": "EUROPA · FRANCIA",
-      "modo": "ALTA · RECUPERACIÓN OPERATIVA",
+      "region": "MÉXICO · COMERCIO EXTERIOR",
+      "modo": "ALTA · REVISIÓN FISCAL",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Francia: remolcadores suspenden temporalmente la huelga",
-      "dato": "Tras seis días de movilización, los trabajadores suspendieron el paro el 8 de diciembre tras recibir compromisos del Gobierno francés. El conflicto sigue abierto y existe riesgo de nuevas acciones desde el 15 de diciembre.",
-      "impacto": "Posibles demoras residuales por acumulación de buques y ajustes de escalas.",
-      "accion": "Confirmar recuperación de maniobras, ventanas de atraque y ETA con la naviera.",
-      "fotoCredito": "Archivo: AgainErick · CC BY-SA 4.0 · recorte",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "titular": "IMMEX: qué implica el llamado doble IVA en retornos virtuales",
+      "dato": "La SCJN resolvió el 7 de diciembre que, en determinadas operaciones de retorno virtual, el adquirente mexicano debe retener el IVA por la compra a un residente extranjero sin establecimiento permanente, además del IVA por importación definitiva. Index precisó que el fallo analiza operaciones V5 bajo reglas de 2012–2018, no las transferencias habituales V1 ni todas las exportaciones físicas.",
+      "impacto": "Posible presión de liquidez y necesidad de revisar el tratamiento fiscal de operaciones específicas. No es un nuevo impuesto generalizado ni implica necesariamente un costo definitivo del 32%.",
+      "accion": "Revisar pedimentos, contratos, acreditamientos y alcance del criterio con especialistas fiscales y aduaneros.",
+      "fotoCredito": "Imagen ilustrativa de comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
@@ -24,26 +24,51 @@ const brief = {
       "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
       "bandera": "https://flagcdn.com/w40/br.png",
       "titular": "Guarulhos suspende la recepción de carga seca internacional",
-      "dato": "Continúa la suspensión temporal de llegadas de carga seca internacional de importación a Guarulhos hasta el 11 de diciembre a las 23:59 UTC. La reapertura prevista está sujeta a normalización operativa. Confirmar excepciones y capacidad de aeropuertos alternativos.",
+      "dato": "La suspensión de recepción de carga seca internacional de importación continúa hasta el 11 de diciembre. La reapertura se prevé para el 12; reportes del 10 de diciembre indican un límite posterior de 500 toneladas diarias de importación. Confirmar aplicación con el operador.",
       "impacto": "Riesgo de reprogramaciones, acumulación de carga y demoras en entregas de importación. No es un cierre total del aeropuerto.",
-      "accion": "Confirmar aceptación de carga con la aerolínea y evaluar aeropuertos alternativos para embarques urgentes.",
+      "accion": "Confirmar aceptación, cupos y alternativas con aerolínea y agente de carga antes del embarque.",
       "fotoCredito": "Imagen ilustrativa de aviación",
       "fotoUrl": "https://unsplash.com/"
     },
     {
-      "region": "ASIA · SUDAMÉRICA",
-      "modo": "MEDIA · CAMBIO DE SERVICIOS",
+      "region": "SUDÁFRICA · PUERTOS",
+      "modo": "ALTA · RECUPERACIÓN PARCIAL",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
-      "bandera": "",
-      "titular": "Asia–Sudamérica: transición de servicios marítimos en diciembre",
-      "dato": "Maersk informó el 8 de diciembre sobre la última salida prevista desde Shanghai bajo el esquema conjunto anterior y presión operativa temporal en el sur de Brasil. Confirmar la ejecución de los nuevos itinerarios.",
-      "impacto": "Posibles ajustes de itinerarios, conexiones y disponibilidad de espacio.",
-      "accion": "Revalidar itinerarios, reservas y fechas de llegada con la naviera.",
+      "bandera": "https://flagcdn.com/w40/za.png",
+      "titular": "Transnet retoma operaciones con capacidad limitada",
+      "dato": "Según la actualización del 8 de diciembre difundida el 10, las terminales de contenedores volvieron a atender buques a aproximadamente 70% de capacidad tras el incidente informático. La fuerza mayor continúa vigente.",
+      "impacto": "Persisten riesgos de acumulación de carga, demoras y limitaciones en servicios digitales.",
+      "accion": "Confirmar disponibilidad de citas, retiro de carga y ETA con terminal y naviera.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Francia | Remolcadores",
+      "bandera": "https://flagcdn.com/w40/fr.png",
+      "texto": "Paro suspendido el 8 de diciembre; reunión técnica prevista el 14 y nuevo aviso de huelga desde el 15. Confirmar recuperación de escalas."
+    },
+    {
+      "titulo": "Panamá | Calado Neopanamax",
+      "bandera": "https://flagcdn.com/w40/pa.png",
+      "texto": "La Autoridad del Canal anunció un máximo de 14.94 m (49 pies) desde el 27 de diciembre por bajas precipitaciones. Verificar límites de carga con naviera."
+    },
+    {
+      "titulo": "Filipinas | Manila",
+      "bandera": "https://flagcdn.com/w40/ph.png",
+      "texto": "Reporte del 10 dic.: contenedores llenos de importación ocupan aproximadamente 73% del patio de MICT, frente a una distribución de diseño de 55%. Posibles dificultades para devolución de vacíos."
+    },
+    {
+      "titulo": "Asia–Sudamérica | Servicios marítimos",
+      "bandera": "",
+      "texto": "Maersk informó el 8 de diciembre sobre la última salida prevista desde Shanghai bajo el esquema conjunto anterior y presión operativa temporal en el sur de Brasil. Confirmar la ejecución de los nuevos itinerarios."
+    },
+    {
+      "titulo": "Global | Riesgo climático",
+      "bandera": "",
+      "texto": "El ITF publicó el 10 dic. una alerta sobre posibles efectos de un El Niño muy fuerte en redes marítimas, aéreas y terrestres. Es una advertencia de riesgo, no una confirmación de cierres."
+    },
     {
       "titulo": "México | Carga sobredimensionada",
       "bandera": "https://flagcdn.com/w40/mx.png",
@@ -52,12 +77,12 @@ const brief = {
     {
       "titulo": "Perú | Feriados nacionales",
       "bandera": "https://flagcdn.com/w40/pe.png",
-      "texto": "Hoy, 9 de diciembre, se conmemora la Batalla de Ayacucho. Confirmar horarios de atención y citas; la actividad administrativa habitual se retoma el 10 de diciembre según cada operador."
+      "texto": "Concluyeron los feriados del 8 y 9 de diciembre. Confirmar normalización de citas y atención con cada operador."
     },
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "Transnet comunicó el 7 de diciembre que concluyeron los trabajos de recuperación del sistema NAVIS. Confirmar la normalización de cada terminal y los tiempos de atención de la carga acumulada."
+      "texto": "Actualización del 8 dic. difundida el 10: atención de buques a aproximadamente 70% de capacidad; continúa fuerza mayor. Verificar cada terminal."
     },
     {
       "titulo": "México | Incidencias carreteras",
@@ -147,7 +172,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "9 dic.: feriado en Perú. Hasta 11 dic.: restricción de carga seca en GRU. 11 dic.–6 ene.: calendario especial de carga sobredimensionada en México. Desde 15 dic.: riesgo de reanudación del paro francés. 18 dic.: acciones laborales anunciadas en Italia."
+      "texto": "11 dic.: fin previsto de suspensión GRU e inicio de calendario especial SICT. 12 dic.: reapertura prevista GRU con cupos. 14 dic.: reunión técnica Francia. 15 dic.: nuevo aviso de paro francés. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
     }
   ],
   "metricas": [
@@ -190,9 +215,27 @@ const brief = {
       "indicador": "Sudáfrica · Durban",
       "valor": "8 días",
       "tendencia": "Espera media de buques · informe 1 dic."
+    },
+    {
+      "indicador": "Transnet · capacidad operativa",
+      "valor": "≈70%",
+      "tendencia": "Actualización 8 dic. difundida 10 dic."
+    },
+    {
+      "indicador": "Manila · patio de importación",
+      "valor": "73%",
+      "tendencia": "Reporte 10 dic. · contenedores llenos"
+    },
+    {
+      "indicador": "Panamá · calado Neopanamax",
+      "valor": "14.94 m",
+      "tendencia": "Desde 27 dic. · aviso ACP"
     }
   ],
   "recomendaciones": [
+    "México: revisar operaciones IMMEX V5 con asesores fiscales; no extrapolar el fallo a todas las exportaciones.",
+    "Panamá: verificar restricciones de peso y calado para tránsitos desde el 27 dic.",
+    "Manila: confirmar devolución de vacíos y citas de retiro.",
     "Asia–Sudamérica: revalidar itinerarios y reservas ante la transición de servicios.",
     "Brasil: confirmar aceptación de carga seca de importación en GRU y evaluar alternativas durante la restricción.",
     "México: programar carga de proyectos conforme al aviso de la SICT vigente desde el 11 dic.",
@@ -211,8 +254,8 @@ const brief = {
 const retrasos = [
   {
     "puerto": "Sudáfrica · Transnet",
-    "tiempo": "6–7 dic. · fuerza mayor",
-    "estado": "Recuperación del sistema confirmada el 7 dic.; validar atención de carga acumulada."
+    "tiempo": "8 dic. · ≈70% capacidad",
+    "estado": "Recuperación parcial de operaciones; fuerza mayor vigente según actualización del 8 dic."
   },
   {
     "puerto": "España · Las Palmas",
@@ -446,7 +489,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 9 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–9 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 10 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–10 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -557,7 +600,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: miércoles 9 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: jueves 10 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
