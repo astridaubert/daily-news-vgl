@@ -4,17 +4,17 @@ import Image from "next/image";
 const brief = {
   "fecha": "viernes 11 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: inicio de restricciones para carga especializada en México, último día previsto de suspensión de carga seca en Guarulhos y afectaciones terrestres en Los Ángeles y Long Beach. Seguimiento a la recuperación de Róterdam, Sudáfrica y capacidad marítima de fin de año.",
+  "subtitulo": "Prioridades: nuevas tarifas marítimas Asia–Europa, presión de capacidad aérea en Brasil y seguimiento al acuerdo laboral y congestión ferroviaria de Los Ángeles y Long Beach. En México ya aplica el calendario especial de carga sobredimensionada.",
   "noticias": [
     {
-      "region": "MÉXICO · TRANSPORTE ESPECIALIZADO",
-      "modo": "ALTA · RESTRICCIÓN VIGENTE",
+      "region": "ASIA · EUROPA",
+      "modo": "ALTA · TARIFAS MARÍTIMAS",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "Entra en vigor el calendario de carga sobredimensionada",
-      "dato": "Desde hoy y hasta el 6 de enero de 2027 rige el calendario especial de la SICT para grúas industriales y equipos con permiso especial de transporte de objetos indivisibles de gran peso o volumen en vías federales. El 11, 12 y 13 de diciembre son fechas de restricción, sujetas a las excepciones oficiales.",
-      "impacto": "Posibles ajustes de programación para proyectos industriales; no es una prohibición general del transporte de carga.",
-      "accion": "Revisar permisos, excepciones y ventanas autorizadas con el transportista antes de confirmar despachos.",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "titular": "Las tarifas Asia–Europa vuelven a subir",
+      "dato": "Drewry publicó el 10 de diciembre un índice global de US$4,358 por contenedor de 40 pies (+1% semanal). Shanghai–Róterdam subió 6% y Shanghai–Génova 4%, mientras Shanghai–Los Ángeles bajó 3%.",
+      "impacto": "La demanda y la congestión europea mantienen presión sobre costos y disponibilidad de espacio.",
+      "accion": "Revalidar cotizaciones, vigencia y espacio antes de cerrar embarques de diciembre.",
       "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
@@ -24,21 +24,21 @@ const brief = {
       "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
       "bandera": "https://flagcdn.com/w40/br.png",
       "titular": "Guarulhos: último día previsto de suspensión de carga seca",
-      "dato": "La suspensión de recepción de carga seca internacional de importación está prevista hasta hoy, 11 de diciembre. La reapertura del 12 sigue pendiente de confirmación operativa; reportes del 10 indican un posible límite de 500 toneladas diarias de importación.",
+      "dato": "La suspensión de recepción de carga seca internacional de importación en GRU está prevista hasta hoy a las 23:59 UTC. La reapertura del 12 de diciembre aún requiere confirmación. Reportes del 9 de diciembre señalan presión adicional sobre Viracopos y costos de transporte aéreo.",
       "impacto": "Riesgo de reprogramaciones, acumulación de carga y demoras en entregas de importación. No es un cierre total del aeropuerto.",
-      "accion": "Confirmar aceptación, cupos y alternativas con aerolínea y agente de carga antes del embarque.",
+      "accion": "Confirmar aceptación y capacidad con la aerolínea; verificar alternativas VCP, GIG y SJK según cada embarque.",
       "fotoCredito": "Imagen ilustrativa de aviación",
       "fotoUrl": "https://unsplash.com/"
     },
     {
       "region": "EE. UU. · COSTA OESTE",
-      "modo": "ALTA · AFECTACIÓN TERRESTRE",
+      "modo": "ALTA · SEGUIMIENTO LABORAL Y FERROVIARIO",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "Los Ángeles y Long Beach: lluvias afectan conexiones terrestres",
-      "dato": "El informe operativo del 9 de diciembre señala inundaciones y cierres viales en el sur de California que afectan el transporte hacia y desde ambos puertos. Las terminales permanecían operativas según ese reporte; confirmar condiciones actuales.",
-      "impacto": "Posibles demoras en retiros, entregas y disponibilidad de transporte terrestre.",
-      "accion": "Revalidar citas, disponibilidad de camiones y tiempos de entrega con los operadores.",
+      "titular": "Los Ángeles y Long Beach: ratificación laboral pendiente y presión ferroviaria",
+      "dato": "El reporte publicado el 11 de diciembre da seguimiento a la votación del acuerdo provisional que evitó la huelga de vigilantes portuarios. No se ha verificado su resultado. Datos del 30 de noviembre al 1 de diciembre indican que 36.9% de los contenedores de importación destinados a ferrocarril llevaba al menos nueve días en terminal.",
+      "impacto": "Persisten riesgos de demoras en conexiones interiores aun sin paro portuario.",
+      "accion": "Validar tiempos ferroviarios, citas y días libres; confirmar el resultado de la votación con operadores.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
@@ -82,7 +82,7 @@ const brief = {
     {
       "titulo": "México | Carga sobredimensionada",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Desde hoy y hasta el 6 de enero de 2027 rige el calendario especial de la SICT para grúas industriales y equipos con permiso especial de transporte de objetos indivisibles de gran peso o volumen en vías federales. El 11, 12 y 13 de diciembre son fechas de restricción, sujetas a las excepciones oficiales."
+      "texto": "Desde hoy hasta el 6 ene. aplica el calendario especial SICT para grúas industriales y transporte especializado con permiso; el 11, 12 y 13 dic. son fechas de restricción, con excepciones oficiales. No aplica como prohibición general de carga pesada."
     },
     {
       "titulo": "Perú | Feriados nacionales",
@@ -92,7 +92,7 @@ const brief = {
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "Actualización del 8 dic. difundida el 10: atención de buques a aproximadamente 70% de capacidad; continúa fuerza mayor. Verificar cada terminal."
+      "texto": "La recuperación de acceso de clientes a NAVIS está prevista para el 11 dic., sujeta a comprobaciones finales según aviso del 9 dic. No se confirma normalización integral."
     },
     {
       "titulo": "México | Incidencias carreteras",
@@ -112,7 +112,7 @@ const brief = {
     {
       "titulo": "Mercado marítimo | Tarifas y capacidad",
       "bandera": "",
-      "texto": "Drewry: WCI de US$4,308 por FEU al 3 dic. (+7% semanal). El informe del 4 dic. prevé 37 salidas canceladas de 723 programadas entre el 7 dic. y el 10 ene."
+      "texto": "Drewry, 10 dic.: WCI US$4,358 por FEU (+1%); Asia–Europa al alza y Shanghai–Los Ángeles a la baja. El informe del 4 dic. anticipaba 37 cancelaciones de 723 salidas hasta el 10 ene."
     },
     {
       "titulo": "España | Las Palmas",
@@ -172,7 +172,7 @@ const brief = {
     {
       "titulo": "EE. UU. | Costa Oeste",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "Reporte del 9 dic.: afectaciones viales por lluvias e inundaciones; puertos operativos según el informe. Revalidar condiciones de transporte interior."
+      "texto": "El reporte publicado el 11 de diciembre da seguimiento a la votación del acuerdo provisional que evitó la huelga de vigilantes portuarios. No se ha verificado su resultado. Datos del 30 de noviembre al 1 de diciembre indican que 36.9% de los contenedores de importación destinados a ferrocarril llevaba al menos nueve días en terminal."
     },
     {
       "titulo": "Asia–LatAm | Recargos",
@@ -182,34 +182,39 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "11 dic.: inicio de calendario especial SICT y fin previsto de suspensión GRU. 12 dic.: reapertura prevista GRU, pendiente de confirmación. 14 dic.: reunión técnica Francia. 15 dic.: riesgo de nuevas acciones francesas. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
+      "texto": "11 dic.: inicio calendario SICT, fin previsto de suspensión GRU y recuperación prevista de acceso NAVIS. 12 dic.: reapertura prevista GRU. 14 dic.: reunión técnica Francia. 15 dic.: riesgo de nuevas acciones francesas. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
     }
   ],
   "metricas": [
     {
       "indicador": "Shanghai–Los Ángeles",
-      "valor": "US$6,696",
-      "tendencia": "por FEU · +4% semanal · Drewry 3 dic."
+      "valor": "US$6,523",
+      "tendencia": "por FEU · −3% semanal · Drewry 10 dic."
     },
     {
       "indicador": "Shanghai–Nueva York",
-      "valor": "US$7,405",
-      "tendencia": "por FEU · −3% semanal · Drewry 3 dic."
+      "valor": "US$7,386",
+      "tendencia": "por FEU · estable · Drewry 10 dic."
     },
     {
       "indicador": "Shanghai–Róterdam",
-      "valor": "US$3,994",
-      "tendencia": "por FEU · +15% semanal · Drewry 3 dic."
+      "valor": "US$4,244",
+      "tendencia": "por FEU · +6% semanal · Drewry 10 dic."
     },
     {
       "indicador": "Shanghai–Génova",
-      "valor": "US$5,577",
-      "tendencia": "por FEU · +16% semanal · Drewry 3 dic."
+      "valor": "US$5,793",
+      "tendencia": "por FEU · +4% semanal · Drewry 10 dic."
     },
     {
       "indicador": "Drewry WCI global",
-      "valor": "US$4,308",
-      "tendencia": "por FEU · +7% semanal · Drewry 3 dic."
+      "valor": "US$4,358",
+      "tendencia": "por FEU · +1% semanal · Drewry 10 dic."
+    },
+    {
+      "indicador": "Drewry · Intra-Asia",
+      "valor": "US$1,525",
+      "tendencia": "por FEU · +1% semanal · 10 dic."
     },
     {
       "indicador": "LA / Long Beach · ferrocarril",
@@ -243,6 +248,8 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "Asia–Europa: revalidar tarifas y espacio ante el incremento de precios del 10 dic.",
+    "Costa Oeste EE. UU.: confirmar resultado de ratificación laboral y tiempos ferroviarios.",
     "EE. UU.: confirmar citas y capacidad terrestre en Los Ángeles y Long Beach.",
     "Róterdam: comprobar recuperación de accesos y terminales antes de comprometer entregas.",
     "México: revisar operaciones IMMEX V5 con asesores fiscales; no extrapolar el fallo a todas las exportaciones.",
@@ -260,7 +267,7 @@ const brief = {
     "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
     "Asia–Europa: confirmar itinerario efectivo y ETA con naviera durante la transición a Suez.",
     "Carga aérea: reservar capacidad para embarques críticos de diciembre.",
-    "Revalidar recargos y cotizaciones; las referencias Drewry del 3 dic. no son tarifas all-in."
+    "Revalidar recargos y cotizaciones; las referencias Drewry del 10 dic. no son tarifas all-in."
   ]
 };
 const retrasos = [
@@ -282,7 +289,7 @@ const retrasos = [
   {
     "puerto": "EE. UU. · LA/Long Beach",
     "tiempo": "11 / 12 días · 1 dic.",
-    "estado": "Permanencia ferroviaria histórica al 1 dic.; informe del 9 dic. señala afectaciones terrestres por lluvias, no cierre portuario."
+    "estado": "Permanencia histórica al 1 dic.; 36.9% de importaciones destinadas a ferrocarril llevaba nueve días o más según datos del 30 nov.–1 dic. Ratificación laboral pendiente de verificación."
   },
   {
     "puerto": "EE. UU. · Houston",
