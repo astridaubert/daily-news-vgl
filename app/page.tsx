@@ -1,21 +1,21 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 10 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 11 DICIEMBRE 2026
 const brief = {
-  "fecha": "jueves 10 de diciembre de 2026",
+  "fecha": "viernes 11 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: alcance del criterio de IVA en retornos virtuales IMMEX en México, restricciones de importación aérea en Guarulhos y recuperación parcial de terminales en Sudáfrica. Seguimiento a Francia, Panamá y capacidad de fin de año.",
+  "subtitulo": "Prioridades: inicio de restricciones para carga especializada en México, último día previsto de suspensión de carga seca en Guarulhos y afectaciones terrestres en Los Ángeles y Long Beach. Seguimiento a la recuperación de Róterdam, Sudáfrica y capacidad marítima de fin de año.",
   "noticias": [
     {
-      "region": "MÉXICO · COMERCIO EXTERIOR",
-      "modo": "ALTA · REVISIÓN FISCAL",
+      "region": "MÉXICO · TRANSPORTE ESPECIALIZADO",
+      "modo": "ALTA · RESTRICCIÓN VIGENTE",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "IMMEX: qué implica el llamado doble IVA en retornos virtuales",
-      "dato": "La SCJN resolvió el 7 de diciembre que, en determinadas operaciones de retorno virtual, el adquirente mexicano debe retener el IVA por la compra a un residente extranjero sin establecimiento permanente, además del IVA por importación definitiva. Index precisó que el fallo analiza operaciones V5 bajo reglas de 2012–2018, no las transferencias habituales V1 ni todas las exportaciones físicas.",
-      "impacto": "Posible presión de liquidez y necesidad de revisar el tratamiento fiscal de operaciones específicas. No es un nuevo impuesto generalizado ni implica necesariamente un costo definitivo del 32%.",
-      "accion": "Revisar pedimentos, contratos, acreditamientos y alcance del criterio con especialistas fiscales y aduaneros.",
-      "fotoCredito": "Imagen ilustrativa de comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
+      "titular": "Entra en vigor el calendario de carga sobredimensionada",
+      "dato": "Desde hoy y hasta el 6 de enero de 2027 rige el calendario especial de la SICT para grúas industriales y equipos con permiso especial de transporte de objetos indivisibles de gran peso o volumen en vías federales. El 11, 12 y 13 de diciembre son fechas de restricción, sujetas a las excepciones oficiales.",
+      "impacto": "Posibles ajustes de programación para proyectos industriales; no es una prohibición general del transporte de carga.",
+      "accion": "Revisar permisos, excepciones y ventanas autorizadas con el transportista antes de confirmar despachos.",
+      "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
@@ -23,27 +23,37 @@ const brief = {
       "modo": "ALTA · RESTRICCIÓN CONFIRMADA",
       "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
       "bandera": "https://flagcdn.com/w40/br.png",
-      "titular": "Guarulhos suspende la recepción de carga seca internacional",
-      "dato": "La suspensión de recepción de carga seca internacional de importación continúa hasta el 11 de diciembre. La reapertura se prevé para el 12; reportes del 10 de diciembre indican un límite posterior de 500 toneladas diarias de importación. Confirmar aplicación con el operador.",
+      "titular": "Guarulhos: último día previsto de suspensión de carga seca",
+      "dato": "La suspensión de recepción de carga seca internacional de importación está prevista hasta hoy, 11 de diciembre. La reapertura del 12 sigue pendiente de confirmación operativa; reportes del 10 indican un posible límite de 500 toneladas diarias de importación.",
       "impacto": "Riesgo de reprogramaciones, acumulación de carga y demoras en entregas de importación. No es un cierre total del aeropuerto.",
       "accion": "Confirmar aceptación, cupos y alternativas con aerolínea y agente de carga antes del embarque.",
       "fotoCredito": "Imagen ilustrativa de aviación",
       "fotoUrl": "https://unsplash.com/"
     },
     {
-      "region": "SUDÁFRICA · PUERTOS",
-      "modo": "ALTA · RECUPERACIÓN PARCIAL",
+      "region": "EE. UU. · COSTA OESTE",
+      "modo": "ALTA · AFECTACIÓN TERRESTRE",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
-      "bandera": "https://flagcdn.com/w40/za.png",
-      "titular": "Transnet retoma operaciones con capacidad limitada",
-      "dato": "Según la actualización del 8 de diciembre difundida el 10, las terminales de contenedores volvieron a atender buques a aproximadamente 70% de capacidad tras el incidente informático. La fuerza mayor continúa vigente.",
-      "impacto": "Persisten riesgos de acumulación de carga, demoras y limitaciones en servicios digitales.",
-      "accion": "Confirmar disponibilidad de citas, retiro de carga y ETA con terminal y naviera.",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "titular": "Los Ángeles y Long Beach: lluvias afectan conexiones terrestres",
+      "dato": "El informe operativo del 9 de diciembre señala inundaciones y cierres viales en el sur de California que afectan el transporte hacia y desde ambos puertos. Las terminales permanecían operativas según ese reporte; confirmar condiciones actuales.",
+      "impacto": "Posibles demoras en retiros, entregas y disponibilidad de transporte terrestre.",
+      "accion": "Revalidar citas, disponibilidad de camiones y tiempos de entrega con los operadores.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "México | IMMEX",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "La SCJN resolvió el 7 de diciembre que, en determinadas operaciones de retorno virtual, el adquirente mexicano debe retener el IVA por la compra a un residente extranjero sin establecimiento permanente, además del IVA por importación definitiva. Index precisó que el fallo analiza operaciones V5 bajo reglas de 2012–2018, no las transferencias habituales V1 ni todas las exportaciones físicas."
+    },
+    {
+      "titulo": "Europa | Róterdam",
+      "bandera": "https://flagcdn.com/w40/nl.png",
+      "texto": "El reporte del 9 dic. indica reapertura de accesos a Maasvlakte tras el incidente del 6 dic. y recuperación gradual de terminales. Confirmar citas y capacidad."
+    },
     {
       "titulo": "Francia | Remolcadores",
       "bandera": "https://flagcdn.com/w40/fr.png",
@@ -72,7 +82,7 @@ const brief = {
     {
       "titulo": "México | Carga sobredimensionada",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "La SICT establece horarios especiales del 11 de diciembre al 6 de enero de 2027 para transporte especializado de objetos indivisibles de gran peso o volumen y grúas industriales en vías federales, con días de restricción y excepciones específicas. Revisar el calendario oficial, permisos y excepciones aplicables; ajustar despachos y citas de entrega antes del 11 de diciembre."
+      "texto": "Desde hoy y hasta el 6 de enero de 2027 rige el calendario especial de la SICT para grúas industriales y equipos con permiso especial de transporte de objetos indivisibles de gran peso o volumen en vías federales. El 11, 12 y 13 de diciembre son fechas de restricción, sujetas a las excepciones oficiales."
     },
     {
       "titulo": "Perú | Feriados nacionales",
@@ -112,7 +122,7 @@ const brief = {
     {
       "titulo": "Asia–Europa | Canal de Suez",
       "bandera": "",
-      "texto": "Maersk informó el 2 dic. sobre la transición anunciada de tres servicios Gemini a Suez. No supone normalización de todas las rutas."
+      "texto": "Informe operativo del 9 dic.: se proyecta una recuperación gradual de tránsitos por Suez hacia enero de 2027. No equivale a normalización actual; confirmar itinerarios."
     },
     {
       "titulo": "Europa | Reino Unido e Irlanda",
@@ -162,7 +172,7 @@ const brief = {
     {
       "titulo": "EE. UU. | Costa Oeste",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "El reporte al 1 dic. indica permanencia ferroviaria de 11 días en Los Ángeles y 12 en Long Beach."
+      "texto": "Reporte del 9 dic.: afectaciones viales por lluvias e inundaciones; puertos operativos según el informe. Revalidar condiciones de transporte interior."
     },
     {
       "titulo": "Asia–LatAm | Recargos",
@@ -172,7 +182,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "11 dic.: fin previsto de suspensión GRU e inicio de calendario especial SICT. 12 dic.: reapertura prevista GRU con cupos. 14 dic.: reunión técnica Francia. 15 dic.: nuevo aviso de paro francés. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
+      "texto": "11 dic.: inicio de calendario especial SICT y fin previsto de suspensión GRU. 12 dic.: reapertura prevista GRU, pendiente de confirmación. 14 dic.: reunión técnica Francia. 15 dic.: riesgo de nuevas acciones francesas. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
     }
   ],
   "metricas": [
@@ -233,12 +243,14 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "EE. UU.: confirmar citas y capacidad terrestre en Los Ángeles y Long Beach.",
+    "Róterdam: comprobar recuperación de accesos y terminales antes de comprometer entregas.",
     "México: revisar operaciones IMMEX V5 con asesores fiscales; no extrapolar el fallo a todas las exportaciones.",
     "Panamá: verificar restricciones de peso y calado para tránsitos desde el 27 dic.",
     "Manila: confirmar devolución de vacíos y citas de retiro.",
     "Asia–Sudamérica: revalidar itinerarios y reservas ante la transición de servicios.",
     "Brasil: confirmar aceptación de carga seca de importación en GRU y evaluar alternativas durante la restricción.",
-    "México: programar carga de proyectos conforme al aviso de la SICT vigente desde el 11 dic.",
+    "México: programar carga de proyectos conforme al aviso de la SICT vigente desde hoy, 11 dic.",
     "Sudáfrica: confirmar normalización operativa y atención de carga acumulada tras la recuperación del sistema.",
     "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
     "Francia: verificar recuperación de escalas y posibles nuevas acciones desde el 15 dic.",
@@ -270,7 +282,7 @@ const retrasos = [
   {
     "puerto": "EE. UU. · LA/Long Beach",
     "tiempo": "11 / 12 días · 1 dic.",
-    "estado": "Permanencia ferroviaria media."
+    "estado": "Permanencia ferroviaria histórica al 1 dic.; informe del 9 dic. señala afectaciones terrestres por lluvias, no cierre portuario."
   },
   {
     "puerto": "EE. UU. · Houston",
@@ -280,7 +292,7 @@ const retrasos = [
   {
     "puerto": "Europa · Róterdam",
     "tiempo": "1.81 días · 1 dic.",
-    "estado": "Espera media de buques."
+    "estado": "Espera histórica al 1 dic.; informe del 9 dic. indica reapertura de accesos a Maasvlakte y recuperación gradual."
   },
   {
     "puerto": "India · Nhava Sheva",
@@ -489,7 +501,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 10 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–10 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 11 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–11 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -600,7 +612,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: jueves 10 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: viernes 11 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
