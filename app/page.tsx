@@ -1,49 +1,59 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 11 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 14 DICIEMBRE 2026
 const brief = {
-  "fecha": "viernes 11 de diciembre de 2026",
+  "fecha": "lunes 14 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: nuevas tarifas marítimas Asia–Europa, presión de capacidad aérea en Brasil y seguimiento al acuerdo laboral y congestión ferroviaria de Los Ángeles y Long Beach. En México ya aplica el calendario especial de carga sobredimensionada.",
+  "subtitulo": "Prioridades: riesgo de reanudación del paro de remolcadores en Francia, reapertura de carga seca en Guarulhos y recuperación gradual de terminales en Sudáfrica. Seguimiento a carreteras mexicanas y horarios de fin de año.",
   "noticias": [
     {
-      "region": "ASIA · EUROPA",
-      "modo": "ALTA · TARIFAS MARÍTIMAS",
+      "region": "EUROPA · FRANCIA",
+      "modo": "ALTA · RIESGO DE HUELGA",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Las tarifas Asia–Europa vuelven a subir",
-      "dato": "Drewry publicó el 10 de diciembre un índice global de US$4,358 por contenedor de 40 pies (+1% semanal). Shanghai–Róterdam subió 6% y Shanghai–Génova 4%, mientras Shanghai–Los Ángeles bajó 3%.",
-      "impacto": "La demanda y la congestión europea mantienen presión sobre costos y disponibilidad de espacio.",
-      "accion": "Revalidar cotizaciones, vigencia y espacio antes de cerrar embarques de diciembre.",
+      "bandera": "https://flagcdn.com/w40/fr.png",
+      "titular": "Francia: posible reanudación del paro portuario desde mañana",
+      "dato": "El aviso sindical vigente al 14 de diciembre contempla reanudar indefinidamente las acciones de remolcadores desde el 15 de diciembre. Hoy está prevista una reunión técnica en Bruselas; no se ha confirmado su resultado.",
+      "impacto": "Riesgo de demoras en maniobras y escalas de Le Havre, Marseille-Fos y otros puertos franceses.",
+      "accion": "Confirmar escalas, ventanas de atraque y alternativas con la naviera antes de comprometer entregas.",
       "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
       "region": "BRASIL · TRANSPORTE AÉREO",
-      "modo": "ALTA · RESTRICCIÓN CONFIRMADA",
+      "modo": "ALTA · REAPERTURA CON CONGESTIÓN",
       "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
       "bandera": "https://flagcdn.com/w40/br.png",
-      "titular": "Guarulhos: último día previsto de suspensión de carga seca",
-      "dato": "La suspensión de recepción de carga seca internacional de importación en GRU está prevista hasta hoy a las 23:59 UTC. La reapertura del 12 de diciembre aún requiere confirmación. Reportes del 9 de diciembre señalan presión adicional sobre Viracopos y costos de transporte aéreo.",
-      "impacto": "Riesgo de reprogramaciones, acumulación de carga y demoras en entregas de importación. No es un cierre total del aeropuerto.",
-      "accion": "Confirmar aceptación y capacidad con la aerolínea; verificar alternativas VCP, GIG y SJK según cada embarque.",
+      "titular": "Guarulhos reanuda recepción de carga seca internacional",
+      "dato": "La recepción se reanudó el 12 de diciembre tras la suspensión temporal. Según cifras del operador divulgadas ese día, la ocupación del terminal disminuyó del 94% al 81%, pero el volumen acumulado continúa elevado.",
+      "impacto": "Pueden persistir demoras en procesamiento y retiro de importaciones pese a la reapertura.",
+      "accion": "Confirmar aceptación, capacidad y plazos de retiro con aerolínea y operador.",
       "fotoCredito": "Imagen ilustrativa de aviación",
       "fotoUrl": "https://unsplash.com/"
     },
     {
-      "region": "EE. UU. · COSTA OESTE",
-      "modo": "ALTA · SEGUIMIENTO LABORAL Y FERROVIARIO",
+      "region": "SUDÁFRICA · PUERTOS",
+      "modo": "ALTA · RECUPERACIÓN GRADUAL",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
-      "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "Los Ángeles y Long Beach: ratificación laboral pendiente y presión ferroviaria",
-      "dato": "El reporte publicado el 11 de diciembre da seguimiento a la votación del acuerdo provisional que evitó la huelga de vigilantes portuarios. No se ha verificado su resultado. Datos del 30 de noviembre al 1 de diciembre indican que 36.9% de los contenedores de importación destinados a ferrocarril llevaba al menos nueve días en terminal.",
-      "impacto": "Persisten riesgos de demoras en conexiones interiores aun sin paro portuario.",
-      "accion": "Validar tiempos ferroviarios, citas y días libres; confirmar el resultado de la votación con operadores.",
+      "bandera": "https://flagcdn.com/w40/za.png",
+      "titular": "Ciudad del Cabo busca restablecer sistemas y reducir demoras",
+      "dato": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento.",
+      "impacto": "Riesgo de retrasos en retiros y entregas mientras se normalizan los sistemas y se atiende la carga acumulada.",
+      "accion": "Confirmar citas, liberaciones y disponibilidad de interfaces con terminal y naviera.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Brasil | Guarulhos",
+      "bandera": "https://flagcdn.com/w40/br.png",
+      "texto": "La recepción se reanudó el 12 de diciembre tras la suspensión temporal. Según cifras del operador divulgadas ese día, la ocupación del terminal disminuyó del 94% al 81%, pero el volumen acumulado continúa elevado."
+    },
+    {
+      "titulo": "Global | Horarios festivos",
+      "bandera": "",
+      "texto": "Actualización del 14 dic.: entre el 24 dic. y el 4 ene. se prevén horarios reducidos y menor disponibilidad de citas en partes de Europa y América. Confirmar calendarios individuales de terminales, aduanas y transportistas."
+    },
     {
       "titulo": "México | IMMEX",
       "bandera": "https://flagcdn.com/w40/mx.png",
@@ -57,7 +67,7 @@ const brief = {
     {
       "titulo": "Francia | Remolcadores",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "texto": "Paro suspendido el 8 de diciembre; reunión técnica prevista el 14 y nuevo aviso de huelga desde el 15. Confirmar recuperación de escalas."
+      "texto": "El aviso sindical vigente al 14 de diciembre contempla reanudar indefinidamente las acciones de remolcadores desde el 15 de diciembre. Hoy está prevista una reunión técnica en Bruselas; no se ha confirmado su resultado."
     },
     {
       "titulo": "Panamá | Calado Neopanamax",
@@ -82,7 +92,7 @@ const brief = {
     {
       "titulo": "México | Carga sobredimensionada",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Desde hoy hasta el 6 ene. aplica el calendario especial SICT para grúas industriales y transporte especializado con permiso; el 11, 12 y 13 dic. son fechas de restricción, con excepciones oficiales. No aplica como prohibición general de carga pesada."
+      "texto": "Calendario SICT vigente del 11 dic. al 6 ene.; próximo día sin circulación para transporte especializado sujeto al aviso: 18 dic. Consultar horarios, permisos y excepciones oficiales."
     },
     {
       "titulo": "Perú | Feriados nacionales",
@@ -92,12 +102,12 @@ const brief = {
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "La recuperación de acceso de clientes a NAVIS está prevista para el 11 dic., sujeta a comprobaciones finales según aviso del 9 dic. No se confirma normalización integral."
+      "texto": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento."
     },
     {
       "titulo": "México | Incidencias carreteras",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Reportes del 9 de diciembre señalan neblina en la autopista México–Cuernavaca y afectaciones puntuales por accidentes. Verificar condiciones vigentes con CAPUFE y Guardia Nacional antes del despacho."
+      "texto": "El 14 dic. se reportaron cierres por accidentes en Durango y Veracruz. Transportistas retiraron unidades de Veracruz–Cardel tras la movilización; en Purísima del Rincón, Guanajuato, posibles bloqueos quedan sujetos a reunión del 21 dic. Validar estado de rutas antes de despachar."
     },
     {
       "titulo": "India | Niebla y conexiones con Delhi",
@@ -122,7 +132,7 @@ const brief = {
     {
       "titulo": "Asia–Europa | Canal de Suez",
       "bandera": "",
-      "texto": "Informe operativo del 9 dic.: se proyecta una recuperación gradual de tránsitos por Suez hacia enero de 2027. No equivale a normalización actual; confirmar itinerarios."
+      "texto": "La transición gradual de servicios Gemini AE1, AE2 y AE3 a Suez continúa prevista entre diciembre y enero. Confirmar itinerario de cada buque; no implica normalización de todas las rutas."
     },
     {
       "titulo": "Europa | Reino Unido e Irlanda",
@@ -137,7 +147,7 @@ const brief = {
     {
       "titulo": "Europa | Italia",
       "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Paro de autotransporte anunciado para el 7 dic.; nuevas acciones previstas el 18 dic. Validar disponibilidad con operadores."
+      "texto": "Informe del 11 dic. señala congestión ferroviaria con retrasos y cancelaciones puntuales. Nuevas acciones laborales anunciadas para el 18 dic.; verificar disponibilidad."
     },
     {
       "titulo": "Asia | China y conexiones",
@@ -182,7 +192,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "11 dic.: inicio calendario SICT, fin previsto de suspensión GRU y recuperación prevista de acceso NAVIS. 12 dic.: reapertura prevista GRU. 14 dic.: reunión técnica Francia. 15 dic.: riesgo de nuevas acciones francesas. 18 dic.: acciones laborales anunciadas en Italia. 27 dic.: reducción de calado Neopanamax."
+      "texto": "14 dic.: reunión técnica Francia y objetivo de recuperación de sistemas en Ciudad del Cabo. 15 dic.: posible reinicio de huelga francesa. 18 dic.: restricciones SICT y acciones laborales anunciadas en Italia. 21 dic.: reunión en Guanajuato. 24 dic.–4 ene.: horarios festivos variables. 27 dic.: reducción de calado Neopanamax."
     }
   ],
   "metricas": [
@@ -233,8 +243,8 @@ const brief = {
     },
     {
       "indicador": "Transnet · capacidad operativa",
-      "valor": "≈70%",
-      "tendencia": "Actualización 8 dic. difundida 10 dic."
+      "valor": "≈85%",
+      "tendencia": "Reporte gubernamental 10 dic."
     },
     {
       "indicador": "Manila · patio de importación",
@@ -245,9 +255,19 @@ const brief = {
       "indicador": "Panamá · calado Neopanamax",
       "valor": "14.94 m",
       "tendencia": "Desde 27 dic. · aviso ACP"
+    },
+    {
+      "indicador": "Guarulhos · ocupación terminal",
+      "valor": "81%",
+      "tendencia": "Reporte 12 dic. · antes 94%"
     }
   ],
   "recomendaciones": [
+    "Francia: confirmar resultado de reunión del 14 dic. y escalas ante posible huelga desde el 15.",
+    "Brasil: verificar capacidad y plazos tras reapertura de GRU.",
+    "Sudáfrica: comprobar recuperación de sistemas y citas en Ciudad del Cabo.",
+    "México: programar carga especializada conforme al calendario SICT y verificar rutas.",
+    "Fin de año: confirmar cierres, horarios de aduanas y citas antes de los festivos.",
     "Asia–Europa: revalidar tarifas y espacio ante el incremento de precios del 10 dic.",
     "Costa Oeste EE. UU.: confirmar resultado de ratificación laboral y tiempos ferroviarios.",
     "EE. UU.: confirmar citas y capacidad terrestre en Los Ángeles y Long Beach.",
@@ -256,11 +276,7 @@ const brief = {
     "Panamá: verificar restricciones de peso y calado para tránsitos desde el 27 dic.",
     "Manila: confirmar devolución de vacíos y citas de retiro.",
     "Asia–Sudamérica: revalidar itinerarios y reservas ante la transición de servicios.",
-    "Brasil: confirmar aceptación de carga seca de importación en GRU y evaluar alternativas durante la restricción.",
-    "México: programar carga de proyectos conforme al aviso de la SICT vigente desde hoy, 11 dic.",
-    "Sudáfrica: confirmar normalización operativa y atención de carga acumulada tras la recuperación del sistema.",
     "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
-    "Francia: verificar recuperación de escalas y posibles nuevas acciones desde el 15 dic.",
     "Italia: validar disponibilidad de autotransporte por el paro anunciado del 7 dic. y nuevas acciones del 18 dic.",
     "México: validar incidencias carreteras con el transportista y autoridades.",
     "Las Palmas: verificar recuperación de citas y retiros tras el acuerdo.",
@@ -273,8 +289,8 @@ const brief = {
 const retrasos = [
   {
     "puerto": "Sudáfrica · Transnet",
-    "tiempo": "8 dic. · ≈70% capacidad",
-    "estado": "Recuperación parcial de operaciones; fuerza mayor vigente según actualización del 8 dic."
+    "tiempo": "10 dic. · ≈85% capacidad",
+    "estado": "Recuperación gradual; en Ciudad del Cabo persisten demoras según reporte 11 dic. Objetivo de sistemas 14 dic. pendiente de confirmar."
   },
   {
     "puerto": "España · Las Palmas",
@@ -284,7 +300,7 @@ const retrasos = [
   {
     "puerto": "Francia · Le Havre",
     "tiempo": "2.33 días · 1 dic.",
-    "estado": "Espera histórica al 1 dic.; paro suspendido el 8 dic.; confirmar recuperación y riesgo de nuevas acciones."
+    "estado": "Espera histórica al 1 dic.; riesgo de reanudación del paro desde el 15 dic. según aviso del 14."
   },
   {
     "puerto": "EE. UU. · LA/Long Beach",
@@ -508,7 +524,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 11 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–11 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 14 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–14 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -619,7 +635,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: viernes 11 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: lunes 14 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
