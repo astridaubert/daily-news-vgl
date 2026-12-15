@@ -21,14 +21,14 @@ const brief = {
     {
       "region": "EUROPA · FRANCIA",
       "modo": "ALTA · RIESGO DE HUELGA",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/V.B._Gascogne%2C_Le_Havre.jpg/1280px-V.B._Gascogne%2C_Le_Havre.jpg",
       "bandera": "https://flagcdn.com/w40/fr.png",
       "titular": "Francia: sigue el riesgo de reanudación del paro de remolcadores",
       "dato": "El aviso sindical permite nuevas acciones desde el 15 de diciembre tras la suspensión del 8. No se ha verificado el resultado de las conversaciones del 14 ni una reanudación generalizada al corte de esta edición.",
       "impacto": "Posibles demoras de atraque y cambios de escalas si se reactiva el paro.",
       "accion": "Confirmar estado de maniobras y escalas directamente con naviera y terminal.",
-      "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
+      "fotoCredito": "Archivo Le Havre, 2019 · Philippe Alès · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:V.B._Gascogne,_Le_Havre.jpg"
     },
     {
       "region": "EE. UU. · COSTA OESTE",
