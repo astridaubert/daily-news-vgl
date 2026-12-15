@@ -1,49 +1,54 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 14 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 15 DICIEMBRE 2026
 const brief = {
-  "fecha": "lunes 14 de diciembre de 2026",
+  "fecha": "martes 15 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: riesgo de reanudación del paro de remolcadores en Francia, reapertura de carga seca en Guarulhos y recuperación gradual de terminales en Sudáfrica. Seguimiento a carreteras mexicanas y horarios de fin de año.",
+  "subtitulo": "Prioridades: restricciones de devolución de contenedores vacíos en Reino Unido, riesgo de nuevas acciones de remolcadores en Francia y presión ferroviaria en la costa oeste de Estados Unidos. Seguimiento a carreteras mexicanas y horarios festivos.",
   "noticias": [
+    {
+      "region": "EUROPA · REINO UNIDO",
+      "modo": "ALTA · RESTRICCIÓN OPERATIVA",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "bandera": "https://flagcdn.com/w40/gb.png",
+      "titular": "Reino Unido: restricciones para devolver contenedores vacíos",
+      "dato": "Maersk informó el 14 de diciembre que London Gateway, Tilbury y Southampton no aceptaban contenedores secos vacíos y que Felixstowe tenía capacidad muy limitada para determinados equipos. El aviso corresponde a la operación de esta naviera; confirmar condiciones vigentes.",
+      "impacto": "Riesgo de retrasos en devolución de equipos, costos adicionales y ajustes de transporte terrestre.",
+      "accion": "Confirmar depósito autorizado, disponibilidad y días libres antes de devolver el contenedor.",
+      "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
+    },
     {
       "region": "EUROPA · FRANCIA",
       "modo": "ALTA · RIESGO DE HUELGA",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "titular": "Francia: posible reanudación del paro portuario desde mañana",
-      "dato": "El aviso sindical vigente al 14 de diciembre contempla reanudar indefinidamente las acciones de remolcadores desde el 15 de diciembre. Hoy está prevista una reunión técnica en Bruselas; no se ha confirmado su resultado.",
-      "impacto": "Riesgo de demoras en maniobras y escalas de Le Havre, Marseille-Fos y otros puertos franceses.",
-      "accion": "Confirmar escalas, ventanas de atraque y alternativas con la naviera antes de comprometer entregas.",
+      "titular": "Francia: sigue el riesgo de reanudación del paro de remolcadores",
+      "dato": "El aviso sindical permite nuevas acciones desde el 15 de diciembre tras la suspensión del 8. No se ha verificado el resultado de las conversaciones del 14 ni una reanudación generalizada al corte de esta edición.",
+      "impacto": "Posibles demoras de atraque y cambios de escalas si se reactiva el paro.",
+      "accion": "Confirmar estado de maniobras y escalas directamente con naviera y terminal.",
       "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
     },
     {
-      "region": "BRASIL · TRANSPORTE AÉREO",
-      "modo": "ALTA · REAPERTURA CON CONGESTIÓN",
-      "imagen": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80",
-      "bandera": "https://flagcdn.com/w40/br.png",
-      "titular": "Guarulhos reanuda recepción de carga seca internacional",
-      "dato": "La recepción se reanudó el 12 de diciembre tras la suspensión temporal. Según cifras del operador divulgadas ese día, la ocupación del terminal disminuyó del 94% al 81%, pero el volumen acumulado continúa elevado.",
-      "impacto": "Pueden persistir demoras en procesamiento y retiro de importaciones pese a la reapertura.",
-      "accion": "Confirmar aceptación, capacidad y plazos de retiro con aerolínea y operador.",
-      "fotoCredito": "Imagen ilustrativa de aviación",
-      "fotoUrl": "https://unsplash.com/"
-    },
-    {
-      "region": "SUDÁFRICA · PUERTOS",
-      "modo": "ALTA · RECUPERACIÓN GRADUAL",
+      "region": "EE. UU. · COSTA OESTE",
+      "modo": "ALTA · CONGESTIÓN FERROVIARIA",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
-      "bandera": "https://flagcdn.com/w40/za.png",
-      "titular": "Ciudad del Cabo busca restablecer sistemas y reducir demoras",
-      "dato": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento.",
-      "impacto": "Riesgo de retrasos en retiros y entregas mientras se normalizan los sistemas y se atiende la carga acumulada.",
-      "accion": "Confirmar citas, liberaciones y disponibilidad de interfaces con terminal y naviera.",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "titular": "Costa Oeste: presión en conexiones ferroviarias",
+      "dato": "El informe China–U.S. Freight Market Update del 15 de diciembre señala que cerca de tres de cada diez contenedores que esperaban tren en terminal el 11 de diciembre llevaban nueve días o más. Long Beach registró 897,859 TEU en noviembre, según el mismo informe.",
+      "impacto": "Riesgo de mayores tiempos de conexión interior y costos de almacenamiento.",
+      "accion": "Revalidar itinerarios ferroviarios, citas de retiro y días libres.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Europa | Documentación marítima",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "texto": "Maersk anunció el 14 dic. cambios desde el 15 para solicitudes por correo de modificaciones y liberación de conocimientos de embarque en Benelux, DACH y Polonia. Confirmar el canal autorizado con la naviera."
+    },
     {
       "titulo": "Brasil | Guarulhos",
       "bandera": "https://flagcdn.com/w40/br.png",
@@ -52,7 +57,7 @@ const brief = {
     {
       "titulo": "Global | Horarios festivos",
       "bandera": "",
-      "texto": "Actualización del 14 dic.: entre el 24 dic. y el 4 ene. se prevén horarios reducidos y menor disponibilidad de citas en partes de Europa y América. Confirmar calendarios individuales de terminales, aduanas y transportistas."
+      "texto": "Maersk anunció el 14 dic. cierre de su oficina de Ciudad de México los días 25 dic. y 1 ene. Confirmar horarios de terminales, citas y plazos documentales con cada operador."
     },
     {
       "titulo": "México | IMMEX",
@@ -67,7 +72,7 @@ const brief = {
     {
       "titulo": "Francia | Remolcadores",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "texto": "El aviso sindical vigente al 14 de diciembre contempla reanudar indefinidamente las acciones de remolcadores desde el 15 de diciembre. Hoy está prevista una reunión técnica en Bruselas; no se ha confirmado su resultado."
+      "texto": "El aviso sindical permite nuevas acciones desde el 15 de diciembre tras la suspensión del 8. No se ha verificado el resultado de las conversaciones del 14 ni una reanudación generalizada al corte de esta edición."
     },
     {
       "titulo": "Panamá | Calado Neopanamax",
@@ -102,12 +107,12 @@ const brief = {
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento."
+      "texto": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento. No se ha verificado una actualización posterior."
     },
     {
       "titulo": "México | Incidencias carreteras",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "El 14 dic. se reportaron cierres por accidentes en Durango y Veracruz. Transportistas retiraron unidades de Veracruz–Cardel tras la movilización; en Purísima del Rincón, Guanajuato, posibles bloqueos quedan sujetos a reunión del 21 dic. Validar estado de rutas antes de despachar."
+      "texto": "Reportes del 15 dic. señalan cierres por accidentes en Amozoc–Teziutlán y circulación parcial en Los Reyes–Zacatepec, Tlaxcala. El bloqueo del 13 dic. en Nogales fue liberado según reporte del 14. Consultar CAPUFE y Guardia Nacional antes del despacho."
     },
     {
       "titulo": "India | Niebla y conexiones con Delhi",
@@ -137,7 +142,7 @@ const brief = {
     {
       "titulo": "Europa | Reino Unido e Irlanda",
       "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Reporte de semana 50: Hapag-Lloyd indica ocupación de patios de 70–75% en Southampton y 75–80% en London Gateway."
+      "texto": "Maersk informó el 14 de diciembre que London Gateway, Tilbury y Southampton no aceptaban contenedores secos vacíos y que Felixstowe tenía capacidad muy limitada para determinados equipos. El aviso corresponde a la operación de esta naviera; confirmar condiciones vigentes."
     },
     {
       "titulo": "Europa | Carga aérea",
@@ -182,7 +187,7 @@ const brief = {
     {
       "titulo": "EE. UU. | Costa Oeste",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "El reporte publicado el 11 de diciembre da seguimiento a la votación del acuerdo provisional que evitó la huelga de vigilantes portuarios. No se ha verificado su resultado. Datos del 30 de noviembre al 1 de diciembre indican que 36.9% de los contenedores de importación destinados a ferrocarril llevaba al menos nueve días en terminal."
+      "texto": "El informe China–U.S. Freight Market Update del 15 de diciembre señala que cerca de tres de cada diez contenedores que esperaban tren en terminal el 11 de diciembre llevaban nueve días o más. Long Beach registró 897,859 TEU en noviembre, según el mismo informe."
     },
     {
       "titulo": "Asia–LatAm | Recargos",
@@ -192,7 +197,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "14 dic.: reunión técnica Francia y objetivo de recuperación de sistemas en Ciudad del Cabo. 15 dic.: posible reinicio de huelga francesa. 18 dic.: restricciones SICT y acciones laborales anunciadas en Italia. 21 dic.: reunión en Guanajuato. 24 dic.–4 ene.: horarios festivos variables. 27 dic.: reducción de calado Neopanamax."
+      "texto": "15 dic.: posible reactivación del paro francés y cambios documentales de Maersk en Benelux, DACH y Polonia. 18 dic.: restricciones SICT y acciones laborales anunciadas en Italia. 21 dic.: reunión prevista en Guanajuato. 25 dic. y 1 ene.: cierre de oficina Maersk CDMX. 27 dic.: reducción prevista de calado Neopanamax."
     }
   ],
   "metricas": [
@@ -260,16 +265,23 @@ const brief = {
       "indicador": "Guarulhos · ocupación terminal",
       "valor": "81%",
       "tendencia": "Reporte 12 dic. · antes 94%"
+    },
+    {
+      "indicador": "LA / Long Beach · espera ferroviaria",
+      "valor": "≈30%",
+      "tendencia": "9 días o más · dato 11 dic., informe 15 dic."
     }
   ],
   "recomendaciones": [
-    "Francia: confirmar resultado de reunión del 14 dic. y escalas ante posible huelga desde el 15.",
+    "Reino Unido: confirmar depósitos autorizados y devolución de vacíos con Maersk.",
+    "Francia: confirmar si se reactiva el paro y validar escalas.",
+    "EE. UU.: revalidar conexión ferroviaria y días libres.",
+    "México: verificar afectaciones carreteras antes de despachar.",
     "Brasil: verificar capacidad y plazos tras reapertura de GRU.",
     "Sudáfrica: comprobar recuperación de sistemas y citas en Ciudad del Cabo.",
     "México: programar carga especializada conforme al calendario SICT y verificar rutas.",
     "Fin de año: confirmar cierres, horarios de aduanas y citas antes de los festivos.",
     "Asia–Europa: revalidar tarifas y espacio ante el incremento de precios del 10 dic.",
-    "Costa Oeste EE. UU.: confirmar resultado de ratificación laboral y tiempos ferroviarios.",
     "EE. UU.: confirmar citas y capacidad terrestre en Los Ángeles y Long Beach.",
     "Róterdam: comprobar recuperación de accesos y terminales antes de comprometer entregas.",
     "México: revisar operaciones IMMEX V5 con asesores fiscales; no extrapolar el fallo a todas las exportaciones.",
@@ -300,12 +312,12 @@ const retrasos = [
   {
     "puerto": "Francia · Le Havre",
     "tiempo": "2.33 días · 1 dic.",
-    "estado": "Espera histórica al 1 dic.; riesgo de reanudación del paro desde el 15 dic. según aviso del 14."
+    "estado": "Espera histórica al 1 dic.; aviso de posible paro desde el 15 dic., reanudación no confirmada."
   },
   {
     "puerto": "EE. UU. · LA/Long Beach",
     "tiempo": "11 / 12 días · 1 dic.",
-    "estado": "Permanencia histórica al 1 dic.; 36.9% de importaciones destinadas a ferrocarril llevaba nueve días o más según datos del 30 nov.–1 dic. Ratificación laboral pendiente de verificación."
+    "estado": "Permanencia histórica al 1 dic.; cerca de 30% de contenedores en espera ferroviaria llevaba nueve días o más al 11 dic., según informe del 15."
   },
   {
     "puerto": "EE. UU. · Houston",
@@ -351,6 +363,11 @@ const retrasos = [
     "puerto": "Países Bajos · Róterdam RWG",
     "tiempo": "80–85% · semana 50",
     "estado": "Ocupación de patio, no tiempo de espera."
+  },
+  {
+    "puerto": "Reino Unido · London Gateway / Tilbury / Southampton",
+    "tiempo": "14 dic. · aviso Maersk",
+    "estado": "Restricción de devolución de secos vacíos; confirmar vigencia y alternativas."
   }
 ];
 // Imágenes de portada ilustrativas; no representan necesariamente los incidentes del día.
@@ -524,7 +541,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 14 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–14 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 15 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–15 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -635,7 +652,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: lunes 14 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: martes 15 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
