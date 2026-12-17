@@ -1,10 +1,10 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 15 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 17 DICIEMBRE 2026
 const brief = {
-  "fecha": "martes 15 de diciembre de 2026",
+  "fecha": "jueves 17 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: restricciones de devolución de contenedores vacíos en Reino Unido, riesgo de nuevas acciones de remolcadores en Francia y presión ferroviaria en la costa oeste de Estados Unidos. Seguimiento a carreteras mexicanas y horarios festivos.",
+  "subtitulo": "Prioridades: presión en la red marítima del norte de Europa, normalización de remolcadores franceses y conexiones ferroviarias en la costa oeste de EE. UU. Atención a restricciones de carga especializada en México y cancelaciones de salidas de fin de año.",
   "noticias": [
     {
       "region": "EUROPA · REINO UNIDO",
@@ -20,13 +20,13 @@ const brief = {
     },
     {
       "region": "EUROPA · FRANCIA",
-      "modo": "ALTA · RIESGO DE HUELGA",
+      "modo": "MEDIA · SEGUIMIENTO OPERATIVO",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/V.B._Gascogne%2C_Le_Havre.jpg/1280px-V.B._Gascogne%2C_Le_Havre.jpg",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "titular": "Francia: sigue el riesgo de reanudación del paro de remolcadores",
-      "dato": "El aviso sindical permite nuevas acciones desde el 15 de diciembre tras la suspensión del 8. No se ha verificado el resultado de las conversaciones del 14 ni una reanudación generalizada al corte de esta edición.",
-      "impacto": "Posibles demoras de atraque y cambios de escalas si se reactiva el paro.",
-      "accion": "Confirmar estado de maniobras y escalas directamente con naviera y terminal.",
+      "titular": "Francia: remolcadores operan con normalidad",
+      "dato": "FleetIntel informó el 16 de diciembre que el paro no se reanudó el día 15 y que los remolcadores trabajaban normalmente. El preaviso sindical sigue vigente, sin convocatoria activa al corte del reporte. Fuente: FleetIntel, 16 dic.",
+      "impacto": "Menor riesgo inmediato de demoras de atraque, aunque persiste la posibilidad de nuevas acciones.",
+      "accion": "Confirmar maniobras y escalas con naviera y terminal.",
       "fotoCredito": "Archivo Le Havre, 2019 · Philippe Alès · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:V.B._Gascogne,_Le_Havre.jpg"
     },
@@ -44,6 +44,11 @@ const brief = {
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "EE. UU. | Savannah",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "texto": "ContainerSignal informó el 17 dic. que Savannah registró 503,499 TEU en noviembre (+13.6% interanual). Confirmar disponibilidad de citas y capacidad terrestre."
+    },
     {
       "titulo": "Europa | Documentación marítima",
       "bandera": "https://flagcdn.com/w40/eu.png",
@@ -72,7 +77,7 @@ const brief = {
     {
       "titulo": "Francia | Remolcadores",
       "bandera": "https://flagcdn.com/w40/fr.png",
-      "texto": "El aviso sindical permite nuevas acciones desde el 15 de diciembre tras la suspensión del 8. No se ha verificado el resultado de las conversaciones del 14 ni una reanudación generalizada al corte de esta edición."
+      "texto": "FleetIntel informó el 16 de diciembre que el paro no se reanudó el día 15 y que los remolcadores trabajaban normalmente. El preaviso sindical sigue vigente, sin convocatoria activa al corte del reporte. Fuente: FleetIntel, 16 dic."
     },
     {
       "titulo": "Panamá | Calado Neopanamax",
@@ -112,7 +117,7 @@ const brief = {
     {
       "titulo": "México | Incidencias carreteras",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Reportes del 15 dic. señalan cierres por accidentes en Amozoc–Teziutlán y circulación parcial en Los Reyes–Zacatepec, Tlaxcala. El bloqueo del 13 dic. en Nogales fue liberado según reporte del 14. Consultar CAPUFE y Guardia Nacional antes del despacho."
+      "texto": "El 16 dic. se reportó el levantamiento de bloqueos de transportistas en Veracruz–Cardel. N+ mantiene seguimiento de incidencias carreteras el 17 dic.; confirmar condiciones actuales con CAPUFE y Guardia Nacional."
     },
     {
       "titulo": "India | Niebla y conexiones con Delhi",
@@ -127,7 +132,7 @@ const brief = {
     {
       "titulo": "Mercado marítimo | Tarifas y capacidad",
       "bandera": "",
-      "texto": "Drewry, 10 dic.: WCI US$4,358 por FEU (+1%); Asia–Europa al alza y Shanghai–Los Ángeles a la baja. El informe del 4 dic. anticipaba 37 cancelaciones de 723 salidas hasta el 10 ene."
+      "texto": "Drewry: WCI de US$4,358 por FEU al 10 dic. (+1%); el tracker del 11 dic. prevé 48 cancelaciones de 737 salidas entre el 14 dic. y el 17 ene. No se ha verificado una lectura WCI posterior."
     },
     {
       "titulo": "España | Las Palmas",
@@ -197,7 +202,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "15 dic.: posible reactivación del paro francés y cambios documentales de Maersk en Benelux, DACH y Polonia. 18 dic.: restricciones SICT y acciones laborales anunciadas en Italia. 21 dic.: reunión prevista en Guanajuato. 25 dic. y 1 ene.: cierre de oficina Maersk CDMX. 27 dic.: reducción prevista de calado Neopanamax."
+      "texto": "18 dic.: restricciones SICT para carga especializada y acciones laborales anunciadas en Italia. 21 dic.: reunión prevista en Guanajuato. 25 dic. y 1 ene.: cierre de oficina Maersk CDMX. 27 dic.: reducción prevista de calado Neopanamax."
     }
   ],
   "metricas": [
@@ -270,13 +275,23 @@ const brief = {
       "indicador": "LA / Long Beach · espera ferroviaria",
       "valor": "≈30%",
       "tendencia": "9 días o más · dato 11 dic., informe 15 dic."
+    },
+    {
+      "indicador": "Drewry · salidas canceladas",
+      "valor": "48 / 737",
+      "tendencia": "Previsión 11 dic. · 14 dic.–17 ene."
+    },
+    {
+      "indicador": "Savannah · volumen noviembre",
+      "valor": "503,499 TEU",
+      "tendencia": "+13.6% interanual · reporte 17 dic."
     }
   ],
   "recomendaciones": [
     "Reino Unido: confirmar depósitos autorizados y devolución de vacíos con Maersk.",
-    "Francia: confirmar si se reactiva el paro y validar escalas.",
+    "Francia: confirmar continuidad de maniobras; el paro no se reanudó según reporte del 16 dic.",
     "EE. UU.: revalidar conexión ferroviaria y días libres.",
-    "México: verificar afectaciones carreteras antes de despachar.",
+    "México: verificar incidencias vigentes y restricciones SICT del 18 dic. antes de despachar.",
     "Brasil: verificar capacidad y plazos tras reapertura de GRU.",
     "Sudáfrica: comprobar recuperación de sistemas y citas en Ciudad del Cabo.",
     "México: programar carga especializada conforme al calendario SICT y verificar rutas.",
@@ -312,7 +327,7 @@ const retrasos = [
   {
     "puerto": "Francia · Le Havre",
     "tiempo": "2.33 días · 1 dic.",
-    "estado": "Espera histórica al 1 dic.; aviso de posible paro desde el 15 dic., reanudación no confirmada."
+    "estado": "Espera histórica al 1 dic.; remolcadores operaban normalmente según reporte del 16 dic., con preaviso vigente."
   },
   {
     "puerto": "EE. UU. · LA/Long Beach",
