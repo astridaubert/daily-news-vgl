@@ -1,49 +1,112 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 17 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 22 DICIEMBRE 2026
 const brief = {
-  "fecha": "jueves 17 de diciembre de 2026",
+  "fecha": "martes 22 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: presión en la red marítima del norte de Europa, normalización de remolcadores franceses y conexiones ferroviarias en la costa oeste de EE. UU. Atención a restricciones de carga especializada en México y cancelaciones de salidas de fin de año.",
+  "subtitulo": "Prioridades: incremento de tarifas marítimas y ajustes de capacidad hacia enero; interrupción ferroviaria en PortMiami y restricciones de fin de año para carga especializada en México. Atención a nuevos recargos desde India hacia América Latina.",
   "noticias": [
     {
-      "region": "EUROPA · REINO UNIDO",
-      "modo": "ALTA · RESTRICCIÓN OPERATIVA",
+      "region": "GLOBAL · ASIA–EUROPA",
+      "modo": "ALTA · TARIFAS Y CAPACIDAD",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/gb.png",
-      "titular": "Reino Unido: restricciones para devolver contenedores vacíos",
-      "dato": "Maersk informó el 14 de diciembre que London Gateway, Tilbury y Southampton no aceptaban contenedores secos vacíos y que Felixstowe tenía capacidad muy limitada para determinados equipos. El aviso corresponde a la operación de esta naviera; confirmar condiciones vigentes.",
-      "impacto": "Riesgo de retrasos en devolución de equipos, costos adicionales y ajustes de transporte terrestre.",
-      "accion": "Confirmar depósito autorizado, disponibilidad y días libres antes de devolver el contenedor.",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "titular": "Fletes marítimos al alza: WCI sube 6%",
+      "dato": "Drewry registró US$4,609 por contenedor de 40 pies el 17 de diciembre, su tercer aumento semanal consecutivo. El reporte del 18 prevé cancelaciones del 7% de salidas programadas en grandes rutas Este–Oeste entre el 21 de diciembre y el 24 de enero.",
+      "impacto": "Presión sobre cotizaciones, disponibilidad de espacio y fechas de salida, especialmente en tráficos Asia–Europa.",
+      "accion": "Revalidar tarifas y reservas de enero; prever embarques antes del Año Nuevo Lunar.",
       "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg"
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+      "sourceUrl": "https://www.drewry.co.uk/supply-chain-advisors/cancelled-sailings-tracker"
     },
     {
-      "region": "EUROPA · FRANCIA",
-      "modo": "MEDIA · SEGUIMIENTO OPERATIVO",
-      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/V.B._Gascogne%2C_Le_Havre.jpg/1280px-V.B._Gascogne%2C_Le_Havre.jpg",
-      "bandera": "https://flagcdn.com/w40/fr.png",
-      "titular": "Francia: remolcadores operan con normalidad",
-      "dato": "FleetIntel informó el 16 de diciembre que el paro no se reanudó el día 15 y que los remolcadores trabajaban normalmente. El preaviso sindical sigue vigente, sin convocatoria activa al corte del reporte. Fuente: FleetIntel, 16 dic.",
-      "impacto": "Menor riesgo inmediato de demoras de atraque, aunque persiste la posibilidad de nuevas acciones.",
-      "accion": "Confirmar maniobras y escalas con naviera y terminal.",
-      "fotoCredito": "Archivo Le Havre, 2019 · Philippe Alès · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:V.B._Gascogne,_Le_Havre.jpg"
-    },
-    {
-      "region": "EE. UU. · COSTA OESTE",
-      "modo": "ALTA · CONGESTIÓN FERROVIARIA",
+      "region": "EE. UU. · MIAMI",
+      "modo": "ALTA · INTERRUPCIÓN FERROVIARIA",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "Costa Oeste: presión en conexiones ferroviarias",
-      "dato": "El informe China–U.S. Freight Market Update del 15 de diciembre señala que cerca de tres de cada diez contenedores que esperaban tren en terminal el 11 de diciembre llevaban nueve días o más. Long Beach registró 897,859 TEU en noviembre, según el mismo informe.",
-      "impacto": "Riesgo de mayores tiempos de conexión interior y costos de almacenamiento.",
-      "accion": "Revalidar itinerarios ferroviarios, citas de retiro y días libres.",
+      "titular": "PortMiami: interrupción de conexiones ferroviarias",
+      "dato": "El 21 de diciembre, Seaboard Marine informó fallas mecánicas en el puente ferroviario del puerto y limitaciones en instalaciones ferroviarias externas. La naviera advierte posibles demoras y restricciones en reservas de perecederos; sus movimientos por camión no están afectados por esta incidencia.",
+      "impacto": "Riesgo de retrasos en entregas interiores y conexiones de exportación durante las semanas festivas.",
+      "accion": "Confirmar el estatus de cada reserva ferroviaria y evaluar alternativas de autotransporte con el operador.",
       "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg"
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg",
+      "sourceUrl": "https://www.seaboardmarine.com/customer-advisories/service-advisory-portmiami-rail-disruption/"
+    },
+    {
+      "region": "MÉXICO · TRANSPORTE TERRESTRE",
+      "modo": "ALTA · RESTRICCIONES PROGRAMADAS",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tractor-semitrailer-semitrailer.jpg",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "titular": "México: restricciones de carga especializada por Navidad",
+      "dato": "El calendario de SICT prohíbe la circulación de equipos especiales sujetos al permiso los días 24, 25, 27 y 31 de diciembre y 1, 3 y 6 de enero. En los demás días aplican horarios específicos. El 22 de diciembre N+ reportó incidencias viales puntuales con base en CAPUFE y Guardia Nacional.",
+      "impacto": "Posibles ajustes de entregas de maquinaria y carga sobredimensionada; la restricción no abarca todo el autotransporte.",
+      "accion": "Confirmar permisos, horarios y rutas antes del despacho; anticipar maniobras y entregas.",
+      "fotoCredito": "Archivo Campeche, 2005 · M.J. Lewandowski · CC BY-SA 3.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Tractor-semitrailer-semitrailer.jpg",
+      "sourceUrl": "https://www.gob.mx/sict/prensa/anuncia-sict-horarios-de-circulacion-para-el-transporte-de-carga-durante-vacaciones-de-fin-de-ano?idiom=es"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "India–LatAm | Recargo marítimo",
+      "bandera": "https://flagcdn.com/w40/in.png",
+      "texto": "Maersk anunció el 21 dic. cambios al Emergency Contingency Surcharge (ECS) desde el subcontinente indio hacia la costa oeste de Sudamérica, Caribe y Centroamérica, aplicables desde el 1 ene. de 2027 según su fecha de cálculo de precio. Verificar origen, equipo y contrato.",
+      "sourceUrl": "https://www.maersk.com/news/articles/2026/12/21/emergency-contingency-surcharge-indian-subcontinent-latin-america"
+    },
+    {
+      "titulo": "México | Incidencias carreteras",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "El reporte N+ del 22 dic. recoge afectaciones viales puntuales, incluida carga vehicular y neblina en La Tinaja–Isla. Información en desarrollo; revisar reportes oficiales antes de salir.",
+      "sourceUrl": "https://www.nmas.com.mx/movilidad/lista-bloqueos-carreteras-hoy-22-de-diciembre-2026-accidentes-y-cierres-capufe-gn/"
+    },
+    {
+      "titulo": "México | Trámites SICT",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "Desde el 21 dic. y hasta el 6 ene. rige el periodo de suspensión de determinados trámites administrativos de SICT; consultar días inhábiles y excepciones de la disposición.",
+      "sourceUrl": "https://www.gob.mx/sict/prensa/informa-sict-de-la-suspension-de-tramites-a-partir-del-21-de-diciembre-y-hasta-el-6-de-enero"
+    },
+    {
+      "titulo": "EE. UU. | Costa Oeste",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "texto": "Transport Topics informó el 21 dic. que persistían presiones ferroviarias en LA/Long Beach pese al descenso mensual de importaciones. Cerca de 47,500 contenedores esperaban tren al 25 nov.; no es un conteo actual.",
+      "sourceUrl": "https://www.ttnews.com/articles/port-truckers-rail-backlogs"
+    },
+    {
+      "titulo": "Global | Capacidad marítima",
+      "bandera": "",
+      "texto": "Drewry prevé 7% de cancelaciones de salidas programadas entre el 21 dic. y el 24 ene. en grandes rutas Este–Oeste. La mayoría de los servicios continúa prevista.",
+      "sourceUrl": "https://www.drewry.co.uk/supply-chain-advisors/cancelled-sailings-tracker"
+    },
+    {
+      "titulo": "Asia–Europa | Canal de Suez",
+      "bandera": "",
+      "texto": "Maersk programó la transición gradual de AE2, AE3 y AE1 a Suez: AE3 desde Shanghai el 20 dic. y AE1 el 14 ene.; confirmar ejecución e itinerario, sujeto a cambios.",
+      "sourceUrl": "https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december"
+    },
+    {
+      "titulo": "Asia–Sudamérica | Servicios marítimos",
+      "bandera": "",
+      "texto": "Maersk anunció la omisión programada de la salida de Shanghai del 20 dic. hacia la costa este latinoamericana; confirmar la siguiente salida y transición al servicio dedicado.",
+      "sourceUrl": "https://www.maersk.com/es-mx/news/articles/2026/12/08/latin-america-market-update-december"
+    },
+    {
+      "titulo": "Brasil | Puertos",
+      "bandera": "https://flagcdn.com/w40/br.png",
+      "texto": "El informe de Maersk del 8 dic. describió presión temporal en terminales del sur de Brasil por patios, accesos, clima y congestión. Confirmar condiciones actuales y ventanas.",
+      "sourceUrl": "https://www.maersk.com/es-mx/news/articles/2026/12/08/latin-america-market-update-december"
+    },
+    {
+      "titulo": "Chile y Perú | Conectividad",
+      "bandera": "https://flagcdn.com/w40/cl.png",
+      "texto": "El informe regional de Maersk del 8 dic. mantiene operaciones regionales en la costa oeste sudamericana. Validar itinerario, citas y condiciones terrestres con cada operador.",
+      "sourceUrl": "https://www.maersk.com/es-mx/news/articles/2026/12/08/latin-america-market-update-december"
+    },
+    {
+      "titulo": "Calendario | Próximos hitos",
+      "bandera": "",
+      "texto": "24, 25, 27 y 31 dic.; 1, 3 y 6 ene.: restricciones SICT para carga especial. 1 ene.: nuevo ECS de Maersk India–LatAm. 14 ene.: salida AE1 prevista hacia Suez. 24 ene.: fin del periodo de previsión Drewry.",
+      "sourceUrl": "https://www.gob.mx/sict/prensa/anuncia-sict-horarios-de-circulacion-para-el-transporte-de-carga-durante-vacaciones-de-fin-de-ano?idiom=es"
+    },
     {
       "titulo": "EE. UU. | Savannah",
       "bandera": "https://flagcdn.com/w40/us.png",
@@ -90,24 +153,9 @@ const brief = {
       "texto": "Reporte del 10 dic.: contenedores llenos de importación ocupan aproximadamente 73% del patio de MICT, frente a una distribución de diseño de 55%. Posibles dificultades para devolución de vacíos."
     },
     {
-      "titulo": "Asia–Sudamérica | Servicios marítimos",
-      "bandera": "",
-      "texto": "Maersk informó el 8 de diciembre sobre la última salida prevista desde Shanghai bajo el esquema conjunto anterior y presión operativa temporal en el sur de Brasil. Confirmar la ejecución de los nuevos itinerarios."
-    },
-    {
       "titulo": "Global | Riesgo climático",
       "bandera": "",
       "texto": "El ITF publicó el 10 dic. una alerta sobre posibles efectos de un El Niño muy fuerte en redes marítimas, aéreas y terrestres. Es una advertencia de riesgo, no una confirmación de cierres."
-    },
-    {
-      "titulo": "México | Carga sobredimensionada",
-      "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Calendario SICT vigente del 11 dic. al 6 ene.; próximo día sin circulación para transporte especializado sujeto al aviso: 18 dic. Consultar horarios, permisos y excepciones oficiales."
-    },
-    {
-      "titulo": "Perú | Feriados nacionales",
-      "bandera": "https://flagcdn.com/w40/pe.png",
-      "texto": "Concluyeron los feriados del 8 y 9 de diciembre. Confirmar normalización de citas y atención con cada operador."
     },
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
@@ -115,34 +163,14 @@ const brief = {
       "texto": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento. No se ha verificado una actualización posterior."
     },
     {
-      "titulo": "México | Incidencias carreteras",
-      "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "El 16 dic. se reportó el levantamiento de bloqueos de transportistas en Veracruz–Cardel. N+ mantiene seguimiento de incidencias carreteras el 17 dic.; confirmar condiciones actuales con CAPUFE y Guardia Nacional."
-    },
-    {
-      "titulo": "India | Niebla y conexiones con Delhi",
-      "bandera": "https://flagcdn.com/w40/in.png",
-      "texto": "El IMD mantiene alerta por niebla densa para Haryana, Chandigarh y Delhi el 7 dic. Confirmar recolecciones y vuelos; no se confirma cierre general del aeropuerto."
-    },
-    {
       "titulo": "Europa | Patios portuarios",
       "bandera": "https://flagcdn.com/w40/eu.png",
       "texto": "Hapag-Lloyd, semana 50: ocupación de patios de 85–90% en PSA 913 (Amberes) y 80–85% en RWG (Róterdam). Revisar citas y tiempos libres."
     },
     {
-      "titulo": "Mercado marítimo | Tarifas y capacidad",
-      "bandera": "",
-      "texto": "Drewry: WCI de US$4,358 por FEU al 10 dic. (+1%); el tracker del 11 dic. prevé 48 cancelaciones de 737 salidas entre el 14 dic. y el 17 ene. No se ha verificado una lectura WCI posterior."
-    },
-    {
       "titulo": "España | Las Palmas",
       "bandera": "https://flagcdn.com/w40/es.png",
       "texto": "Acuerdo del 1 dic.: paro aplazado hasta el 31 de enero de 2027. Confirmar recuperación de retiros y entregas."
-    },
-    {
-      "titulo": "Asia–Europa | Canal de Suez",
-      "bandera": "",
-      "texto": "La transición gradual de servicios Gemini AE1, AE2 y AE3 a Suez continúa prevista entre diciembre y enero. Confirmar itinerario de cada buque; no implica normalización de todas las rutas."
     },
     {
       "titulo": "Europa | Reino Unido e Irlanda",
@@ -153,11 +181,6 @@ const brief = {
       "titulo": "Europa | Carga aérea",
       "bandera": "https://flagcdn.com/w40/eu.png",
       "texto": "Maersk advierte capacidad ajustada para diciembre por demanda estacional y tecnológica. Reservar embarques críticos con anticipación."
-    },
-    {
-      "titulo": "Europa | Italia",
-      "bandera": "https://flagcdn.com/w40/it.png",
-      "texto": "Informe del 11 dic. señala congestión ferroviaria con retrasos y cancelaciones puntuales. Nuevas acciones laborales anunciadas para el 18 dic.; verificar disponibilidad."
     },
     {
       "titulo": "Asia | China y conexiones",
@@ -173,88 +196,53 @@ const brief = {
       "titulo": "Colombia | Cartagena",
       "bandera": "https://flagcdn.com/w40/co.png",
       "texto": "Riesgo de demoras en conexiones feeder por incidencias intermodales."
-    },
-    {
-      "titulo": "Chile | Cruces internacionales",
-      "bandera": "https://flagcdn.com/w40/cl.png",
-      "texto": "Sin confirmación nueva de cierres generalizados; verificar estado oficial de cada paso antes de despachar."
-    },
-    {
-      "titulo": "Perú | Puertos",
-      "bandera": "https://flagcdn.com/w40/pe.png",
-      "texto": "Sin dato nuevo verificado de interrupciones generalizadas; confirmar disponibilidad y citas con operador."
-    },
-    {
-      "titulo": "Brasil | Santos",
-      "bandera": "https://flagcdn.com/w40/br.png",
-      "texto": "Sin medición nueva verificada en esta edición; confirmar condiciones con terminal."
-    },
-    {
-      "titulo": "EE. UU. | Costa Oeste",
-      "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "El informe China–U.S. Freight Market Update del 15 de diciembre señala que cerca de tres de cada diez contenedores que esperaban tren en terminal el 11 de diciembre llevaban nueve días o más. Long Beach registró 897,859 TEU en noviembre, según el mismo informe."
-    },
-    {
-      "titulo": "Asia–LatAm | Recargos",
-      "bandera": "",
-      "texto": "Revalidar los ajustes tarifarios anunciados para diciembre antes de cotizar; no asumir aplicación universal."
-    },
-    {
-      "titulo": "Calendario | Próximos hitos",
-      "bandera": "",
-      "texto": "18 dic.: restricciones SICT para carga especializada y acciones laborales anunciadas en Italia. 21 dic.: reunión prevista en Guanajuato. 25 dic. y 1 ene.: cierre de oficina Maersk CDMX. 27 dic.: reducción prevista de calado Neopanamax."
     }
   ],
   "metricas": [
     {
-      "indicador": "Shanghai–Los Ángeles",
-      "valor": "US$6,523",
-      "tendencia": "por FEU · −3% semanal · Drewry 10 dic."
-    },
-    {
-      "indicador": "Shanghai–Nueva York",
-      "valor": "US$7,386",
-      "tendencia": "por FEU · estable · Drewry 10 dic."
+      "indicador": "Drewry WCI global",
+      "valor": "US$4,609",
+      "tendencia": "por FEU · +6% semanal · 17 dic."
     },
     {
       "indicador": "Shanghai–Róterdam",
-      "valor": "US$4,244",
-      "tendencia": "por FEU · +6% semanal · Drewry 10 dic."
+      "valor": "US$4,869",
+      "tendencia": "por FEU · +15% semanal · Drewry 17 dic."
     },
     {
       "indicador": "Shanghai–Génova",
-      "valor": "US$5,793",
-      "tendencia": "por FEU · +4% semanal · Drewry 10 dic."
+      "valor": "US$6,670",
+      "tendencia": "por FEU · +15% semanal · Drewry 17 dic."
     },
     {
-      "indicador": "Drewry WCI global",
-      "valor": "US$4,358",
-      "tendencia": "por FEU · +1% semanal · Drewry 10 dic."
+      "indicador": "Shanghai–Los Ángeles",
+      "valor": "US$6,316",
+      "tendencia": "por FEU · −3% semanal · Drewry 17 dic."
+    },
+    {
+      "indicador": "Shanghai–Nueva York",
+      "valor": "US$7,660",
+      "tendencia": "por FEU · +4% semanal · Drewry 17 dic."
     },
     {
       "indicador": "Drewry · Intra-Asia",
-      "valor": "US$1,525",
-      "tendencia": "por FEU · +1% semanal · 10 dic."
+      "valor": "US$1,542",
+      "tendencia": "por FEU · +1% semanal · 17 dic."
     },
     {
-      "indicador": "LA / Long Beach · ferrocarril",
-      "valor": "11 / 12 días",
-      "tendencia": "Permanencia media · informe 1 dic."
+      "indicador": "Drewry · salidas canceladas",
+      "valor": "7%",
+      "tendencia": "Previsión 18 dic. · 21 dic.–24 ene."
     },
     {
-      "indicador": "India · Nhava Sheva",
-      "valor": "2.56 días",
-      "tendencia": "Espera media de buques · informe 1 dic."
+      "indicador": "Global · volumen portuario",
+      "valor": "−3.2%",
+      "tendencia": "mensual en octubre · +3.5% interanual · Drewry 21 dic."
     },
     {
-      "indicador": "Sudáfrica · Durban",
-      "valor": "8 días",
-      "tendencia": "Espera media de buques · informe 1 dic."
-    },
-    {
-      "indicador": "Transnet · capacidad operativa",
-      "valor": "≈85%",
-      "tendencia": "Reporte gubernamental 10 dic."
+      "indicador": "LA / Long Beach · espera de tren",
+      "valor": "≈47,500",
+      "tendencia": "Contenedores al 25 nov. · reporte 21 dic."
     },
     {
       "indicador": "Manila · patio de importación",
@@ -272,48 +260,26 @@ const brief = {
       "tendencia": "Reporte 12 dic. · antes 94%"
     },
     {
-      "indicador": "LA / Long Beach · espera ferroviaria",
-      "valor": "≈30%",
-      "tendencia": "9 días o más · dato 11 dic., informe 15 dic."
-    },
-    {
-      "indicador": "Drewry · salidas canceladas",
-      "valor": "48 / 737",
-      "tendencia": "Previsión 11 dic. · 14 dic.–17 ene."
-    },
-    {
       "indicador": "Savannah · volumen noviembre",
       "valor": "503,499 TEU",
       "tendencia": "+13.6% interanual · reporte 17 dic."
     }
   ],
   "recomendaciones": [
-    "Reino Unido: confirmar depósitos autorizados y devolución de vacíos con Maersk.",
-    "Francia: confirmar continuidad de maniobras; el paro no se reanudó según reporte del 16 dic.",
-    "EE. UU.: revalidar conexión ferroviaria y días libres.",
-    "México: verificar incidencias vigentes y restricciones SICT del 18 dic. antes de despachar.",
-    "Brasil: verificar capacidad y plazos tras reapertura de GRU.",
-    "Sudáfrica: comprobar recuperación de sistemas y citas en Ciudad del Cabo.",
-    "México: programar carga especializada conforme al calendario SICT y verificar rutas.",
-    "Fin de año: confirmar cierres, horarios de aduanas y citas antes de los festivos.",
-    "Asia–Europa: revalidar tarifas y espacio ante el incremento de precios del 10 dic.",
-    "EE. UU.: confirmar citas y capacidad terrestre en Los Ángeles y Long Beach.",
-    "Róterdam: comprobar recuperación de accesos y terminales antes de comprometer entregas.",
-    "México: revisar operaciones IMMEX V5 con asesores fiscales; no extrapolar el fallo a todas las exportaciones.",
-    "Panamá: verificar restricciones de peso y calado para tránsitos desde el 27 dic.",
-    "Manila: confirmar devolución de vacíos y citas de retiro.",
-    "Asia–Sudamérica: revalidar itinerarios y reservas ante la transición de servicios.",
-    "India: confirmar visibilidad, recolección y vuelo antes de comprometer entregas.",
-    "Italia: validar disponibilidad de autotransporte por el paro anunciado del 7 dic. y nuevas acciones del 18 dic.",
-    "México: validar incidencias carreteras con el transportista y autoridades.",
-    "Las Palmas: verificar recuperación de citas y retiros tras el acuerdo.",
-    "Reino Unido e Irlanda: confirmar transporte interior y disponibilidad de almacenamiento.",
-    "Asia–Europa: confirmar itinerario efectivo y ETA con naviera durante la transición a Suez.",
-    "Carga aérea: reservar capacidad para embarques críticos de diciembre.",
-    "Revalidar recargos y cotizaciones; las referencias Drewry del 10 dic. no son tarifas all-in."
+    "Reservar espacio y revalidar tarifas de enero ante el incremento WCI y las salidas canceladas.",
+    "PortMiami: confirmar conexiones ferroviarias y alternativas terrestres con Seaboard Marine.",
+    "México: programar carga especializada conforme al calendario oficial de SICT, incluidos festivos.",
+    "México: verificar condiciones carreteras y plazos de trámites antes de despachar.",
+    "India–LatAm: verificar aplicación del recargo ECS desde el 1 de enero según equipo, origen y contrato.",
+    "Asia–Sudamérica: confirmar siguiente salida y servicio tras los cambios de diciembre.",
+    "EE. UU.: revisar conexiones interiores y días libres en LA/Long Beach.",
+    "Asia–Europa: verificar itinerarios efectivos durante la transición a Suez.",
+    "Fin de año: confirmar horarios de terminales, aduanas y citas con cada operador.",
+    "Revalidar cotizaciones: índices y recargos de referencia no equivalen a tarifas all-in."
   ]
 };
 const retrasos = [
+  {"puerto":"EE. UU. · PortMiami","tiempo":"21 dic. · aviso Seaboard Marine","estado":"Interrupción ferroviaria por falla mecánica y capacidad limitada fuera del puerto. Transporte por camión no afectado por esta incidencia según el operador."},
   {
     "puerto": "Sudáfrica · Transnet",
     "tiempo": "10 dic. · ≈85% capacidad",
@@ -492,6 +458,7 @@ export default function Home() {
                 </h3>
 
                 <p className="mt-4 text-sm leading-6 text-gray-600">{item.dato}</p>
+                <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-xs font-semibold text-[#003C6F] underline">Consultar fuente ↗</a>
 
                 <div className="mt-5 border-t border-gray-200 pt-4">
                   <p className="text-xs font-bold tracking-[0.14em] text-[#003C6F]">
@@ -549,6 +516,7 @@ export default function Home() {
                 </h3>
 
                 <p className="mt-3 text-sm leading-6 text-gray-600">{item.texto}</p>
+                {"sourceUrl" in item && item.sourceUrl ? <a href={String(item.sourceUrl)} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-xs font-semibold text-[#003C6F] underline">Consultar fuente ↗</a> : null}
               </div>
             ))}
           </div>
@@ -556,7 +524,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 15 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas del 1 de diciembre y novedades del 6–15 de diciembre o semana 50, según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 22 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas y avisos operativos de diciembre, con fechas específicas según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -667,7 +635,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: martes 15 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: martes 22 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
