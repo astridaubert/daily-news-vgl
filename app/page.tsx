@@ -4,7 +4,7 @@ import Image from "next/image";
 const brief = {
   "fecha": "miércoles 23 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: interrupciones en aduanas mexicanas y recuperación gradual de Manzanillo; presión sobre espacio marítimo transpacífico y congestión en puertos del norte de Europa. Preparar operaciones de Navidad y reservas de enero.",
+  "subtitulo": "Prioridades: recuperación gradual de aduanas mexicanas y Manzanillo; San Antonio (Chile) levanta la huelga con itinerarios por confirmar; presión sobre espacio marítimo desde Asia. Vigilamos congestión en Europa y las restricciones navideñas en México.",
   "noticias": [
     {
       "region": "MÉXICO · ADUANAS",
@@ -20,33 +20,57 @@ const brief = {
       "sourceUrl": "https://t21.com.mx/fallas-en-sistemas-aduaneros-en-mexico-presionan-cadenas-de-suministro-en-cierre-de-2026/"
     },
     {
-      "region": "ASIA · TRANSPACÍFICO",
-      "modo": "ALTA · CAPACIDAD Y TARIFAS",
-      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg/1280px-CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water%2C_5_May_2026.jpg",
-      "bandera": "https://flagcdn.com/w40/cn.png",
-      "titular": "Asia–EE. UU.: espacio ajustado rumbo a enero",
-      "dato": "CV International informó el 22 de diciembre que las navieras elevaron tarifas spot el día 15 y prevén nuevos ajustes el 1 y 15 de enero. Shanghai registra mayores esperas y se están ajustando escalas y salidas.",
-      "impacto": "Posibles cambios de itinerario y presión en costos y disponibilidad durante enero, antes del Año Nuevo Lunar del 6 de febrero.",
-      "accion": "Revalidar espacio, itinerario y tarifa antes de confirmar fechas de entrega; reservar con anticipación.",
-      "fotoCredito": "Imagen ilustrativa: BrayLockBoy · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Jean_Mermoz_underway_on_Southampton_Water,_5_May_2026.jpg",
-      "sourceUrl": "https://cvinternational.com/global-logistics-update-december-22-2026/"
+      "region": "CHILE · SAN ANTONIO",
+      "modo": "ALTA · RECUPERACIÓN OPERATIVA",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/08/Descarga_contenedores_san_antonio_terminal_internacional.jpg",
+      "bandera": "https://flagcdn.com/w40/cl.png",
+      "titular": "San Antonio: termina huelga en STI",
+      "dato": "El 22 de diciembre, el sindicato y San Antonio Terminal Internacional alcanzaron un acuerdo. STI anunció la reanudación normal de sus operaciones desde el tercer turno de esa jornada. Maersk desvió el Polar Colombia a Valparaíso durante la paralización.",
+      "impacto": "Pueden persistir ajustes en itinerarios, despachos y conexiones de exportación, especialmente de perecederos hacia Asia.",
+      "accion": "Confirmar recaladas, citas de camiones y embarques reefer con la terminal y la naviera.",
+      "fotoCredito": "Archivo STI, 2012 · Cristiangonzalo.m · CC BY-SA 3.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Descarga_contenedores_san_antonio_terminal_internacional.jpg",
+      "sourceUrl": "https://portalportuario.cl/sindicato-firma-acuerdo-y-levanta-huelga-en-san-antonio-terminal-internacional/"
     },
     {
-      "region": "EUROPA · PUERTOS DEL NORTE",
-      "modo": "ALTA · CONGESTIÓN PORTUARIA",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/45/Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "bandera": "https://flagcdn.com/w40/eu.png",
-      "titular": "Amberes y Bremerhaven: presión en patios",
-      "dato": "IAM publicó el 22 de diciembre un informe de SEACO que sitúa la utilización de patios por encima de 90% en Amberes y Bremerhaven, y cerca de 75% en London Gateway y Southampton.",
-      "impacto": "La saturación puede afectar rotación de contenedores, conexiones intermodales y tiempos de retiro durante las fiestas.",
-      "accion": "Coordinar citas y días libres con terminales; prever alternativas si cambia la escala del buque.",
-      "fotoCredito": "Imagen ilustrativa de carga y comercio marítimo · AgainErick · CC BY-SA 4.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-      "sourceUrl": "https://iamovers.org/news/seaco-report-tight-trucking-capacity-and-port-congestion-expected-over-the-holidays/"
+      "region": "ASIA · TRANSPACÍFICO",
+      "modo": "ALTA · CAPACIDAD Y TARIFAS",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Yangshan_Intermodal_Container_Port.JPG/1280px-Yangshan_Intermodal_Container_Port.JPG",
+      "bandera": "https://flagcdn.com/w40/cn.png",
+      "titular": "Asia: espacio ajustado antes de enero",
+      "dato": "CV International reportó el 22 de diciembre aumento de las tarifas spot transpacíficas desde el día 15, con nuevas alzas previstas para el 1 y 15 de enero. También señaló congestión creciente en Shanghai y presión de capacidad hasta el Año Nuevo Lunar (6 de febrero).",
+      "impacto": "Riesgo de modificaciones de itinerario, salidas omitidas y costos mayores para importaciones desde Asia.",
+      "accion": "Confirmar espacio y tarifas con anticipación; revisar rutas y fechas de corte antes de comprometer entregas.",
+      "fotoCredito": "Archivo Yangshan, 2013 · Acstar · CC0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Yangshan_Intermodal_Container_Port.JPG",
+      "sourceUrl": "https://cvinternational.com/global-logistics-update-december-22-2026/"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Europa | Amberes y Bremerhaven",
+      "bandera": "https://flagcdn.com/w40/eu.png",
+      "texto": "IAM publicó el 22 de diciembre un informe de SEACO que sitúa la utilización de patios por encima de 90% en Amberes y Bremerhaven, y cerca de 75% en London Gateway y Southampton. Coordinar citas y días libres con terminales; prever alternativas si cambia la escala del buque.",
+      "sourceUrl": "https://iamovers.org/news/seaco-report-tight-trucking-capacity-and-port-congestion-expected-over-the-holidays/"
+    },
+    {
+      "titulo": "Europa | Alemania · depósitos de contenedores",
+      "bandera": "https://flagcdn.com/w40/de.png",
+      "texto": "Kuehne+Nagel informó el 22 dic. una falla de sistemas de DB Intermodal Services iniciada el día 21 que afecta el manejo, retiro y devolución de contenedores vacíos en Alemania. Confirmar recuperación y procedimientos alternativos.",
+      "sourceUrl": "https://mykn.kuehne-nagel.com/news/article/it-disruptions-affect-container-depots-and"
+    },
+    {
+      "titulo": "Medio Oriente | Costos de transporte",
+      "bandera": "",
+      "texto": "Maersk informó el 23 dic. medidas de recuperación de costos para determinadas reservas con destino al Golfo y volatilidad en combustible aéreo, con un recargo mínimo de 15% sobre la tarifa de transporte aéreo según su aviso. Verificar alcance y vigencia.",
+      "sourceUrl": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
+    },
+    {
+      "titulo": "Global | Tarifas marítimas",
+      "bandera": "",
+      "texto": "Última referencia Drewry WCI disponible en esta edición: US$4,609 por FEU al 17 dic. (+6% semanal). El índice no equivale a una tarifa contractual o all-in.",
+      "sourceUrl": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
+    },
     {
       "titulo": "México | Manzanillo",
       "bandera": "https://flagcdn.com/w40/mx.png",
@@ -134,7 +158,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "24, 25, 27 y 31 dic.; 1, 3 y 6 ene.: restricciones SICT para carga especial. 1 ene.: nuevo ECS de Maersk India–LatAm. 14 ene.: salida AE1 prevista hacia Suez. 24 ene.: fin del periodo de previsión Drewry.",
+      "texto": "24, 25, 27 y 31 dic.; 1, 3 y 6 ene.: restricciones SICT. 1 ene.: nuevo ECS India–LatAm; 1 y 15 ene.: alzas spot transpacíficas previstas según CVI. 14 ene.: salida AE1 prevista hacia Suez. 24 ene.: fin de la previsión Drewry. 6 feb.: Año Nuevo Lunar.",
       "sourceUrl": "https://www.gob.mx/sict/prensa/anuncia-sict-horarios-de-circulacion-para-el-transporte-de-carga-durante-vacaciones-de-fin-de-ano?idiom=es"
     },
     {
@@ -303,6 +327,8 @@ const brief = {
   "recomendaciones": [
     "México: verificar que los pedimentos sean válidos y confirmar citas y condiciones de acceso antes del despacho.",
     "Manzanillo: coordinar la recuperación de retiros con terminales; prever tiempo adicional por rezago.",
+    "Chile: confirmar reapertura efectiva de citas y despachos en STI, y recaladas de carga refrigerada hacia Asia.",
+    "Alemania: verificar la recuperación de los sistemas intermodales y alternativas de devolución de vacíos.",
     "Transpacífico: anticipar reservas de enero y revalidar tarifas y escalas antes del Año Nuevo Lunar.",
     "Norte de Europa: monitorear ocupación, conexiones intermodales y disponibilidad de citas.",
     "México: programar carga especializada conforme al calendario oficial de SICT, incluidos festivos.",
@@ -325,6 +351,16 @@ const retrasos = [
     "puerto": "México · Tijuana",
     "tiempo": "6–7 h · 21 dic.",
     "estado": "Esperas reportadas por T21; referencia histórica, no tiempo actual."
+  },
+  {
+    "puerto": "Chile · San Antonio (STI)",
+    "tiempo": "22 dic. · acuerdo",
+    "estado": "STI anunció reanudación normal desde el tercer turno; confirmar recuperación de citas, despachos e itinerarios."
+  },
+  {
+    "puerto": "Alemania · DB Intermodal Services",
+    "tiempo": "22 dic. · aviso Kuehne+Nagel",
+    "estado": "Falla de sistemas desde el 21 dic. afecta operaciones con vacíos; verificar recuperación."
   },
   {
     "puerto": "China · Qingdao",
