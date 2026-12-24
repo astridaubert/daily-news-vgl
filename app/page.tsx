@@ -1,52 +1,70 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 23 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 24 DICIEMBRE 2026
 const brief = {
-  "fecha": "miércoles 23 de diciembre de 2026",
+  "fecha": "jueves 24 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades: recuperación gradual de aduanas mexicanas y Manzanillo; San Antonio (Chile) levanta la huelga con itinerarios por confirmar; presión sobre espacio marítimo desde Asia. Vigilamos congestión en Europa y las restricciones navideñas en México.",
+  "subtitulo": "Prioridades de Nochebuena: saturación aduanera en Tijuana, restricciones de carga especializada en México y recuperación de San Antonio (Chile). Aumenta la presión de costos Asia–Europa; monitoreamos conexiones ferroviarias en California y rezagos portuarios.",
   "noticias": [
     {
-      "region": "MÉXICO · ADUANAS",
+      "region": "MÉXICO · FRONTERA",
       "modo": "ALTA · DEMORAS EN DESPACHO",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tractor-semitrailer-semitrailer.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "Fallas aduaneras presionan el cierre de año",
-      "dato": "CAAAREM reportó problemas de conexión a los sistemas de validación el 22 de diciembre. T21 documentó esperas de seis a siete horas en Tijuana el día 21; COPOMA informó la reanudación gradual en Manzanillo el día 22, tras restablecerse los sistemas locales.",
-      "impacto": "Riesgo de demoras fronterizas, citas perdidas y sobrecostos por inmovilización de unidades. El restablecimiento del sistema no implica que se haya liberado el rezago.",
-      "accion": "Confirmar validación de pedimentos, citas y secuencia de ingreso con aduana y terminal antes de movilizar unidades.",
+      "titular": "Tijuana: filas de más de 11 km por el AVC",
+      "dato": "El 24 de diciembre, Animal Político informó que el CCE y Canacar advierten filas superiores a 11 km y esperas de hasta seis horas tras la implementación del Aviso de Cruce. El despacho se redujo a unos 70–80 camiones por hora según los organismos empresariales.",
+      "impacto": "Riesgo de pérdida de citas, sobrecostos y retrasos en entregas hacia Estados Unidos. Los tiempos son reportados, no mediciones en vivo.",
+      "accion": "Revalidar el AVC y la capacidad de despacho con el agente aduanal; confirmar citas y condiciones de cruce antes de movilizar unidades.",
       "fotoCredito": "Archivo Campeche, 2005 · M.J. Lewandowski · CC BY-SA 3.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Tractor-semitrailer-semitrailer.jpg",
-      "sourceUrl": "https://t21.com.mx/fallas-en-sistemas-aduaneros-en-mexico-presionan-cadenas-de-suministro-en-cierre-de-2026/"
+      "sourceUrl": "https://grupoanimal.mx/baja-california/economia/aduana-tijuana-esperas-seis-horas-fallas-avc-canacar-anam"
     },
     {
       "region": "CHILE · SAN ANTONIO",
-      "modo": "ALTA · RECUPERACIÓN OPERATIVA",
+      "modo": "MEDIA–ALTA · RECUPERACIÓN OPERATIVA",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/08/Descarga_contenedores_san_antonio_terminal_internacional.jpg",
       "bandera": "https://flagcdn.com/w40/cl.png",
-      "titular": "San Antonio: termina huelga en STI",
-      "dato": "El 22 de diciembre, el sindicato y San Antonio Terminal Internacional alcanzaron un acuerdo. STI anunció la reanudación normal de sus operaciones desde el tercer turno de esa jornada. Maersk desvió el Polar Colombia a Valparaíso durante la paralización.",
+      "titular": "San Antonio: seguimiento tras el fin de la huelga",
+      "dato": "El acuerdo entre STI y su sindicato fue confirmado por La Nación el 23 de diciembre. La terminal comunicó la normalización de operaciones tras el acuerdo del día 22; aún debe verificarse la eliminación del rezago.",
       "impacto": "Pueden persistir ajustes en itinerarios, despachos y conexiones de exportación, especialmente de perecederos hacia Asia.",
       "accion": "Confirmar recaladas, citas de camiones y embarques reefer con la terminal y la naviera.",
       "fotoCredito": "Archivo STI, 2012 · Cristiangonzalo.m · CC BY-SA 3.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Descarga_contenedores_san_antonio_terminal_internacional.jpg",
-      "sourceUrl": "https://portalportuario.cl/sindicato-firma-acuerdo-y-levanta-huelga-en-san-antonio-terminal-internacional/"
+      "sourceUrl": "https://www.lanacion.cl/sti-y-sindicato-alcanzan-acuerdo-y-ponen-fin-a-huelga-legal-en-puerto-de-san-antonio/"
     },
     {
-      "region": "ASIA · TRANSPACÍFICO",
+      "region": "ASIA · EUROPA",
       "modo": "ALTA · CAPACIDAD Y TARIFAS",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Yangshan_Intermodal_Container_Port.JPG/1280px-Yangshan_Intermodal_Container_Port.JPG",
       "bandera": "https://flagcdn.com/w40/cn.png",
-      "titular": "Asia: espacio ajustado antes de enero",
-      "dato": "CV International reportó el 22 de diciembre aumento de las tarifas spot transpacíficas desde el día 15, con nuevas alzas previstas para el 1 y 15 de enero. También señaló congestión creciente en Shanghai y presión de capacidad hasta el Año Nuevo Lunar (6 de febrero).",
-      "impacto": "Riesgo de modificaciones de itinerario, salidas omitidas y costos mayores para importaciones desde Asia.",
-      "accion": "Confirmar espacio y tarifas con anticipación; revisar rutas y fechas de corte antes de comprometer entregas.",
+      "titular": "Asia–Europa: presión de tarifas rumbo a enero",
+      "dato": "El informe de mercado del 24 dic. mantiene como última referencia WCI la del 17 dic.: las rutas Shanghai–Róterdam y Shanghai–Génova aumentaron 15% semanal. Maersk anunció que su PSS de Lejano Oriente al norte de Europa será de US$1,000 por 20 pies y US$2,000 por 40 o 45 pies desde el 1 de enero de 2027 según fecha de cálculo.",
+      "impacto": "Los embarques previstos para enero pueden afrontar costos adicionales y ajustes de disponibilidad, especialmente antes del Año Nuevo Lunar.",
+      "accion": "Revalidar la cotización integral, fecha de cálculo, disponibilidad de espacio y recargos por naviera antes de confirmar reservas.",
       "fotoCredito": "Archivo Yangshan, 2013 · Acstar · CC0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Yangshan_Intermodal_Container_Port.JPG",
-      "sourceUrl": "https://cvinternational.com/global-logistics-update-december-22-2026/"
+      "sourceUrl": "https://www.maersk.com/fr-fr/news/articles/2026/12/14/pss-update-far-east-asia-to-north-europe-jan"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "Brasil | Santos · recuperación",
+      "bandera": "https://flagcdn.com/w40/br.png",
+      "texto": "Everstream reportó el 23 dic. que al 15 de diciembre se había restablecido más del 90% de los sistemas afectados por el incidente informático de noviembre. Confirmar disponibilidad de servicios y liberación de carga.",
+      "sourceUrl": "https://www.everstream.ai/risk-centers/port-congestion-report-23-december-2026/"
+    },
+    {
+      "titulo": "Asia–Europa | Recargo PSS",
+      "bandera": "",
+      "texto": "Maersk anunció el 14 dic. nuevos niveles PSS desde el 1 ene. de 2027: US$1,000 por 20 pies y US$2,000 por 40/45 pies en su servicio Lejano Oriente–norte de Europa. Revalidar contrato y fecha de cálculo.",
+      "sourceUrl": "https://www.maersk.com/fr-fr/news/articles/2026/12/14/pss-update-far-east-asia-to-north-europe-jan"
+    },
+    {
+      "titulo": "ASIA | Transpacífico",
+      "bandera": "https://flagcdn.com/w40/cn.png",
+      "texto": "CV International informó el 22 dic. alzas spot desde el 15, con nuevos incrementos previstos el 1 y 15 ene. y presión de espacio antes del Año Nuevo Lunar. Confirmar con naviera.",
+      "sourceUrl": "https://cvinternational.com/global-logistics-update-december-22-2026/"
+    },
     {
       "titulo": "Europa | Amberes y Bremerhaven",
       "bandera": "https://flagcdn.com/w40/eu.png",
@@ -68,26 +86,26 @@ const brief = {
     {
       "titulo": "Global | Tarifas marítimas",
       "bandera": "",
-      "texto": "Última referencia Drewry WCI disponible en esta edición: US$4,609 por FEU al 17 dic. (+6% semanal). El índice no equivale a una tarifa contractual o all-in.",
-      "sourceUrl": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
+      "texto": "El reporte del 24 dic. de Ocean Freight Japan conserva como referencia el Drewry WCI del 17 dic.: US$4,609 por FEU (+6% semanal). Al corte de su publicación aún no había salido una nueva lectura de Drewry. El índice no es una cotización all-in.",
+      "sourceUrl": "https://hub.oceanfreight.jp/en/news/shipping-weekly-2026-12-24/"
     },
     {
       "titulo": "México | Manzanillo",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "COPOMA comunicó el 22 dic. el restablecimiento de sistemas y la recuperación gradual: primero salida de unidades que estaban dentro del recinto, después ingreso coordinado con terminales. Confirmar citas y flujo antes de enviar camiones.",
-      "sourceUrl": "https://www.copoma.com.mx/comunicados/aviso-reanudacion-gradual-de-operaciones-portuarias-22-dic-0952-hrs"
+      "texto": "Colima Noticias informó el 23 dic. que, tras el restablecimiento paulatino del sistema aduanero, continuaban los problemas de circulación en la ruta fiscal. Verificar citas y acceso antes de enviar unidades.",
+      "sourceUrl": "https://www.colimanoticias.com/nueva-falla-del-sat-paraliza-operaciones-en-el-puerto-de-manzanillo/"
     },
     {
       "titulo": "México | Carga fronteriza",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "T21 reportó filas de 10–12 km y esperas de 6–7 horas en Tijuana el 21 dic. en el contexto del nuevo Aviso de Cruce (AVC). Son datos de esa jornada, no tiempos en vivo.",
-      "sourceUrl": "https://t21.com.mx/fallas-en-sistemas-aduaneros-en-mexico-presionan-cadenas-de-suministro-en-cierre-de-2026/"
+      "texto": "Animal Político reportó el 24 dic. filas superiores a 11 km y esperas de hasta seis horas en Tijuana. CCE y Canacar solicitaron una mesa técnica. Cifras reportadas, no tiempos en vivo.",
+      "sourceUrl": "https://grupoanimal.mx/baja-california/economia/aduana-tijuana-esperas-seis-horas-fallas-avc-canacar-anam"
     },
     {
       "titulo": "México | Incidencias carreteras",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "El reporte de Azteca Noticias del 23 dic. señala tránsito vacacional en México–Querétaro, a la altura de Tepotzotlán. Consultar CAPUFE y Guardia Nacional para confirmar el estado antes de salir.",
-      "sourceUrl": "https://www.tvazteca.com/aztecanoticias/ultimas-noticias-en-vivo-de-los-bloqueos-que-afectan-carreteras-en-mexico-hoy-23-de-diciembre/"
+      "texto": "El reporte de N+ del 24 dic. basado en avisos de CAPUFE y Guardia Nacional señala afectaciones por accidentes en Jala–Compostela y el Arco Norte. Consultar fuentes oficiales antes del despacho; no son condiciones en vivo.",
+      "sourceUrl": "https://www.nmas.com.mx/movilidad/cierre-carreteras-hoy-24-de-diciembre-2026-donde-hay-bloqueos-trafico-reporte-capufe-gn/"
     },
     {
       "titulo": "Asia | Qingdao y Ningbo",
@@ -98,8 +116,8 @@ const brief = {
     {
       "titulo": "EE. UU. | LA / Long Beach",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "CV International informó el 22 dic. que persiste congestión terrestre y ferroviaria; parte del volumen se ha trasladado al noroeste del Pacífico, donde también aumenta la presión de capacidad.",
-      "sourceUrl": "https://cvinternational.com/global-logistics-update-december-22-2026/"
+      "texto": "El informe de Green Worldwide del 23 dic. cita un promedio de permanencia de contenedores ferroviarios de 10.26 días en noviembre en el sur de California, frente a 8.16 en octubre. El Puerto de Los Ángeles registró un máximo histórico para noviembre.",
+      "sourceUrl": "https://www.greenworldwide.com/freight-market-update-week-52-2026/"
     },
     {
       "titulo": "Chile–Perú | Carga de proyecto",
@@ -116,7 +134,7 @@ const brief = {
     {
       "titulo": "México | Carga especializada",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "Restricciones SICT para equipos especiales sujetos al permiso: 24, 25, 27 y 31 dic.; 1, 3 y 6 ene. Revisar el horario oficial de los demás días; no aplica a todo el autotransporte.",
+      "texto": "Hoy 24 dic. aplica la restricción para equipos especiales sujetos a permiso SICT; también aplica el 25, 27 y 31 dic., y 1, 3 y 6 ene. Consultar el calendario oficial; no aplica a todo el autotransporte.",
       "sourceUrl": "https://www.gob.mx/sict/prensa/anuncia-sict-horarios-de-circulacion-para-el-transporte-de-carga-durante-vacaciones-de-fin-de-ano?idiom=es"
     },
     {
@@ -158,7 +176,7 @@ const brief = {
     {
       "titulo": "Calendario | Próximos hitos",
       "bandera": "",
-      "texto": "24, 25, 27 y 31 dic.; 1, 3 y 6 ene.: restricciones SICT. 1 ene.: nuevo ECS India–LatAm; 1 y 15 ene.: alzas spot transpacíficas previstas según CVI. 14 ene.: salida AE1 prevista hacia Suez. 24 ene.: fin de la previsión Drewry. 6 feb.: Año Nuevo Lunar.",
+      "texto": "24, 25, 27 y 31 dic.; 1, 3 y 6 ene.: restricciones SICT. 1 ene.: PSS Maersk Asia–norte de Europa y ECS India–LatAm. 1 y 15 ene.: alzas spot transpacíficas previstas por CVI. 14 ene.: salida AE1 prevista hacia Suez. 24 ene.: fin de la previsión Drewry. 6 feb.: Año Nuevo Lunar.",
       "sourceUrl": "https://www.gob.mx/sict/prensa/anuncia-sict-horarios-de-circulacion-para-el-transporte-de-carga-durante-vacaciones-de-fin-de-ano?idiom=es"
     },
     {
@@ -177,9 +195,10 @@ const brief = {
       "texto": "La recepción se reanudó el 12 de diciembre tras la suspensión temporal. Según cifras del operador divulgadas ese día, la ocupación del terminal disminuyó del 94% al 81%, pero el volumen acumulado continúa elevado."
     },
     {
-      "titulo": "Global | Horarios festivos",
-      "bandera": "",
-      "texto": "Maersk anunció el 14 dic. cierre de su oficina de Ciudad de México los días 25 dic. y 1 ene. Confirmar horarios de terminales, citas y plazos documentales con cada operador."
+      "titulo": "México | Horarios festivos de naviera",
+      "bandera": "https://flagcdn.com/w40/mx.png",
+      "texto": "Maersk anunció el cierre de su oficina de Ciudad de México a las 13:30 los días 24 y 31 dic., y el cierre total el 25 dic. y 1 ene. Confirmar horarios operativos y fechas documentales de cada naviera.",
+      "sourceUrl": "https://www.maersk.com/pt-br/news/articles/2026/12/14/mexico-office-holiday-hours-and-shipping-deadlines"
     },
     {
       "titulo": "México | IMMEX",
@@ -214,7 +233,8 @@ const brief = {
     {
       "titulo": "Sudáfrica | Recuperación de terminales",
       "bandera": "https://flagcdn.com/w40/za.png",
-      "texto": "El 10 de diciembre se informó una recuperación de aproximadamente 85% de capacidad en Transnet. En Ciudad del Cabo se reportaron esperas de hasta tres días para transportistas el 11; el operador fijó el 14 como objetivo de recuperación de sistemas, aún sin confirmación de cumplimiento. No se ha verificado una actualización posterior."
+      "texto": "Transnet levantó la fuerza mayor el 17 dic. y confirmó sus terminales de contenedores operativas. Everstream reportó el 23 dic. que Durban todavía presenta congestión; confirmar retiros y conexiones.",
+      "sourceUrl": "https://www.transnet.net/getFile.ashx?id=37099"
     },
     {
       "titulo": "España | Las Palmas",
@@ -224,7 +244,8 @@ const brief = {
     {
       "titulo": "Europa | Reino Unido e Irlanda",
       "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Maersk informó el 14 de diciembre que London Gateway, Tilbury y Southampton no aceptaban contenedores secos vacíos y que Felixstowe tenía capacidad muy limitada para determinados equipos. El aviso corresponde a la operación de esta naviera; confirmar condiciones vigentes."
+      "texto": "Everstream informó el 23 dic. restricciones de devolución de vacíos secos de Maersk en Southampton y demoras de retiro reportadas de hasta ocho horas. Las escalas de algunos servicios están suspendidas; validar alternativas.",
+      "sourceUrl": "https://www.everstream.ai/risk-centers/port-congestion-report-23-december-2026/"
     },
     {
       "titulo": "Europa | Carga aérea",
@@ -245,8 +266,28 @@ const brief = {
   "metricas": [
     {
       "indicador": "Tijuana · espera reportada",
-      "valor": "6–7 h",
-      "tendencia": "21 dic. · T21 · no es medición en vivo"
+      "valor": "Hasta 6 h",
+      "tendencia": "Reporte 24 dic. · CCE/Canacar · no tiempo en vivo"
+    },
+    {
+      "indicador": "Tijuana · fila de carga",
+      "valor": ">11 km",
+      "tendencia": "Reporte 24 dic. · CCE/Canacar"
+    },
+    {
+      "indicador": "Sur de California · permanencia ferroviaria",
+      "valor": "10.26 días",
+      "tendencia": "Noviembre · PMSA vía Green Worldwide 23 dic."
+    },
+    {
+      "indicador": "Los Ángeles · volumen noviembre",
+      "valor": "974,089 TEU",
+      "tendencia": "+25% interanual · aviso del puerto 17 dic."
+    },
+    {
+      "indicador": "Maersk · PSS Asia–norte de Europa",
+      "valor": "US$2,000",
+      "tendencia": "Por 40/45 pies · desde 1 ene. de 2027"
     },
     {
       "indicador": "Qingdao · espera de buques",
@@ -325,7 +366,9 @@ const brief = {
     }
   ],
   "recomendaciones": [
-    "México: verificar que los pedimentos sean válidos y confirmar citas y condiciones de acceso antes del despacho.",
+    "Nochebuena: revisar restricciones SICT para equipos especiales y horarios de atención de las navieras.",
+    "Asia–Europa: verificar el PSS de enero con Maersk y revalidar cotizaciones integrales.",
+    "Tijuana: confirmar el AVC, disponibilidad de despacho, citas y condiciones de cruce antes de movilizar unidades.",
     "Manzanillo: coordinar la recuperación de retiros con terminales; prever tiempo adicional por rezago.",
     "Chile: confirmar reapertura efectiva de citas y despachos en STI, y recaladas de carga refrigerada hacia Asia.",
     "Alemania: verificar la recuperación de los sistemas intermodales y alternativas de devolución de vacíos.",
@@ -344,18 +387,23 @@ const brief = {
 const retrasos = [
   {
     "puerto": "México · Manzanillo",
-    "tiempo": "22 dic. · aviso COPOMA",
-    "estado": "Sistemas aduaneros restablecidos; reanudación gradual con prioridad a salida de unidades. Confirmar citas y rezago."
+    "tiempo": "23 dic. · reporte local",
+    "estado": "Restablecimiento paulatino de sistemas; persistían dificultades de circulación en ruta fiscal. Confirmar citas."
   },
   {
     "puerto": "México · Tijuana",
-    "tiempo": "6–7 h · 21 dic.",
-    "estado": "Esperas reportadas por T21; referencia histórica, no tiempo actual."
+    "tiempo": "Hasta 6 h · reporte 24 dic.",
+    "estado": "Filas superiores a 11 km y capacidad de cruce reducida según CCE y Canacar; no es dato en vivo."
   },
   {
     "puerto": "Chile · San Antonio (STI)",
     "tiempo": "22 dic. · acuerdo",
     "estado": "STI anunció reanudación normal desde el tercer turno; confirmar recuperación de citas, despachos e itinerarios."
+  },
+  {
+    "puerto": "Brasil · Santos",
+    "tiempo": ">90% · al 15 dic.",
+    "estado": "Recuperación de sistemas afectados por incidente informático, según Everstream del 23 dic.; confirmar servicios."
   },
   {
     "puerto": "Alemania · DB Intermodal Services",
@@ -379,13 +427,13 @@ const retrasos = [
   },
   {
     "puerto": "China · Shanghai",
-    "tiempo": "22 dic. · CV International",
-    "estado": "Congestión y aumento de espera; validar itinerarios y citas."
+    "tiempo": "2.82 días · informe 23 dic.",
+    "estado": "Espera promedio citada por Everstream; congestión y presión de patios limitan capacidad."
   },
   {
     "puerto": "EE. UU. · LA / Long Beach",
-    "tiempo": "22 dic. · CV International",
-    "estado": "Persisten presiones en transporte terrestre y ferroviario; sin nuevo conteo de contenedores."
+    "tiempo": "10.26 días · noviembre",
+    "estado": "Permanencia promedio de contenedores ferroviarios en el sur de California, informe del 23 dic.; no espera de buques."
   },
   {
     "puerto": "EE. UU. · PortMiami",
@@ -394,8 +442,8 @@ const retrasos = [
   },
   {
     "puerto": "Sudáfrica · Transnet",
-    "tiempo": "10 dic. · ≈85% capacidad",
-    "estado": "Recuperación gradual; en Ciudad del Cabo persisten demoras según reporte 11 dic. Objetivo de sistemas 14 dic. pendiente de confirmar."
+    "tiempo": "17 dic. · aviso Transnet",
+    "estado": "Fuerza mayor levantada y terminales de contenedores operativas; permanecen tareas para eliminar rezagos."
   },
   {
     "puerto": "España · Las Palmas",
@@ -424,8 +472,8 @@ const retrasos = [
   },
   {
     "puerto": "Sudáfrica · Durban",
-    "tiempo": "8 días · 1 dic.",
-    "estado": "Espera histórica al 1 dic., anterior al incidente cibernético; no refleja recuperación actual."
+    "tiempo": "7.36 días · informe 23 dic.",
+    "estado": "Espera promedio según informe Everstream; congestión persistente tras la recuperación de sistemas."
   },
   {
     "puerto": "Colombia · Cartagena",
@@ -439,8 +487,8 @@ const retrasos = [
   },
   {
     "puerto": "Reino Unido · London Gateway / Tilbury / Southampton",
-    "tiempo": "14 dic. · aviso Maersk",
-    "estado": "Restricción de devolución de secos vacíos; confirmar vigencia y alternativas."
+    "tiempo": "23 dic. · informe Everstream",
+    "estado": "Restricción Maersk de devoluciones de vacíos secos en Southampton; reportes de hasta ocho horas para retiro. Confirmar condiciones por terminal."
   },
   {
     "puerto": "México · Lázaro Cárdenas",
@@ -621,7 +669,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 23 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas y avisos operativos de diciembre, con fechas específicas según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 24 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Estado de puertos y conexiones</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Referencias históricas y avisos operativos de diciembre, con fechas específicas según se indica. No son mediciones en vivo. Las cifras indicativas y restricciones deben validarse con terminal y naviera antes de comprometer ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -732,7 +780,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: miércoles 23 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: jueves 24 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
