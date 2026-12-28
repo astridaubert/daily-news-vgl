@@ -4,8 +4,21 @@ import Image from "next/image";
 const brief = {
   "fecha": "lunes 28 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Prioridades de cierre de año: Manzanillo amplía horarios de importación del 28 al 30; Panamá reduce el calado Neopanamax a 14.94 m; San Antonio publica su programación documental. Vigilamos el AVC en Tijuana, el oleaje en Perú, los horarios en Brasil y los recargos de enero.",
+  "subtitulo": "Alerta principal: tormentas invernales afectan vuelos en Estados Unidos, con riesgo para conexiones de carga aérea. Manzanillo amplía horarios de importación del 28 al 30; Panamá ajusta calado Neopanamax; San Antonio publica su programación documental. Monitoreamos el cierre de año y los recargos de enero.",
   "noticias": [
+    {
+      "region": "EE. UU. · CARGA AÉREA",
+      "modo": "ALTA · CANCELACIONES Y RETRASOS",
+      "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/San_Francisco_International_Airport_-_aerial_photo.jpg/1280px-San_Francisco_International_Airport_-_aerial_photo.jpg",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "titular": "Tormentas en EE. UU.: más de 800 vuelos cancelados",
+      "dato": "Associated Press informó que FlightAware registró más de 800 cancelaciones y 1,100 demoras durante la mañana del 28 de diciembre, con afectaciones en Nueva York, Boston y Washington D. C. El mal tiempo también afecta la costa oeste: la FAA reportó demoras promedio de 90 minutos para llegadas a San Francisco. Son cifras de vuelos en general, no exclusivamente de carga.",
+      "impacto": "Riesgo de pérdida de conexiones, reprogramaciones y retrasos en embarques aéreos, incluidos los que utilizan capacidad en vuelos de pasajeros o conexiones en EE. UU. El alcance depende de la aerolínea y ruta.",
+      "accion": "Confirmar itinerarios y disponibilidad con aerolíneas; prever conexiones alternativas para carga crítica y actualizar ETA con clientes conforme a los avisos operativos.",
+      "fotoCredito": "Archivo SFO, 2015 · Russss · CC BY-SA 4.0 · recorte",
+      "fotoUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_International_Airport_-_aerial_photo.jpg",
+      "sourceUrl": "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b"
+    },
     {
       "region": "MÉXICO · MANZANILLO",
       "modo": "ALTA · VENTANA OPERATIVA",
@@ -31,22 +44,21 @@ const brief = {
       "fotoCredito": "Archivo Agua Clara, 2019 · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0752.jpg",
       "sourceUrl": "https://pancanal.com/canal-de-panama-anuncia-ajuste-de-calado-como-parte-de-la-estrategia-hidrica-operacional/"
-    },
-    {
-      "region": "CHILE · SAN ANTONIO",
-      "modo": "MEDIA · PROGRAMACIÓN OPERATIVA",
-      "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/08/Descarga_contenedores_san_antonio_terminal_internacional.jpg",
-      "bandera": "https://flagcdn.com/w40/cl.png",
-      "titular": "San Antonio: ventanas documentales de fin de año",
-      "dato": "Hanseatic Global Terminals (AEP) publicó el 26 dic. la programación de atención del 28 al 30. Para STI contempla entrega de tarjetones en operaciones programadas; DP World también tiene ventanas de gate pass. La programación está sujeta a condiciones del puerto.",
-      "impacto": "La asignación de citas, documentación y entregas requiere coordinación por terminal y por buque tras el acuerdo laboral del 22 dic.",
-      "accion": "Confirmar horario de atención, cupo, retiro y entrega de contenedores; coordinar con operador y naviera.",
-      "fotoCredito": "Archivo STI, 2012 · Cristiangonzalo.m · CC BY-SA 3.0 · recorte",
-      "fotoUrl": "https://commons.wikimedia.org/wiki/File:Descarga_contenedores_san_antonio_terminal_internacional.jpg",
-      "sourceUrl": "https://www.aep.cl/horario-visacion-sai/"
     }
   ],
   "vigilancia": [
+    {
+      "titulo": "EE. UU. | Aeropuertos del noreste",
+      "bandera": "https://flagcdn.com/w40/us.png",
+      "texto": "La FAA señaló el 28 dic. condicionantes por viento, baja visibilidad y techos de nubes bajos en Nueva York, Boston, Filadelfia y el área de Washington. Vigilar anuncios de gestión del tráfico y confirmar cada conexión; las medidas pueden cambiar.",
+      "sourceUrl": "https://www.fly.faa.gov/adv/adv_spt"
+    },
+    {
+      "titulo": "Chile | San Antonio · programación del 28 al 30",
+      "bandera": "https://flagcdn.com/w40/cl.png",
+      "texto": "Hanseatic Global Terminals (AEP) publicó el 26 dic. la programación de atención del 28 al 30. Para STI contempla entrega de tarjetones en operaciones programadas; DP World también tiene ventanas de gate pass. La programación está sujeta a condiciones del puerto. Confirmar horario de atención, cupo, retiro y entrega de contenedores; coordinar con operador y naviera.",
+      "sourceUrl": "https://www.aep.cl/horario-visacion-sai/"
+    },
     {
       "titulo": "México | Manzanillo · cierre de Año Nuevo",
       "bandera": "https://flagcdn.com/w40/mx.png",
@@ -80,8 +92,8 @@ const brief = {
     {
       "titulo": "EE. UU. | San Francisco · carga aérea",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "texto": "San Francisco Chronicle informó más de 400 vuelos demorados el domingo 27 dic. por dificultades de personal y baja visibilidad. Es un dato de vuelos en general, no un conteo de vuelos de carga; confirmar conexiones y capacidad con aerolíneas.",
-      "sourceUrl": "https://www.sfchronicle.com/travel/article/sfo-flight-delays-holiday-22599186.php"
+      "texto": "FAA informó el 28 dic., a las 15:26 UTC, demoras promedio de 90 minutos para vuelos con destino SFO por viento. El programa afecta llegadas en general, no es una medición exclusiva de carga. Confirmar itinerario y conexiones con aerolínea.",
+      "sourceUrl": "https://www.fly.faa.gov/fly/flyfaa/flyfaaindex?ARPT=SFO&p=0"
     },
     {
       "titulo": "Chile | San Antonio · recuperación STI",
@@ -309,6 +321,21 @@ const brief = {
   ],
   "metricas": [
     {
+      "indicador": "EE. UU. · vuelos cancelados",
+      "valor": ">800",
+      "tendencia": "Mañana 28 dic. · FlightAware vía AP · vuelos en general"
+    },
+    {
+      "indicador": "EE. UU. · vuelos demorados",
+      "valor": ">1,100",
+      "tendencia": "Mañana 28 dic. · FlightAware vía AP · vuelos en general"
+    },
+    {
+      "indicador": "San Francisco · demora promedio",
+      "valor": "90 min",
+      "tendencia": "FAA · 28 dic., 15:26 UTC · llegadas"
+    },
+    {
       "indicador": "Manzanillo · horario importación",
       "valor": "24 h",
       "tendencia": "28–30 dic. · esquema especial COPOMA; noche limitada"
@@ -420,6 +447,7 @@ const brief = {
     }
   ],
   "recomendaciones": [
+    "Carga aérea EE. UU.: verificar confirmación de vuelos y conexiones, anticipar demoras y evaluar rutas alternativas para embarques críticos.",
     "Panamá: confirmar peso aceptado, itinerarios y disponibilidad de tránsito con naviera.",
     "México: revisar calendario de Manifestación de Valor Electrónica y documentación de enero con el agente aduanal.",
     "Perú y Brasil: verificar condiciones marítimas y ventanas administrativas de fin de año.",
@@ -442,6 +470,11 @@ const brief = {
   ]
 };
 const retrasos = [
+  {
+    "puerto": "EE. UU. · Aeropuerto SFO",
+    "tiempo": "90 min · FAA 28 dic.",
+    "estado": "Demoras promedio para vuelos con destino San Francisco por viento, dato a las 15:26 UTC; confirmar por aerolínea."
+  },
   {
     "puerto": "México · Manzanillo",
     "tiempo": "28–30 dic. · 24 h",
