@@ -1,34 +1,34 @@
 import Image from "next/image";
 
-// DATOS EDITABLES — CORTE 28 DICIEMBRE 2026
+// DATOS EDITABLES — CORTE 29 DICIEMBRE 2026
 // CRITERIO EDITORIAL DE VECTOR: seleccionar solo alertas verificables con impacto operativo relevante (tiempo, costo, capacidad, cierres o restricciones), vigentes o anunciadas para fechas próximas. Priorizar tres titulares; resumir el resto por país/ruta, omitir países sin afectación y retirar alertas resueltas, antiguas no revalidadas y duplicados. Limitar seguimiento, métricas y recomendaciones a lo indispensable; fechar cada dato y enlazar su fuente.
 const brief = {
-  "fecha": "lunes 28 de diciembre de 2026",
+  "fecha": "martes 29 de diciembre de 2026",
   "titulo": "Vector Global Logistics | Radar Logístico Global",
-  "subtitulo": "Alerta principal: interrupciones aéreas en Estados Unidos. En México, Manzanillo amplía horarios de importación antes de Año Nuevo; Panamá aplica un nuevo límite de calado. El radar incluye únicamente alertas relevantes para tiempos, costos o capacidad logística.",
+  "subtitulo": "Alerta principal: persisten demoras aéreas en San Francisco, mientras mejora la operación en el noreste de EE. UU. También hay cancelaciones de vuelos hacia Cuba. México amplía despachos en Manzanillo antes de Año Nuevo y Panamá mantiene un nuevo límite de calado.",
   "noticias": [
     {
       "region": "EE. UU. · CARGA AÉREA",
-      "modo": "ALTA · CANCELACIONES Y RETRASOS",
+      "modo": "ALTA · DEMORAS AÉREAS",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/San_Francisco_International_Airport_-_aerial_photo.jpg/1280px-San_Francisco_International_Airport_-_aerial_photo.jpg",
       "bandera": "https://flagcdn.com/w40/us.png",
-      "titular": "Tormentas en EE. UU.: más de 800 vuelos cancelados",
-      "dato": "Associated Press informó que FlightAware registró más de 800 cancelaciones y 1,100 demoras durante la mañana del 28 de diciembre, con afectaciones en Nueva York, Boston y Washington D. C. El mal tiempo también afecta la costa oeste: la FAA reportó demoras promedio de 90 minutos para llegadas a San Francisco. Son cifras de vuelos en general, no exclusivamente de carga.",
-      "impacto": "Riesgo de pérdida de conexiones, reprogramaciones y retrasos en embarques aéreos, incluidos los que utilizan capacidad en vuelos de pasajeros o conexiones en EE. UU. El alcance depende de la aerolínea y ruta.",
-      "accion": "Confirmar itinerarios y disponibilidad con aerolíneas; prever conexiones alternativas para carga crítica y actualizar ETA con clientes conforme a los avisos operativos.",
+      "titular": "EE. UU.: mejora la operación aérea, pero San Francisco mantiene demoras",
+      "dato": "El plan operativo de la FAA del 29 de diciembre (aviso 067, 15:00 UTC) confirma un programa de demora en San Francisco por viento y condiciones meteorológicas. Boston y JFK fueron retirados del plan de restricciones previstas. El 28 de diciembre se registraron más de 1,200 cancelaciones en vuelos hacia, desde o dentro de EE. UU., según FlightAware citado por AeroCorner; esa cifra corresponde a ayer, no al corte de hoy.",
+      "impacto": "Persisten riesgos de reprogramación y conexiones perdidas para carga aérea, especialmente vía San Francisco. La afectación varía por ruta y aerolínea; no implica un cierre general de aeropuertos.",
+      "accion": "Confirmar vuelos, conexiones y espacio de carga con la aerolínea; actualizar las ETA de embarques afectados.",
       "fotoCredito": "Archivo SFO, 2015 · Russss · CC BY-SA 4.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_International_Airport_-_aerial_photo.jpg",
-      "sourceUrl": "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b"
+      "sourceUrl": "https://www.fly.faa.gov/adv/adv_spt?s=09"
     },
     {
       "region": "MÉXICO · MANZANILLO",
       "modo": "ALTA · VENTANA OPERATIVA",
       "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tractor-semitrailer-semitrailer.jpg",
       "bandera": "https://flagcdn.com/w40/mx.png",
-      "titular": "Manzanillo: importación con horario de 24 horas",
-      "dato": "COPOMA comunicó un esquema especial del 28 al 30 de diciembre con operación de importación de 24 horas en las zonas norte y sur, con capacidad reducida durante la noche. SSA Marine anunció citas durante las 24 horas de esas fechas.",
-      "impacto": "La ventana permite distribuir despachos antes del cierre de Año Nuevo; la capacidad nocturna es limitada y no garantiza que se eliminen los rezagos.",
-      "accion": "Coordinar anticipadamente citas, disponibilidad de unidades y validación documental. Priorizar despachos diurnos y confirmar condiciones con la terminal.",
+      "titular": "Manzanillo: últimas jornadas de importación de 24 horas",
+      "dato": "Hoy 29 y mañana 30 de diciembre continúa el esquema especial de importación de 24 horas en las zonas norte y sur, con capacidad nocturna reducida, según COPOMA. El 31 de diciembre la ruta fiscal opera hasta las 13:00; los servicios se reanudan el 2 de enero a las 00:00.",
+      "impacto": "Ventana limitada para despachar mercancías antes del cierre festivo; posibles rezagos si no se aseguran las citas.",
+      "accion": "Priorizar despachos antes del cierre y confirmar citas, unidades y documentos.",
       "fotoCredito": "Archivo Campeche, 2005 · M.J. Lewandowski · CC BY-SA 3.0 · recorte",
       "fotoUrl": "https://commons.wikimedia.org/wiki/File:Tractor-semitrailer-semitrailer.jpg",
       "sourceUrl": "https://copoma.com.mx/comunicados/aviso-esquema-aduana-manzanillo-cierre-de-ano-17-dic"
@@ -38,7 +38,7 @@ const brief = {
       "modo": "ALTA · LÍMITE DE CALADO",
       "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Agua_Clara_Locks_09_2019_0752.jpg/1280px-Agua_Clara_Locks_09_2019_0752.jpg",
       "bandera": "https://flagcdn.com/w40/pa.png",
-      "titular": "Canal de Panamá: entra en vigor el nuevo calado",
+      "titular": "Canal de Panamá: nuevo calado máximo de 14.94 m",
       "dato": "La Autoridad del Canal fijó un máximo autorizado de 49 pies (14.94 m) para buques que cruzan esclusas Neopanamax desde el 27 de diciembre, por los niveles proyectados del lago Gatún y la escasez de lluvias.",
       "impacto": "Las restricciones pueden modificar la capacidad de carga de algunos buques; el ajuste de calado no significa el cierre del canal ni una reducción automática del número de tránsitos.",
       "accion": "Verificar con naviera el peso aceptado, el itinerario y los posibles recargos o ajustes de capacidad antes de confirmar embarques.",
@@ -49,10 +49,10 @@ const brief = {
   ],
   "vigilancia": [
     {
-      "titulo": "México | Manzanillo · cierre de Año Nuevo",
-      "bandera": "https://flagcdn.com/w40/mx.png",
-      "texto": "31 dic.: ruta fiscal hasta las 13:00; suspensión de servicios hasta las 00:00 del 2 ene. Anticipar despachos y confirmar citas.",
-      "sourceUrl": "https://www.copoma.com.mx/comunicados/aviso-horarios-aduana-manzanillo-fin-de-ano"
+      "titulo": "Caribe | Cancelaciones hacia Cuba",
+      "bandera": "https://flagcdn.com/w40/cu.png",
+      "texto": "Reuters (29 dic.): American Airlines cancela vuelos a Cuba hasta el 1 ene.; Air Europa canceló vuelos del 29 dic. y otras aerolíneas ajustan rutas. Confirmar reservas y alternativas de capacidad aérea con cada operador.",
+      "sourceUrl": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-29/"
     },
     {
       "titulo": "México | Carga especializada",
@@ -91,12 +91,6 @@ const brief = {
       "sourceUrl": "https://www.portodesantos.com.br/2026/12/14/atendimentos-administrativos-da-aps-terao-regime-especial-no-final-do-ano-3/"
     },
     {
-      "titulo": "Reino Unido | Retorno de contenedores vacíos",
-      "bandera": "https://flagcdn.com/w40/gb.png",
-      "texto": "Maersk anunció restricciones para devolver contenedores secos vacíos en London Gateway, Tilbury y Southampton hasta nuevo aviso (14 dic.). Confirmar disponibilidad antes del traslado.",
-      "sourceUrl": "https://www.maersk.com/news/articles/2026/12/14/empty-container-storage-capacity"
-    },
-    {
       "titulo": "Medio Oriente | Restricciones de reservas",
       "bandera": "",
       "texto": "Aviso Maersk del 23 dic.: restricciones de reservas para determinados países y equipos, incluidas cargas refrigeradas, y ajustes de costos. Confirmar aceptación por ruta y tipo de carga.",
@@ -112,18 +106,8 @@ const brief = {
   "metricas": [
     {
       "indicador": "EE. UU. · vuelos cancelados",
-      "valor": ">800",
-      "tendencia": "Mañana 28 dic. · FlightAware vía AP · vuelos en general"
-    },
-    {
-      "indicador": "EE. UU. · vuelos demorados",
-      "valor": ">1,100",
-      "tendencia": "Mañana 28 dic. · FlightAware vía AP · vuelos en general"
-    },
-    {
-      "indicador": "San Francisco · demora promedio",
-      "valor": "90 min",
-      "tendencia": "FAA · 28 dic., 15:26 UTC · llegadas"
+      "valor": ">1,200",
+      "tendencia": "28 dic. · FlightAware vía AeroCorner · dato de ayer, no solo carga"
     },
     {
       "indicador": "Manzanillo · horario importación",
@@ -136,37 +120,31 @@ const brief = {
       "tendencia": "Vigente desde 27 dic. · aviso ACP"
     },
     {
-      "indicador": "Maersk · PSS Asia–norte de Europa",
-      "valor": "US$2,000",
-      "tendencia": "Por 40/45 pies · desde 1 ene. de 2027"
-    },
-    {
       "indicador": "Drewry · salidas canceladas",
       "valor": "7%",
       "tendencia": "Previsión 18 dic. · 21 dic.–24 ene."
-    },
-    {
-      "indicador": "Drewry WCI global",
-      "valor": "US$4,609",
-      "tendencia": "por FEU · +6% semanal · 17 dic."
     }
   ],
   "recomendaciones": [
-    "Carga aérea EE. UU.: confirmar vuelos y conexiones, contemplar alternativas para embarques críticos y comunicar ETA revisadas.",
-    "México: anticipar despachos ante cierres festivos y restricciones SICT; revisar la documentación MVE de enero.",
-    "Panamá: confirmar peso aceptado, disponibilidad de tránsito e itinerario con naviera.",
-    "Marítimo: verificar recargos, reservas y restricciones de contenedores por ruta y naviera."
+    "Carga aérea: confirmar conexiones en EE. UU. y restricciones hacia Cuba; comunicar ETA revisadas.",
+    "México: anticipar despachos antes del cierre de Manzanillo y validar MVE de enero.",
+    "Marítimo: confirmar calado, recargos y restricciones de reservas según la ruta y naviera."
   ]
 };
 const retrasos = [
   {
     "puerto": "EE. UU. · Aeropuerto SFO",
-    "tiempo": "90 min · FAA 28 dic.",
-    "estado": "Demoras promedio para vuelos con destino San Francisco por viento, dato a las 15:26 UTC; confirmar por aerolínea."
+    "tiempo": "29 dic. · aviso FAA 067",
+    "estado": "Programa de demora por clima activo en el corte FAA de 15:00 UTC; confirmar vuelos con el operador."
+  },
+  {
+    "puerto": "Cuba · vuelos internacionales",
+    "tiempo": "Hasta 1 ene. · American Airlines",
+    "estado": "Cancelación de vuelos a Cuba por esta aerolínea; otras compañías ajustan itinerarios. Confirmar caso por caso."
   },
   {
     "puerto": "México · Manzanillo",
-    "tiempo": "28–30 dic. · 24 h",
+    "tiempo": "29–30 dic. · 24 h",
     "estado": "Importación con esquema ampliado y capacidad nocturna reducida según COPOMA; confirmar citas."
   },
   {
@@ -183,11 +161,6 @@ const retrasos = [
     "puerto": "Brasil · Santos",
     "tiempo": "28–30 dic. · aviso APS",
     "estado": "Equipos administrativos reducidos; suspensión de entrada y salida de cargueros prevista la noche del 31 dic. Confirmar citas."
-  },
-  {
-    "puerto": "Reino Unido · London Gateway / Tilbury / Southampton",
-    "tiempo": "14 dic. · hasta nuevo aviso",
-    "estado": "Restricción de devolución de contenedores secos vacíos de Maersk; confirmar vigencia y sitio alternativo."
   }
 ];
 // Imágenes de portada ilustrativas; no representan necesariamente los incidentes del día.
@@ -363,7 +336,7 @@ export default function Home() {
       </section>
 
       {/* TABLA DE RETRASOS PORTUARIOS */}
-      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 28 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Restricciones y demoras operativas</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Avisos operativos relevantes con su fecha de referencia. No son mediciones en vivo; validar las condiciones con el operador antes de comprometer una ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
+      <section className="bg-white"><div className="mx-auto max-w-7xl px-6 py-14 md:px-10"><p className="text-sm font-bold tracking-[0.15em] text-[#FF3E32]">OPERACIÓN LOGÍSTICA · CORTE 29 DE DICIEMBRE</p><h2 className="mt-3 text-3xl font-bold text-[#003C6F]">Restricciones y demoras operativas</h2><p className="mt-3 max-w-4xl text-sm leading-6 text-gray-600">Avisos operativos relevantes con su fecha de referencia. No son mediciones en vivo; validar las condiciones con el operador antes de comprometer una ETA.</p><div className="mt-7 overflow-x-auto rounded-2xl border border-gray-200"><table className="w-full min-w-[760px] text-left text-sm"><thead className="bg-[#003C6F] text-white"><tr><th className="p-4">País / puerto</th><th className="p-4">Fecha o dato</th><th className="p-4">Estado e interpretación</th></tr></thead><tbody>{retrasos.map((r,i)=><tr key={r.puerto} className={i%2===0?"bg-[#F3F5F7]":"bg-white"}><td className="p-4 font-bold text-[#003C6F]">{r.puerto}</td><td className="p-4 font-semibold">{r.tiempo}</td><td className="p-4 text-gray-600">{r.estado}</td></tr>)}</tbody></table></div></div></section>
 
       {/* MÉTRICAS CLAVE */}
       <section className="bg-[#F3F5F7]">
@@ -474,7 +447,7 @@ export default function Home() {
           </div>
 
           <span className="max-w-xl text-white/60 md:text-right">
-            Actualización: lunes 28 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
+            Actualización: martes 29 de diciembre de 2026. Las restricciones pueden cambiar; las tarifas no son cotizaciones all-in.</span>
         </div>
       </footer>
     </main>
